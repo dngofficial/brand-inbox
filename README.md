@@ -2,6 +2,8 @@
 
 **Reply in 5 minutes.** Classify inbound brand email, extract deal terms with source quotes, and draft a reply for the creator to review and send. Brand Inbox runs locally in a browser or as an unpacked Chrome extension.
 
+[Try the offline demo](https://dngofficial.github.io/brand-inbox/)
+
 ## Try it in your browser
 
 Install Python 3.10 or newer, extract or clone the project, and open a terminal in the folder containing this README. The app uses the Python standard library.
@@ -19,6 +21,10 @@ Click **Analyze offline**. The result includes the paid opportunity classificati
 On Windows, use `py -3` in place of `python` if needed. The server uses port 8000. Stop it with Ctrl+C in the terminal where it started. Keep one instance running.
 
 ## Install the Chrome extension
+
+<img src="docs/images/chrome-extension.png" alt="Brand Inbox Chrome side panel classifying a revenue-share pitch as an open negotiation and showing an editable reply about the revenue split, channel ownership, and content rights" width="840">
+
+*Chrome extension analysis of a revenue-share pitch. The source email and sender details are covered.* [View full-size screenshot](docs/images/chrome-extension.png)
 
 1. In Chrome 116 or newer, open `chrome://extensions`. Turn on **Developer mode**, choose **Load unpacked**, and select the project's `extension` folder.
 2. Copy the extension ID shown on the Brand Inbox card. In PowerShell, start the server from the project folder with that ID.
@@ -65,7 +71,7 @@ The 14-case reply benchmark uses fictional threads and checks classification, ex
 - [Adaption Arena answers](arena/answers.json) and [run provenance](arena/README.md)
 - [Input and output contract](docs/IO_CONTRACT.md) and [evaluation methodology](docs/PASS3.md)
 
-The optional [standalone sample](Brand_Inbox_Demo.html) opens directly in a browser. Rebuild reviewer snapshots with `python -m scripts.build_demo`, or use `--all-passes` for the 541-thread reviewer snapshot. [Review and evaluation walkthroughs](docs/DEMO.md)
+The [standalone sample](Brand_Inbox_Demo.html) opens directly in a browser. Rebuild it with `python -m scripts.build_demo`, or use `--all-passes` for the 541-thread reviewer snapshot.
 
 ### Host the sample on GitHub Pages
 
