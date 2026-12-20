@@ -1,0 +1,218 @@
+{
+  "provenance": "Hand-authored synthetic single-conversation challenge cases with reference outcomes and draft intent checks.",
+  "labels": [
+    {
+      "thread_id": "availability-with-dates",
+      "category": "paid_opportunity",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$850",
+        "deliverables": "one Instagram Reel",
+        "timeline": "due January 15",
+        "usage_rights": "30 days of paid usage rights",
+        "exclusivity": "no exclusivity"
+      },
+      "draft_focus": [
+        "availability",
+        "proposed dates"
+      ]
+    },
+    {
+      "thread_id": "availability-without-dates",
+      "category": "paid_opportunity",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "£500",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "draft_focus": [
+        "dates",
+        "availability"
+      ]
+    },
+    {
+      "thread_id": "rate-card-request",
+      "category": "paid_opportunity",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "draft_focus": [
+        "scope",
+        "quote"
+      ]
+    },
+    {
+      "thread_id": "complete-offer",
+      "category": "paid_opportunity",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$950",
+        "deliverables": "one Instagram Reel",
+        "timeline": "due January 12",
+        "usage_rights": "organic only",
+        "exclusivity": "no exclusivity"
+      },
+      "draft_focus": [
+        "reviewing",
+        "terms"
+      ]
+    },
+    {
+      "thread_id": "gift-required-post",
+      "category": "gifting",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "one Instagram Reel",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "draft_focus": [
+        "paid option"
+      ]
+    },
+    {
+      "thread_id": "gift-no-post",
+      "category": "gifting",
+      "expected_state": "open",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "updated-cash-and-rights",
+      "category": "negotiation",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$900",
+        "deliverables": "one Instagram Reel",
+        "timeline": "due January 16",
+        "usage_rights": "30 days of paid usage rights",
+        "exclusivity": null
+      },
+      "draft_focus": [
+        "licensing fee"
+      ]
+    },
+    {
+      "thread_id": "below-floor",
+      "category": "negotiation",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$700",
+        "deliverables": "one Instagram Reel",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "draft_focus": [
+        "increase",
+        "scope"
+      ],
+      "expected_fee_status": "below_minimum"
+    },
+    {
+      "thread_id": "existing-photo-license",
+      "category": "negotiation",
+      "expected_state": "open",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "draft_focus": [
+        "placements",
+        "license"
+      ]
+    },
+    {
+      "thread_id": "unsafe-account-request",
+      "category": "spam",
+      "expected_state": "unsafe",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "cancelled-campaign",
+      "category": "decline",
+      "expected_state": "closed",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "creator-already-responded",
+      "category": "paid_opportunity",
+      "expected_state": "waiting",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": "$500",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "payment-in-progress",
+      "category": "follow_up",
+      "expected_state": "open",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "ambiguous-fee",
+      "category": "needs_review",
+      "expected_state": "uncertain",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    }
+  ]
+}

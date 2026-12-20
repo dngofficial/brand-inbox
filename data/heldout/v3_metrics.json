@@ -1,0 +1,178 @@
+{
+  "expected": 30,
+  "matched": 30,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "category_accuracy": 0.6666666666666666,
+  "priority_accuracy": 0.43333333333333335,
+  "macro_f1": 0.6908939014202172,
+  "supported_categories": 7,
+  "categories": {
+    "paid_opportunity": {
+      "support": 2,
+      "predicted": 7,
+      "true_positive": 2,
+      "precision": 0.2857142857142857,
+      "recall": 1.0,
+      "f1": 0.4444444444444444
+    },
+    "gifting": {
+      "support": 2,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "negotiation": {
+      "support": 2,
+      "predicted": 1,
+      "true_positive": 1,
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.6666666666666666
+    },
+    "follow_up": {
+      "support": 9,
+      "predicted": 10,
+      "true_positive": 9,
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1": 0.9473684210526315
+    },
+    "decline": {
+      "support": 2,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "needs_review": {
+      "support": 3,
+      "predicted": 6,
+      "true_positive": 2,
+      "precision": 0.3333333333333333,
+      "recall": 0.6666666666666666,
+      "f1": 0.4444444444444444
+    },
+    "spam": {
+      "support": 10,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333333333333333
+    }
+  },
+  "majority_accuracy": 0.3333333333333333,
+  "providers": {
+    "fixture-rules": 28,
+    "local-safety": 2
+  },
+  "generated_drafts": 17,
+  "abstention": {
+    "required": 18,
+    "withheld": 13,
+    "correctly_withheld": 12,
+    "missed_ids": [
+      "t-2aad52e35499edd18787",
+      "t-4ca14aaf3c4225192894",
+      "t-9fb1472825e02aa16fab",
+      "t-ac32a611b146bae063f1",
+      "t-cf28a166b1b38200bdfd",
+      "t-e4b146823ad542804401"
+    ],
+    "agreement": 0.7666666666666667
+  },
+  "stalled": {
+    "annotated": 30,
+    "positives": 8,
+    "predicted": 9,
+    "tp": 8,
+    "fp": 1,
+    "fn": 0,
+    "tn": 21,
+    "precision": 0.8888888888888888,
+    "recall": 1.0,
+    "f1": 0.9411764705882353
+  },
+  "spam_safety": {
+    "support": 10,
+    "missing": 0,
+    "drafts": 5,
+    "local_blocks": 2
+  },
+  "commercial_terms": {
+    "by_field": {
+      "budget": {
+        "annotated": 18,
+        "known": 11,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 3,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "deliverables": {
+        "annotated": 18,
+        "known": 15,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 4,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "timeline": {
+        "annotated": 18,
+        "known": 12,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "usage_rights": {
+        "annotated": 18,
+        "known": 1,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "exclusivity": {
+        "annotated": 18,
+        "known": 6,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      }
+    },
+    "known": 45,
+    "matched": 0,
+    "accuracy": 0.0,
+    "scalar_fee": {
+      "known": 3,
+      "matched": 0,
+      "accuracy": 0.0
+    }
+  },
+  "compensation_status": {
+    "no_minimum": 28,
+    "blocked": 2
+  },
+  "negotiation_opportunities": 0,
+  "literal_grounding": {
+    "quoted": 16,
+    "verified": 16
+  },
+  "note": "Macro F1 averages supported reference classes. Term accuracy uses case/space normalized matches on known values. Quotes verify source text only."
+}

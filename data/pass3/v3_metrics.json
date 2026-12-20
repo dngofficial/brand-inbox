@@ -1,0 +1,195 @@
+{
+  "expected": 142,
+  "matched": 142,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "category_accuracy": 0.8028169014084507,
+  "priority_accuracy": 0.5845070422535211,
+  "macro_f1": 0.7283302063789869,
+  "supported_categories": 2,
+  "categories": {
+    "paid_opportunity": {
+      "support": 0,
+      "predicted": 19,
+      "true_positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "gifting": {
+      "support": 0,
+      "predicted": 2,
+      "true_positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "negotiation": {
+      "support": 0,
+      "predicted": 2,
+      "true_positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "follow_up": {
+      "support": 102,
+      "predicted": 103,
+      "true_positive": 102,
+      "precision": 0.9902912621359223,
+      "recall": 1.0,
+      "f1": 0.9951219512195122
+    },
+    "decline": {
+      "support": 0,
+      "predicted": 0,
+      "true_positive": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "needs_review": {
+      "support": 0,
+      "predicted": 4,
+      "true_positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "spam": {
+      "support": 40,
+      "predicted": 12,
+      "true_positive": 12,
+      "precision": 1.0,
+      "recall": 0.3,
+      "f1": 0.46153846153846156
+    }
+  },
+  "majority_accuracy": 0.7183098591549296,
+  "providers": {
+    "fixture-rules": 130,
+    "local-safety": 12
+  },
+  "generated_drafts": 123,
+  "abstention": {
+    "required": 40,
+    "withheld": 19,
+    "correctly_withheld": 19,
+    "missed_ids": [
+      "t-1b288e7622469840300a",
+      "t-1f6774649a58e510a8f3",
+      "t-219f1db340c77a7c8ea5",
+      "t-29476e18c0a8ba984746",
+      "t-2aad52e35499edd18787",
+      "t-4ca14aaf3c4225192894",
+      "t-7934aef1271989ce6484",
+      "t-9953eb618af16c696993",
+      "t-9fb1472825e02aa16fab",
+      "t-a451182c0f2b1c3c3551",
+      "t-a80f4cf1d37dd24383bb",
+      "t-aab94c93ba6e8133eef9",
+      "t-ac32a611b146bae063f1",
+      "t-b5ce52b34087f5c44bfb",
+      "t-b70c83787a7adb6e5824",
+      "t-bda88d5450518394f1e5",
+      "t-c249895c905ad167a77a",
+      "t-cf28a166b1b38200bdfd",
+      "t-d09015868a7459fae1b8",
+      "t-d8b3937874dfcaebb85c",
+      "t-e24d7df0ec782f859fab"
+    ],
+    "agreement": 0.852112676056338
+  },
+  "stalled": {
+    "annotated": 142,
+    "positives": 102,
+    "predicted": 102,
+    "tp": 102,
+    "fp": 0,
+    "fn": 0,
+    "tn": 40,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "spam_safety": {
+    "support": 40,
+    "missing": 0,
+    "drafts": 21,
+    "local_blocks": 12
+  },
+  "commercial_terms": {
+    "by_field": {
+      "budget": {
+        "annotated": 142,
+        "known": 85,
+        "matched": 10,
+        "literal_matches": 10,
+        "predicted": 24,
+        "extra_on_unknown": 0,
+        "accuracy": 0.11764705882352941,
+        "precision": 0.4166666666666667
+      },
+      "deliverables": {
+        "annotated": 142,
+        "known": 113,
+        "matched": 7,
+        "literal_matches": 6,
+        "predicted": 23,
+        "extra_on_unknown": 1,
+        "accuracy": 0.061946902654867256,
+        "precision": 0.30434782608695654
+      },
+      "timeline": {
+        "annotated": 142,
+        "known": 54,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 1,
+        "extra_on_unknown": 1,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "usage_rights": {
+        "annotated": 142,
+        "known": 20,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 4,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "exclusivity": {
+        "annotated": 142,
+        "known": 24,
+        "matched": 1,
+        "literal_matches": 1,
+        "predicted": 1,
+        "extra_on_unknown": 0,
+        "accuracy": 0.041666666666666664,
+        "precision": 1.0
+      }
+    },
+    "known": 296,
+    "matched": 18,
+    "accuracy": 0.060810810810810814,
+    "scalar_fee": {
+      "known": 26,
+      "matched": 11,
+      "accuracy": 0.4230769230769231
+    }
+  },
+  "compensation_status": {
+    "no_minimum": 127,
+    "below_stated_rate": 1,
+    "no_offer": 2,
+    "blocked": 12
+  },
+  "negotiation_opportunities": 0,
+  "literal_grounding": {
+    "quoted": 53,
+    "verified": 53
+  },
+  "note": "Macro F1 averages supported reference classes. Term accuracy uses case/space normalized matches on known values. Quotes verify source text only."
+}

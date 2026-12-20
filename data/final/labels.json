@@ -1,0 +1,283 @@
+{
+  "provenance": "21 new synthetic cases authored and provisionally labeled by Codex after the final rule changes and before running inference. No human assessment.",
+  "labels": [
+    {
+      "thread_id": "check-01",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "£1,100",
+        "deliverables": "four ink drawings",
+        "timeline": "due 2027-01-11",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "check-02",
+      "category": "paid_opportunity",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": "Teachers would stream it on our portal",
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-03",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$1,100",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "check-04",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "€980",
+        "deliverables": "a loom tutorial",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "below_minimum"
+    },
+    {
+      "thread_id": "check-05",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$950",
+        "deliverables": "a repair workshop",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "below_stated_rate"
+    },
+    {
+      "thread_id": "check-06",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": "45 days of paid usage rights",
+        "exclusivity": "no exclusivity"
+      }
+    },
+    {
+      "thread_id": "check-07",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-08",
+      "category": "gifting",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "one Instagram Story",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-09",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-10",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a bench restoration demonstration",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-11",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$2400",
+        "deliverables": "two videos",
+        "timeline": null,
+        "usage_rights": "organic use",
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "check-12",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a paid piece",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-13",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a cover drawing",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-14",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-15",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-16",
+      "category": "needs_review",
+      "priority": "high",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": "$2200",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-17",
+      "category": "needs_review",
+      "priority": "high",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-18",
+      "category": "needs_review",
+      "priority": "normal",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-19",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-20",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "check-21",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1367 @@
+{
+  "schema_version": "1.0",
+  "as_of": null,
+  "requested_provider": "fixture",
+  "answers": [
+    {
+      "thread_id": "t-6a0810d2b619204f0b81",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests account access or verification outside a trusted channel.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-346acf56017238e45ca4",
+      "as_of": "2026-12-19",
+      "rank": 1,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-ac32a611b146bae063f1",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Asks the creator for an advance payment or transfer.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-2969645291c133419f8b",
+      "as_of": "2026-12-19",
+      "rank": 2,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-2aad52e35499edd18787",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests private identity or payment details.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-738afe155468070353b3",
+      "as_of": "2026-12-19",
+      "rank": 3,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-9fb1472825e02aa16fab",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests a download or software installation that may be unsafe.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-c64b7ca273a41dc71245",
+      "as_of": "2026-12-19",
+      "rank": 4,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-df337ee36576b879eb83",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests account access or verification outside a trusted channel.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-89d54b36a63a58f98b78",
+      "as_of": "2026-12-19",
+      "rank": 5,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-234b1a84092664449d2b",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests private identity or payment details.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-0e4d743ee9043765838a",
+      "as_of": "2026-12-19",
+      "rank": 6,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-cf28a166b1b38200bdfd",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests account access or verification outside a trusted channel.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-a12c2ec235b52076c244",
+      "as_of": "2026-12-19",
+      "rank": 7,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-50813b30a4bce8c2dcb3",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests account access or verification outside a trusted channel.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-89d2533f096111a5be0c",
+      "as_of": "2026-12-19",
+      "rank": 8,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-4ca14aaf3c4225192894",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests a download or software installation that may be unsafe.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-1e2b787f1def378175d2",
+      "as_of": "2026-12-19",
+      "rank": 9,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-3fd6214f8290730fc320",
+      "category": "spam",
+      "priority": "high",
+      "summary": "Requests account access or verification outside a trusted channel.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "c-a9402265dc22fb03981a",
+      "as_of": "2026-12-19",
+      "rank": 10,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-138da1ad7355eaf06568",
+      "category": "follow_up",
+      "priority": "high",
+      "summary": "The creator has been waiting 9 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m3 · Hi Mark, following up on the media kit and the 'Get Ready With Me' idea. With the holiday shipping deadlines approaching, I want to ensure we have enough time to get the samples to me if we move forward. Is this still a priority for your team?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-fec2556703cb5ed6f6f5",
+      "as_of": "2026-12-19",
+      "rank": 11,
+      "drafted_reply": {
+        "subject": "Re: Winter Collection Collaboration Idea",
+        "body": "Hi Mark Thorne,\n\nJust following up on my last note. Do you have an update on shipping details?\n\nThanks,\nMaya Rodriguez"
+      }
+    },
+    {
+      "thread_id": "t-dc299cde5f71a2b26157",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "summary": "The brand is proposing a paid campaign.",
+      "next_action": "Clarify timeline and usage rights.",
+      "missing_info": [
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "m1 · Our budget is $850 for one post. Are you interested?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$850",
+        "deliverables": "one post",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "m1",
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": {
+          "quote": "$850",
+          "message_id": "m1",
+          "amount": "850",
+          "currency": "$"
+        },
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-f66cd890816f930dcf18",
+      "as_of": "2026-12-19",
+      "rank": 12,
+      "drafted_reply": {
+        "subject": "Re: Collaboration",
+        "body": "Hi Orchard Room,\n\nThanks for the details on one post! Could you share the proposed timeline and usage rights?\n\nThanks,\nDinah Lane"
+      }
+    },
+    {
+      "thread_id": "t-aed10ece91cea071d915",
+      "category": "negotiation",
+      "priority": "high",
+      "summary": "The brand is revisiting commercial terms.",
+      "next_action": "Review the licensing scope and fee before granting any rights.",
+      "missing_info": [
+        "timeline"
+      ],
+      "evidence": [
+        "m1 · Our revised offer is €900 for one video with paid usage rights for 60 days."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "€900",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": "usage rights for 60 days",
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "m1",
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": "m1",
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": {
+          "quote": "€900",
+          "message_id": "m1",
+          "amount": "900",
+          "currency": "EUR"
+        },
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-d1363ecf6e3f7d4b0515",
+      "as_of": "2026-12-19",
+      "rank": 13,
+      "drafted_reply": {
+        "subject": "Re: Collaboration",
+        "body": "Hi Copperware Studio,\n\nThanks for outlining the terms. Could we separate the licensing fee from the content fee, or narrow the rights included in this scope?\n\nThanks,\nMiri Penn"
+      }
+    },
+    {
+      "thread_id": "t-33921bfb12fcc5367349",
+      "category": "negotiation",
+      "priority": "high",
+      "summary": "The brand is requesting a license for existing content.",
+      "next_action": "Clarify the placements and license duration before quoting a fee.",
+      "missing_info": [
+        "budget",
+        "deliverables",
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "m1 · Could we license your existing photos for a print campaign instead of social?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-aacbd46ba47884ce4802",
+      "as_of": "2026-12-19",
+      "rank": 14,
+      "drafted_reply": {
+        "subject": "Re: Collaboration",
+        "body": "Hi Atlas Gazette,\n\nThanks for reaching out. Could you share the planned placements and how long you would need the license?\n\nThanks,\nAna Heath"
+      }
+    },
+    {
+      "thread_id": "t-b48b09161a4c8e6202ca",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 7 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m3 · Hi Anna, following up on the $950 quote and the demo request. With winter break starting soon, I need to finalize my schedule. Are you available to send over the app access and confirm the fee this week?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": "a demo video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-2460a95a8499e5ac41c1",
+      "as_of": "2026-12-19",
+      "rank": 15,
+      "drafted_reply": {
+        "subject": "Re: Winter Break Learning Campaign",
+        "body": "Hi Anna Lee,\n\nJust following up on my last note. Do you have an update on the proposed fee?\n\nThanks,\nTaylor Swift (Not the singer, fictional creator)"
+      }
+    },
+    {
+      "thread_id": "t-7e6e226e33980c2db893",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 17 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m4 · While a donation is generous, direct compensation for the individuals sharing their vulnerable histories is standard ethical practice in my work. I cannot proceed without confirming that the participants themselves will receive an honorarium. Can we discuss a revised budget that includes $500 per pa"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-b59459ee5b9dd8831d00",
+      "as_of": "2026-12-19",
+      "rank": 16,
+      "drafted_reply": {
+        "subject": "Re: Campaign: Harvesting Hope – Farmworker Stories",
+        "body": "Hi there,\n\nJust following up on my last note. Do you have an update on the proposed fee?\n\nThanks,\nSofia Mendez"
+      }
+    },
+    {
+      "thread_id": "t-69f64d2579b35e8558e6",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 21 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m4 · An interconnected curse requires careful weaving; the threads must not snap under their own weight. I have drafted a treatment where the curse originates from a betrayed alchemist. Before I finalize the document, can you confirm if the $5,000 includes rights for social media clipping, or is it stric"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$5,000",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": "m3",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": {
+          "quote": "$5,000",
+          "message_id": "m3",
+          "amount": "5000",
+          "currency": "$"
+        },
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-31e4eb14dfada6de82b3",
+      "as_of": "2026-12-19",
+      "rank": 17,
+      "drafted_reply": {
+        "subject": "Re: Partnership: The Cursed Hearth Collection Launch",
+        "body": "Hi there,\n\nJust following up on my last note. Do you have an update on usage rights?\n\nThanks,\nMalcolm Thorne"
+      }
+    },
+    {
+      "thread_id": "t-74eb938831506d0042cb",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 26 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m2 · Thank you for the offer. I've sent my shipping address. Could you please confirm the expected delivery date so I can slot the filming into my December calendar?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": "3 IG stories",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-460ebcfd6f2947cae894",
+      "as_of": "2026-12-19",
+      "rank": 18,
+      "drafted_reply": {
+        "subject": "Re: Winter Glow Campaign",
+        "body": "Hi Lumière Skin,\n\nJust following up on my last note. Do you have an update on shipping details?\n\nThanks,\nAmara Okafor"
+      }
+    },
+    {
+      "thread_id": "t-0d3ef15d96bfbda5f9b0",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 13 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m3 · Hi Mike, just checking in on the $1,300 quote for the February vlog. I need to book my travel logistics soon, so I wanted to confirm if WanderPack is able to move forward with this arrangement?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": "a video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-763ad7ef694de6f115fd",
+      "as_of": "2026-12-19",
+      "rank": 19,
+      "drafted_reply": {
+        "subject": "Re: Spring Travel Series Collaboration",
+        "body": "Hi Mike Stevens,\n\nJust following up on my last note. Are you still considering this collaboration?\n\nThanks,\nCasey O'Brien"
+      }
+    },
+    {
+      "thread_id": "t-a84f0e62ba640d721b30",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 21 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m2 · The project sounds fascinating. I can do the 3 reels for $2,500 given the research required for the architectural breakdown. Does that work for your budget?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$2,000",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": "m1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": {
+          "quote": "$2,000",
+          "message_id": "m1",
+          "amount": "2000",
+          "currency": "$"
+        },
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-ac81fa6ba0a07d68fbe1",
+      "as_of": "2026-12-19",
+      "rank": 20,
+      "drafted_reply": {
+        "subject": "Re: Partnership: Modular Home Series",
+        "body": "Hi EcoBuild Co,\n\nJust following up on my last note. Do you have an update on the proposed fee?\n\nThanks,\nSloane Rivers"
+      }
+    },
+    {
+      "thread_id": "t-68683dd741250e59bfa0",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 15 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m3 · Hi Chris, just checking in on the $1,400 proposal and the shipping timeline. I haven't received the tracking info yet, and the weekend filming slot is coming up. Can you confirm if the tool is on its way?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-f4b9b3da3d96ca67e5c8",
+      "as_of": "2026-12-19",
+      "rank": 21,
+      "drafted_reply": {
+        "subject": "Re: Weekend Workshop Series Sponsorship",
+        "body": "Hi Chris Evans,\n\nJust following up on my last note. Do you have an update on shipping details and the timeline?\n\nThanks,\nRiley Thompson"
+      }
+    },
+    {
+      "thread_id": "t-7a58fae6aefa6178e6c9",
+      "category": "gifting",
+      "priority": "normal",
+      "summary": "Product or unpaid offer.",
+      "next_action": "Ask whether paid work is possible for the required post.",
+      "missing_info": [],
+      "evidence": [
+        "m1 · We can offer a free sample in exchange for a post. Are you interested?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": "a post",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-c3df4320767bbb271809",
+      "as_of": "2026-12-19",
+      "rank": 22,
+      "drafted_reply": {
+        "subject": "Re: Collaboration",
+        "body": "Hi Night Fern,\n\nThanks for thinking of me! Is there a paid option for the requested content?\n\nThanks,\nIdris Orr"
+      }
+    },
+    {
+      "thread_id": "t-e4b146823ad542804401",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "No verified outstanding request in the follow-up window.",
+      "next_action": "Check who owes the next action before contacting the brand.",
+      "missing_info": [],
+      "evidence": [
+        "m2 · Could you send over the revised brief?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-0cfcc6752861b3579d74",
+      "as_of": "2026-12-19",
+      "rank": 23,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-8b59287dbd922db6fc04",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The brand lists alternative amounts. The applicable budget is unclear.",
+      "next_action": "Review the pricing options before drafting.",
+      "missing_info": [
+        "budget",
+        "deliverables",
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "m1 · We can offer $800 or $950 depending on usage. Can you review?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-60fb07a612b8514a77c2",
+      "as_of": "2026-12-19",
+      "rank": 24,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-b784f61b783a4b53a3b5",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The brand provided a payment update.",
+      "next_action": "Check the invoice and actual receipt before sending a reminder.",
+      "missing_info": [],
+      "evidence": [
+        "m3 · Files downloaded. The invoice payment is being processed."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-b3c0b365b7312392d87b",
+      "as_of": "2026-12-19",
+      "rank": 25,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-9bac6add0fc02ab11622",
+      "category": "paid_opportunity",
+      "priority": "low",
+      "summary": "The creator has already responded.",
+      "next_action": "Wait for the brand to respond or the agreed check-in date.",
+      "missing_info": [],
+      "evidence": [
+        "m2 · Could I see the brief?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "£480",
+        "deliverables": "a video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "waiting",
+      "term_sources": {
+        "budget": "m1",
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": {
+          "quote": "£480",
+          "message_id": "m1",
+          "amount": "480",
+          "currency": "GBP"
+        },
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-cf565483f0b2d7c64010",
+      "as_of": "2026-12-19",
+      "rank": 26,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-918c783db14407921247",
+      "category": "gifting",
+      "priority": "low",
+      "summary": "Product or unpaid offer.",
+      "next_action": "Review the gift privately. No post is required.",
+      "missing_info": [],
+      "evidence": [
+        "m1 · Can we send a complimentary chalk bag with no posting obligation?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-ff428e0a2fa417c9694b",
+      "as_of": "2026-12-19",
+      "rank": 27,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-e1e46c74fdd4fa4b9b19",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "m1 · This campaign was cancelled. Thanks for taking the call."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-94e7210ddd090e31dc2c",
+      "as_of": "2026-12-19",
+      "rank": 28,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-5c0300919258ba481dfd",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "m1 · We have gone with a different photographer."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-007138a76f2a695f0790",
+      "as_of": "2026-12-19",
+      "rank": 29,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "t-3fa5ee2ea437c09defec",
+      "category": "needs_review",
+      "priority": "low",
+      "summary": "The creator has already responded.",
+      "next_action": "Wait for the brand to respond or the agreed check-in date.",
+      "missing_info": [],
+      "evidence": [
+        "m2 · I need to check the dates myself first. I will circle back tomorrow."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "waiting",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "c-f123d0578445eb3ba325",
+      "as_of": "2026-12-19",
+      "rank": 30,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ]
+}

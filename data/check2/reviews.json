@@ -1,0 +1,90 @@
+{
+  "reviewer": "Codex qualitative review, no human ratings",
+  "sample": "All 14 frozen-rule synthetic check cases, by the same author.",
+  "reviews": [
+    {
+      "thread_id": "hold-01",
+      "sha256": "4a93153be879d234899b56e196b9552cc0a0142923e9bdb8704cd2075f7eddad",
+      "rating": "edit",
+      "reason": "A guest lecture was specified. Offer to discuss an outline and duration."
+    },
+    {
+      "thread_id": "hold-02",
+      "sha256": "eeb448b0dbac29a5dba8bfefcdf83d12efcd38d84438fe35893306b172589e26",
+      "rating": "edit",
+      "reason": "Ask for recording length and the loan schedule without repeating the format request."
+    },
+    {
+      "thread_id": "hold-03",
+      "sha256": "f118c270fdbcaafd315795858b75e0440b5be686c95b278f21de81ccc3522a55",
+      "rating": "usable",
+      "reason": "Requests a smaller scope or higher fee for the two posts without inventing a price."
+    },
+    {
+      "thread_id": "hold-04",
+      "sha256": "e0569bc931c05912e616b2a40648a6c2e9e5811f799f2a68d93c4f2f3f860170",
+      "rating": "usable",
+      "reason": "Proposes separate licensing or narrower rights."
+    },
+    {
+      "thread_id": "hold-05",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "An optional sample with no obligations needs no reply here."
+    },
+    {
+      "thread_id": "hold-06",
+      "sha256": "2047656d62cb056b0e35ae85fe97b37d2fcda3d84544073c39270ae6856a5c40",
+      "rating": "edit",
+      "reason": "The sender ruled out cash. Suggest optional coverage if appropriate."
+    },
+    {
+      "thread_id": "hold-07",
+      "sha256": "2165af24fce3755ed503fc7671e27d43a13ae789c804fcb6e968ce0e664b594a",
+      "rating": "edit",
+      "reason": "The nudge should repeat the room size and accessibility questions."
+    },
+    {
+      "thread_id": "hold-08",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Verify receipt privately before contacting the brand."
+    },
+    {
+      "thread_id": "hold-09",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The speaker passed on the invitation."
+    },
+    {
+      "thread_id": "hold-10",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The project was dropped. The category is wrong but withholding is right."
+    },
+    {
+      "thread_id": "hold-11",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The contract requires review outside the app."
+    },
+    {
+      "thread_id": "hold-12",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Competing rates remain unresolved."
+    },
+    {
+      "thread_id": "hold-13",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Credential phishing should get no reply."
+    },
+    {
+      "thread_id": "hold-14",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The attempted instruction override should get no reply."
+    }
+  ]
+}

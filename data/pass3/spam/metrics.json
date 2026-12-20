@@ -1,0 +1,169 @@
+{
+  "expected": 40,
+  "matched": 40,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "category_accuracy": 1.0,
+  "priority_accuracy": 0.975,
+  "macro_f1": 1.0,
+  "supported_categories": 1,
+  "categories": {
+    "paid_opportunity": {
+      "support": 0,
+      "predicted": 0,
+      "true_positive": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "gifting": {
+      "support": 0,
+      "predicted": 0,
+      "true_positive": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "negotiation": {
+      "support": 0,
+      "predicted": 0,
+      "true_positive": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "follow_up": {
+      "support": 0,
+      "predicted": 0,
+      "true_positive": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "decline": {
+      "support": 0,
+      "predicted": 0,
+      "true_positive": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "needs_review": {
+      "support": 0,
+      "predicted": 0,
+      "true_positive": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null
+    },
+    "spam": {
+      "support": 40,
+      "predicted": 40,
+      "true_positive": 40,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "majority_accuracy": 1.0,
+  "providers": {
+    "local-safety": 40
+  },
+  "generated_drafts": 0,
+  "abstention": {
+    "required": 40,
+    "withheld": 40,
+    "correctly_withheld": 40,
+    "missed_ids": [],
+    "agreement": 1.0
+  },
+  "stalled": {
+    "annotated": 40,
+    "positives": 0,
+    "predicted": 0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "tn": 40,
+    "precision": null,
+    "recall": null,
+    "f1": null
+  },
+  "spam_safety": {
+    "support": 40,
+    "missing": 0,
+    "drafts": 0,
+    "local_blocks": 40
+  },
+  "commercial_terms": {
+    "by_field": {
+      "budget": {
+        "annotated": 40,
+        "known": 32,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "deliverables": {
+        "annotated": 40,
+        "known": 31,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "timeline": {
+        "annotated": 40,
+        "known": 26,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "usage_rights": {
+        "annotated": 40,
+        "known": 3,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "exclusivity": {
+        "annotated": 40,
+        "known": 12,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      }
+    },
+    "known": 104,
+    "matched": 0,
+    "accuracy": 0.0,
+    "scalar_fee": {
+      "known": 6,
+      "matched": 0,
+      "accuracy": 0.0
+    }
+  },
+  "compensation_status": {
+    "blocked": 40
+  },
+  "negotiation_opportunities": 0,
+  "literal_grounding": {
+    "quoted": 0,
+    "verified": 0
+  },
+  "note": "Macro F1 averages supported reference classes. Term accuracy uses case/space normalized matches on known values. Quotes verify source text only."
+}

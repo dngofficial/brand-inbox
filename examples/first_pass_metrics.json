@@ -1,0 +1,73 @@
+{
+  "expected": 30,
+  "matched": 30,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "category_accuracy": 0.7333333333333333,
+  "priority_accuracy": 0.8,
+  "macro_f1": 0.7670068027210883,
+  "categories": {
+    "decline": {
+      "support": 4,
+      "precision": 0.75,
+      "recall": 0.75,
+      "f1": 0.75
+    },
+    "follow_up": {
+      "support": 4,
+      "precision": 0.8,
+      "recall": 1.0,
+      "f1": 0.8888888888888888
+    },
+    "gifting": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    },
+    "needs_review": {
+      "support": 5,
+      "precision": 0.4444444444444444,
+      "recall": 0.8,
+      "f1": 0.5714285714285714
+    },
+    "negotiation": {
+      "support": 4,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    },
+    "paid_opportunity": {
+      "support": 6,
+      "precision": 0.6666666666666666,
+      "recall": 0.3333333333333333,
+      "f1": 0.4444444444444444
+    },
+    "spam": {
+      "support": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "abstention": {
+    "required": 15,
+    "withheld": 17,
+    "correctly_withheld": 13,
+    "missed_ids": [
+      "h-24",
+      "h-29"
+    ],
+    "agreement": 0.8
+  },
+  "known_terms": {
+    "expected": 36,
+    "exact_matches": 25,
+    "false_positives": 0
+  },
+  "literal_grounding": {
+    "quoted": 27,
+    "verified": 27
+  },
+  "note": "Local label agreement. Exact quotes alone cannot establish that an offer is current or correctly interpreted."
+}

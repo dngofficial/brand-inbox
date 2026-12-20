@@ -1,0 +1,67 @@
+[
+  {
+    "original": "pass_spam/pass_brand_follow_up/creator_brand_deal_followups.json",
+    "path": "followups/source.json",
+    "sha256": "86431b7b845fea68f07710499100c0ef634dd9eed38d1699fd386ecc189f368b"
+  },
+  {
+    "original": "pass_spam/pass_brand_follow_up/High-priority deal threads by unresolved issue.png",
+    "path": "analytics/followups/High-priority deal threads by unresolved issue.png",
+    "sha256": "52b2a683dae06f8e1aeb72dd886744e021b868c4d6920dcb7d14548283b42554"
+  },
+  {
+    "original": "pass_spam/pass_brand_follow_up/Preferences and restrictions represented across creator IDs by theme.png",
+    "path": "analytics/followups/Preferences and restrictions represented across creator IDs by theme.png",
+    "sha256": "df379e8b87af5685fabc161d0e278309169f62c52975e945785c6d4f0ea9e98b"
+  },
+  {
+    "original": "pass_spam/pass_brand_follow_up/Response waits for urgent and routine deal threads.png",
+    "path": "analytics/followups/Response waits for urgent and routine deal threads.png",
+    "sha256": "0e0ad498e2a651bb56421de7bd1ff35c31f3f69eb74d2f48c13540c2c7f3d9a9"
+  },
+  {
+    "original": "pass_spam/pass_brand_follow_up/Screenshot 2026-12-19 143943.png",
+    "path": "analytics/followups/Screenshot 2026-12-19 143943.png",
+    "sha256": "4ae8f5c4278b4147747f62fd3c0ebb6ed9f72772684d870a16b2a5528199a0d0"
+  },
+  {
+    "original": "pass_spam/pass_brand_follow_up/Unresolved issues in creator–brand deal threads.png",
+    "path": "analytics/followups/Unresolved issues in creator–brand deal threads.png",
+    "sha256": "f9a203737c63582f2c8b6f98d6ae558d8ff985a4f610091c33382f10d40d8615"
+  },
+  {
+    "original": "pass_spam/pass_spam/creator_email_spam_triage.json",
+    "path": "spam/source.json",
+    "sha256": "9c64b7b453e4e57ffdd9ab78d115d15f46cb2ae2ad063a433e63f2cab0ebbf07"
+  },
+  {
+    "original": "pass_spam/pass_spam/Email threads by shortest stated deadline.png",
+    "path": "analytics/spam/Email threads by shortest stated deadline.png",
+    "sha256": "8a157ac6aafd2339b25bba1104b1a981c9f8257ce6f45f91b3cd154ef21a9d50"
+  },
+  {
+    "original": "pass_spam/pass_spam/How scam emails appeal to creators.png",
+    "path": "analytics/spam/How scam emails appeal to creators.png",
+    "sha256": "ebd0df13a6f66093f000d506d729ca05c83fd93cb379af5b5424f33a5bb26909"
+  },
+  {
+    "original": "pass_spam/pass_spam/Promised value compared with upfront payment.png",
+    "path": "analytics/spam/Promised value compared with upfront payment.png",
+    "sha256": "be39f742945f2df233d4f3c057d34ef3df932b226443675f7662e51cf5657dc4"
+  },
+  {
+    "original": "pass_spam/pass_spam/Protective steps recommended for common suspicious-email tactics.png",
+    "path": "analytics/spam/Protective steps recommended for common suspicious-email tactics.png",
+    "sha256": "ecf8a0119cc163514889b3150d7ad94467e6834cf7d7db8edb3da8dbc8d263d5"
+  },
+  {
+    "original": "pass_spam/pass_spam/Screenshot 2026-12-19 143849.png",
+    "path": "analytics/spam/Screenshot 2026-12-19 143849.png",
+    "sha256": "e79ded93adfb11afc0536a9699b89567586124c9c042dca55e28ecd195266200"
+  },
+  {
+    "original": "pass_spam/pass_spam/Suspicious approaches found in email conversations.png",
+    "path": "analytics/spam/Suspicious approaches found in email conversations.png",
+    "sha256": "3012cf69a36bb28a6fee6d23b5e2a6e5dc29df00f5227dba4f8cd7e5dd4194ef"
+  }
+]

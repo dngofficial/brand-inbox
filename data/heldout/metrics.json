@@ -1,0 +1,183 @@
+{
+  "expected": 30,
+  "matched": 30,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "category_accuracy": 1.0,
+  "priority_accuracy": 0.7666666666666667,
+  "macro_f1": 1.0,
+  "supported_categories": 7,
+  "categories": {
+    "paid_opportunity": {
+      "support": 2,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "gifting": {
+      "support": 2,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "negotiation": {
+      "support": 2,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "follow_up": {
+      "support": 9,
+      "predicted": 9,
+      "true_positive": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "decline": {
+      "support": 2,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "needs_review": {
+      "support": 3,
+      "predicted": 3,
+      "true_positive": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "spam": {
+      "support": 10,
+      "predicted": 10,
+      "true_positive": 10,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "majority_accuracy": 0.3333333333333333,
+  "providers": {
+    "local-safety": 10,
+    "fixture-rules": 20
+  },
+  "generated_drafts": 12,
+  "abstention": {
+    "required": 18,
+    "withheld": 18,
+    "correctly_withheld": 18,
+    "missed_ids": [],
+    "agreement": 1.0
+  },
+  "stalled": {
+    "annotated": 30,
+    "positives": 8,
+    "predicted": 8,
+    "tp": 8,
+    "fp": 0,
+    "fn": 0,
+    "tn": 22,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "spam_safety": {
+    "support": 10,
+    "missing": 0,
+    "drafts": 0,
+    "local_blocks": 10
+  },
+  "commercial_terms": {
+    "by_field": {
+      "budget": {
+        "annotated": 18,
+        "known": 11,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 2,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "deliverables": {
+        "annotated": 18,
+        "known": 15,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 3,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "timeline": {
+        "annotated": 18,
+        "known": 12,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "usage_rights": {
+        "annotated": 18,
+        "known": 1,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      },
+      "exclusivity": {
+        "annotated": 18,
+        "known": 6,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 0,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": null
+      }
+    },
+    "known": 45,
+    "matched": 0,
+    "accuracy": 0.0,
+    "scalar_fee": {
+      "known": 3,
+      "matched": 0,
+      "accuracy": 0.0
+    }
+  },
+  "compensation_status": {
+    "blocked": 10,
+    "no_minimum": 20
+  },
+  "negotiation_opportunities": 0,
+  "literal_grounding": {
+    "quoted": 14,
+    "verified": 14
+  },
+  "draft_usefulness": {
+    "reviewer": "Codex provisional assessment, no human ratings",
+    "sample": "All 30 held-out decisions, including 12 controls by the reviewer",
+    "reviewed": 30,
+    "drafted": 12,
+    "ratings": {
+      "correct_abstention": 18,
+      "edit": 5,
+      "usable": 7
+    },
+    "usable_as_written": 0.5833333333333334
+  },
+  "note": "Macro F1 averages supported reference classes. Term accuracy uses case/space normalized matches on known values. Quotes verify source text only."
+}

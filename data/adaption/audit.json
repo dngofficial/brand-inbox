@@ -1,0 +1,3715 @@
+{
+  "provenance": "Adaption creator_email_management pass 1, synthetic, unreviewed",
+  "records": 203,
+  "status_counts": {
+    "repaired": 199,
+    "rejected": 4
+  },
+  "threads": 199,
+  "creators": 199,
+  "evaluation_dates": 108,
+  "labels": 199,
+  "categories": {
+    "negotiation": 170,
+    "paid_opportunity": 3,
+    "decline": 11,
+    "needs_review": 11,
+    "gifting": 4
+  },
+  "changes": {
+    "preferences: string to list": 167,
+    "restrictions: string to list": 167,
+    "normalized evaluation timestamp": 64,
+    "assumed inbound user / creator assistant convention": 85,
+    "normalized message timestamps": 199,
+    "role user → brand": 137,
+    "role assistant → creator": 135,
+    "reference budget: int to text": 31,
+    "creator role assistant from sender identity": 52,
+    "renamed conflicting creator ID": 100,
+    "role brand_rep → brand": 4,
+    "renamed reused thread ID and remapped reference": 81,
+    "single label object to list": 1,
+    "preferences: object to named values": 16,
+    "completion: removed code fence": 1,
+    "creator role user from sender identity": 2,
+    "role external → brand": 1,
+    "role user → creator": 2,
+    "input: escaped inner nickname quotes on name line": 1,
+    "role assistant → brand": 1,
+    "example_replies: string to list": 1,
+    "restrictions: object to named values": 1
+  },
+  "rows": [
+    {
+      "row": 1,
+      "creator_ids": {
+        "cr_4402": "cr_4402"
+      },
+      "thread_ids": {
+        "th_7732": "th_7732"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 2,
+      "creator_ids": {
+        "c_045": "c_045"
+      },
+      "thread_ids": {
+        "t_045": "t_045"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 3,
+      "creator_ids": {
+        "c_08": "c_08"
+      },
+      "thread_ids": {
+        "t_808": "t_808"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 4,
+      "creator_ids": {
+        "cr_8821": "cr_8821"
+      },
+      "thread_ids": {
+        "th_9942": "th_9942"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 5,
+      "creator_ids": {
+        "cr_892": "cr_892"
+      },
+      "thread_ids": {
+        "th_4410": "th_4410"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 6,
+      "creator_ids": {},
+      "thread_ids": {},
+      "changes": [],
+      "status": "rejected",
+      "reason": "input: not a JSON record"
+    },
+    {
+      "row": 7,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r7"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized message timestamps",
+        "role brand_rep → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 8,
+      "creator_ids": {
+        "c_06": "c_06"
+      },
+      "thread_ids": {
+        "t_606": "t_606"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 9,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r9"
+      },
+      "thread_ids": {
+        "th_9942": "th_9942~r9"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 10,
+      "creator_ids": {
+        "c_044": "c_044"
+      },
+      "thread_ids": {
+        "t_044": "t_044"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 11,
+      "creator_ids": {
+        "cr_4402": "cr_4402~r11"
+      },
+      "thread_ids": {
+        "th_5510": "th_5510"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 12,
+      "creator_ids": {
+        "c_16": "c_16"
+      },
+      "thread_ids": {
+        "t_1616": "t_1616"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 13,
+      "creator_ids": {
+        "c_035": "c_035"
+      },
+      "thread_ids": {
+        "t_035": "t_035"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 14,
+      "creator_ids": {
+        "c_017": "c_017"
+      },
+      "thread_ids": {
+        "t_017": "t_017"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 15,
+      "creator_ids": {
+        "cr_4433": "cr_4433"
+      },
+      "thread_ids": {
+        "th_2298": "th_2298"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role assistant → creator",
+        "role user → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 16,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r16"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r16"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 17,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r17"
+      },
+      "thread_ids": {
+        "th_9932": "th_9932"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 18,
+      "creator_ids": {
+        "c_023": "c_023"
+      },
+      "thread_ids": {
+        "t_023": "t_023"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 19,
+      "creator_ids": {
+        "c_09": "c_09"
+      },
+      "thread_ids": {
+        "t_909": "t_909"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 20,
+      "creator_ids": {
+        "c_002": "c_002"
+      },
+      "thread_ids": {
+        "t_002": "t_002"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "single label object to list"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 21,
+      "creator_ids": {
+        "cr_6654": "cr_6654"
+      },
+      "thread_ids": {
+        "th_8876": "th_8876"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 22,
+      "creator_ids": {
+        "c_14": "c_14"
+      },
+      "thread_ids": {
+        "t_141": "t_141"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 23,
+      "creator_ids": {
+        "cr_8921": "cr_8921"
+      },
+      "thread_ids": {
+        "th_4402": "th_4402"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 24,
+      "creator_ids": {
+        "c_16": "c_16~r24"
+      },
+      "thread_ids": {
+        "t_161": "t_161"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 25,
+      "creator_ids": {
+        "cr_4402": "cr_4402~r25"
+      },
+      "thread_ids": {
+        "th_7732": "th_7732~r25"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 26,
+      "creator_ids": {
+        "c_02": "c_02"
+      },
+      "thread_ids": {
+        "t_202": "t_202"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "normalized evaluation timestamp",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 27,
+      "creator_ids": {
+        "cr_892": "cr_892~r27"
+      },
+      "thread_ids": {
+        "th_4421": "th_4421"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 28,
+      "creator_ids": {
+        "c_041": "c_041"
+      },
+      "thread_ids": {
+        "t_041": "t_041"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 29,
+      "creator_ids": {
+        "c_07": "c_07"
+      },
+      "thread_ids": {
+        "t_707": "t_707"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 30,
+      "creator_ids": {
+        "c_07": "c_07~r30"
+      },
+      "thread_ids": {
+        "t_707": "t_707~r30"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 31,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r31"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r31"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 32,
+      "creator_ids": {
+        "c_018": "c_018"
+      },
+      "thread_ids": {
+        "t_018": "t_018"
+      },
+      "changes": [
+        "completion: removed code fence",
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 33,
+      "creator_ids": {
+        "cr_7719": "cr_7719"
+      },
+      "thread_ids": {
+        "th_6652": "th_6652"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 34,
+      "creator_ids": {
+        "c_15": "c_15"
+      },
+      "thread_ids": {
+        "t_115": "t_115"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "normalized evaluation timestamp",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 35,
+      "creator_ids": {
+        "c_003": "c_003"
+      },
+      "thread_ids": {
+        "t_003": "t_003"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 36,
+      "creator_ids": {
+        "c_004": "c_004"
+      },
+      "thread_ids": {
+        "t_004": "t_004"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 37,
+      "creator_ids": {
+        "c_009": "c_009"
+      },
+      "thread_ids": {
+        "t_009": "t_009"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 38,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r38"
+      },
+      "thread_ids": {
+        "th_9901": "th_9901"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 39,
+      "creator_ids": {},
+      "thread_ids": {},
+      "changes": [],
+      "status": "rejected",
+      "reason": "input: not a JSON record"
+    },
+    {
+      "row": 40,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r40"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r40"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 41,
+      "creator_ids": {
+        "c_015": "c_015"
+      },
+      "thread_ids": {
+        "t_015": "t_015"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 42,
+      "creator_ids": {
+        "c_10": "c_10"
+      },
+      "thread_ids": {
+        "t_1010": "t_1010"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 43,
+      "creator_ids": {
+        "c_016": "c_016"
+      },
+      "thread_ids": {
+        "t_016": "t_016"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 44,
+      "creator_ids": {
+        "cr_9988": "cr_9988"
+      },
+      "thread_ids": {
+        "th_1123": "th_1123"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 45,
+      "creator_ids": {
+        "cr_7733": "cr_7733"
+      },
+      "thread_ids": {
+        "th_3391": "th_3391"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 46,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r46"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r46"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 47,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r47"
+      },
+      "thread_ids": {
+        "th_9942": "th_9942~r47"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 48,
+      "creator_ids": {
+        "cr_892": "cr_892~r48"
+      },
+      "thread_ids": {
+        "th_441": "th_441"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 49,
+      "creator_ids": {
+        "c_13": "c_13"
+      },
+      "thread_ids": {
+        "t_1313": "t_1313"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 50,
+      "creator_ids": {
+        "c_030": "c_030"
+      },
+      "thread_ids": {
+        "t_030": "t_030"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 51,
+      "creator_ids": {},
+      "thread_ids": {},
+      "changes": [],
+      "status": "rejected",
+      "reason": "input: not a JSON record"
+    },
+    {
+      "row": 52,
+      "creator_ids": {
+        "cr_892": "cr_892~r52"
+      },
+      "thread_ids": {
+        "th_4410": "th_4410~r52"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 53,
+      "creator_ids": {
+        "cr_305": "cr_305"
+      },
+      "thread_ids": {
+        "th_9982": "th_9982"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 54,
+      "creator_ids": {
+        "cr_1192": "cr_1192"
+      },
+      "thread_ids": {
+        "th_8842": "th_8842"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 55,
+      "creator_ids": {
+        "cr_4402": "cr_4402~r55"
+      },
+      "thread_ids": {
+        "th_7733": "th_7733"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 56,
+      "creator_ids": {
+        "cr_3321": "cr_3321"
+      },
+      "thread_ids": {
+        "th_1109": "th_1109"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 57,
+      "creator_ids": {
+        "c_08": "c_08~r57"
+      },
+      "thread_ids": {
+        "t_808": "t_808~r57"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 58,
+      "creator_ids": {
+        "cr_445": "cr_445"
+      },
+      "thread_ids": {
+        "th_7723": "th_7723"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 59,
+      "creator_ids": {
+        "CR-8821": "CR-8821"
+      },
+      "thread_ids": {
+        "THR-9921": "THR-9921"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 60,
+      "creator_ids": {
+        "cr_892": "cr_892~r60"
+      },
+      "thread_ids": {
+        "th_4421": "th_4421~r60"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "role brand_rep → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 61,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r61"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r61"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 62,
+      "creator_ids": {
+        "cr_1192": "cr_1192~r62"
+      },
+      "thread_ids": {
+        "th_5541": "th_5541"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 63,
+      "creator_ids": {
+        "cr_3310": "cr_3310"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r63"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 64,
+      "creator_ids": {
+        "c_11": "c_11"
+      },
+      "thread_ids": {
+        "t_111": "t_111"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 65,
+      "creator_ids": {
+        "c_006": "c_006"
+      },
+      "thread_ids": {
+        "t_006": "t_006"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 66,
+      "creator_ids": {
+        "c_02": "c_02~r66"
+      },
+      "thread_ids": {
+        "t_202": "t_202~r66"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 67,
+      "creator_ids": {
+        "c_040": "c_040"
+      },
+      "thread_ids": {
+        "t_040": "t_040"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 68,
+      "creator_ids": {
+        "CR-8821": "CR-8821~r68"
+      },
+      "thread_ids": {
+        "TH-9902": "TH-9902"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "creator role user from sender identity",
+        "normalized message timestamps",
+        "role external → brand",
+        "role user → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 69,
+      "creator_ids": {
+        "cr_4452": "cr_4452"
+      },
+      "thread_ids": {
+        "th_7733": "th_7733~r69"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 70,
+      "creator_ids": {
+        "c_08": "c_08~r70"
+      },
+      "thread_ids": {
+        "t_808": "t_808~r70"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 71,
+      "creator_ids": {
+        "c_031": "c_031"
+      },
+      "thread_ids": {
+        "t_031": "t_031"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 72,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r72"
+      },
+      "thread_ids": {
+        "th_9901": "th_9901~r72"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 73,
+      "creator_ids": {
+        "c_04": "c_04"
+      },
+      "thread_ids": {
+        "t_404": "t_404"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 74,
+      "creator_ids": {
+        "cr_892": "cr_892~r74"
+      },
+      "thread_ids": {
+        "th_4410": "th_4410~r74"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 75,
+      "creator_ids": {
+        "CR-8821": "CR-8821~r75"
+      },
+      "thread_ids": {
+        "TH-9921": "TH-9921"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 76,
+      "creator_ids": {
+        "cr_5561": "cr_5561"
+      },
+      "thread_ids": {
+        "th_2274": "th_2274"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 77,
+      "creator_ids": {
+        "cr_4402": "cr_4402~r77"
+      },
+      "thread_ids": {
+        "th_7733": "th_7733~r77"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 78,
+      "creator_ids": {
+        "cr_4402": "cr_4402~r78"
+      },
+      "thread_ids": {
+        "th_7732": "th_7732~r78"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 79,
+      "creator_ids": {
+        "c_07": "c_07~r79"
+      },
+      "thread_ids": {
+        "t_707": "t_707~r79"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 80,
+      "creator_ids": {
+        "cr_6673": "cr_6673"
+      },
+      "thread_ids": {
+        "th_4419": "th_4419"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 81,
+      "creator_ids": {
+        "c_13": "c_13~r81"
+      },
+      "thread_ids": {
+        "t_113": "t_113"
+      },
+      "changes": [
+        "input: escaped inner nickname quotes on name line",
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 82,
+      "creator_ids": {
+        "c_043": "c_043"
+      },
+      "thread_ids": {
+        "t_043": "t_043"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 83,
+      "creator_ids": {
+        "cr_4402": "cr_4402~r83"
+      },
+      "thread_ids": {
+        "th_7733": "th_7733~r83"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 84,
+      "creator_ids": {
+        "c_020": "c_020"
+      },
+      "thread_ids": {
+        "t_020": "t_020"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 85,
+      "creator_ids": {
+        "c_14": "c_14~r85"
+      },
+      "thread_ids": {
+        "t_114": "t_114"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 86,
+      "creator_ids": {
+        "cr_892": "cr_892~r86"
+      },
+      "thread_ids": {
+        "th_5510": "th_5510~r86"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 87,
+      "creator_ids": {
+        "c_12": "c_12"
+      },
+      "thread_ids": {
+        "t_1212": "t_1212"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 88,
+      "creator_ids": {
+        "c_022": "c_022"
+      },
+      "thread_ids": {
+        "t_022": "t_022"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 89,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r89"
+      },
+      "thread_ids": {
+        "th_9942": "th_9942~r89"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 90,
+      "creator_ids": {
+        "c_12": "c_12~r90"
+      },
+      "thread_ids": {
+        "t_121": "t_121"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 91,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r91"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r91"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 92,
+      "creator_ids": {
+        "cr_1129": "cr_1129"
+      },
+      "thread_ids": {
+        "th_5544": "th_5544"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 93,
+      "creator_ids": {
+        "c_03": "c_03"
+      },
+      "thread_ids": {
+        "t_303": "t_303"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 94,
+      "creator_ids": {
+        "cr_3391": "cr_3391"
+      },
+      "thread_ids": {
+        "th_2284": "th_2284"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 95,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r95"
+      },
+      "thread_ids": {
+        "th_9902": "th_9902"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 96,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r96"
+      },
+      "thread_ids": {
+        "th_9901": "th_9901~r96"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 97,
+      "creator_ids": {
+        "cr_892": "cr_892~r97"
+      },
+      "thread_ids": {
+        "th_551": "th_551"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 98,
+      "creator_ids": {
+        "c_06": "c_06~r98"
+      },
+      "thread_ids": {
+        "t_606": "t_606~r98"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 99,
+      "creator_ids": {
+        "c_10": "c_10~r99"
+      },
+      "thread_ids": {
+        "t_110": "t_110"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 100,
+      "creator_ids": {
+        "c_15": "c_15~r100"
+      },
+      "thread_ids": {
+        "t_151": "t_151"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 101,
+      "creator_ids": {
+        "c_11": "c_11~r101"
+      },
+      "thread_ids": {
+        "t_111": "t_111~r101"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 102,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r102"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r102"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role user from sender identity",
+        "normalized message timestamps",
+        "role user → creator",
+        "role assistant → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 103,
+      "creator_ids": {
+        "c_01": "c_01"
+      },
+      "thread_ids": {
+        "t_101": "t_101"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 104,
+      "creator_ids": {
+        "cr_892": "cr_892~r104"
+      },
+      "thread_ids": {
+        "th_441": "th_441~r104"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 105,
+      "creator_ids": {
+        "c_038": "c_038"
+      },
+      "thread_ids": {
+        "t_038": "t_038"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 106,
+      "creator_ids": {
+        "c_001": "c_001"
+      },
+      "thread_ids": {
+        "t_001": "t_001"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 107,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r107"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r107"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "example_replies: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 108,
+      "creator_ids": {
+        "cr_2210": "cr_2210"
+      },
+      "thread_ids": {
+        "th_6654": "th_6654"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 109,
+      "creator_ids": {
+        "cr_892": "cr_892~r109"
+      },
+      "thread_ids": {
+        "th_5510": "th_5510~r109"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 110,
+      "creator_ids": {
+        "CR-8821": "CR-8821~r110"
+      },
+      "thread_ids": {
+        "TH-9921": "TH-9921~r110"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 111,
+      "creator_ids": {
+        "cr_892": "cr_892~r111"
+      },
+      "thread_ids": {
+        "th_5510": "th_5510~r111"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "restrictions: object to named values",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 112,
+      "creator_ids": {
+        "cr_7765": "cr_7765"
+      },
+      "thread_ids": {
+        "th_4456": "th_4456"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 113,
+      "creator_ids": {
+        "cr_892": "cr_892~r113"
+      },
+      "thread_ids": {
+        "th_441": "th_441~r113"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 114,
+      "creator_ids": {
+        "c_034": "c_034"
+      },
+      "thread_ids": {
+        "t_034": "t_034"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 115,
+      "creator_ids": {
+        "cr_892": "cr_892~r115"
+      },
+      "thread_ids": {
+        "th_4410": "th_4410~r115"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 116,
+      "creator_ids": {
+        "CR-8821": "CR-8821~r116"
+      },
+      "thread_ids": {
+        "TH-9921": "TH-9921~r116"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 117,
+      "creator_ids": {
+        "c_024": "c_024"
+      },
+      "thread_ids": {
+        "t_024": "t_024"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 118,
+      "creator_ids": {
+        "CR-892": "CR-892"
+      },
+      "thread_ids": {
+        "THR-441": "THR-441"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 119,
+      "creator_ids": {
+        "c_10": "c_10~r119"
+      },
+      "thread_ids": {
+        "t_110": "t_110~r119"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 120,
+      "creator_ids": {
+        "cr_892": "cr_892~r120"
+      },
+      "thread_ids": {
+        "th_4410": "th_4410~r120"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 121,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r121"
+      },
+      "thread_ids": {
+        "th_9942": "th_9942~r121"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 122,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r122"
+      },
+      "thread_ids": {
+        "th_9942": "th_9942~r122"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 123,
+      "creator_ids": {
+        "c_01": "c_01~r123"
+      },
+      "thread_ids": {
+        "t_101": "t_101~r123"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 124,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r124"
+      },
+      "thread_ids": {
+        "th_9901": "th_9901~r124"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 125,
+      "creator_ids": {
+        "c_014": "c_014"
+      },
+      "thread_ids": {
+        "t_014": "t_014"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 126,
+      "creator_ids": {
+        "c_008": "c_008"
+      },
+      "thread_ids": {
+        "t_008": "t_008"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 127,
+      "creator_ids": {
+        "c_046": "c_046"
+      },
+      "thread_ids": {
+        "t_046": "t_046"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 128,
+      "creator_ids": {
+        "cr_892": "cr_892~r128"
+      },
+      "thread_ids": {
+        "th_4410": "th_4410~r128"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 129,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r129"
+      },
+      "thread_ids": {
+        "th_9942": "th_9942~r129"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 130,
+      "creator_ids": {
+        "c_032": "c_032"
+      },
+      "thread_ids": {
+        "t_032": "t_032"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 131,
+      "creator_ids": {
+        "c_026": "c_026"
+      },
+      "thread_ids": {
+        "t_026": "t_026"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 132,
+      "creator_ids": {
+        "c_005": "c_005"
+      },
+      "thread_ids": {
+        "t_005": "t_005"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 133,
+      "creator_ids": {
+        "cr_892": "cr_892~r133"
+      },
+      "thread_ids": {
+        "th_441": "th_441~r133"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 134,
+      "creator_ids": {
+        "c_007": "c_007"
+      },
+      "thread_ids": {
+        "t_007": "t_007"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 135,
+      "creator_ids": {
+        "c_025": "c_025"
+      },
+      "thread_ids": {
+        "t_025": "t_025"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 136,
+      "creator_ids": {
+        "cr_3388": "cr_3388"
+      },
+      "thread_ids": {
+        "th_2299": "th_2299"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 137,
+      "creator_ids": {
+        "cr_1192": "cr_1192~r137"
+      },
+      "thread_ids": {
+        "th_5541": "th_5541~r137"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 138,
+      "creator_ids": {
+        "c_15": "c_15~r138"
+      },
+      "thread_ids": {
+        "t_1515": "t_1515"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 139,
+      "creator_ids": {
+        "cr_3391": "cr_3391~r139"
+      },
+      "thread_ids": {
+        "th_2218": "th_2218"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 140,
+      "creator_ids": {
+        "c_010": "c_010"
+      },
+      "thread_ids": {
+        "t_010": "t_010"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 141,
+      "creator_ids": {
+        "CR-8821": "CR-8821~r141"
+      },
+      "thread_ids": {
+        "TH-9921": "TH-9921~r141"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 142,
+      "creator_ids": {
+        "c_13": "c_13~r142"
+      },
+      "thread_ids": {
+        "t_131": "t_131"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 143,
+      "creator_ids": {
+        "c_06": "c_06~r143"
+      },
+      "thread_ids": {
+        "t_606": "t_606~r143"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 144,
+      "creator_ids": {
+        "cr_5502": "cr_5502"
+      },
+      "thread_ids": {
+        "th_3341": "th_3341"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 145,
+      "creator_ids": {
+        "c_047": "c_047"
+      },
+      "thread_ids": {
+        "t_047": "t_047"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 146,
+      "creator_ids": {
+        "c_02": "c_02~r146"
+      },
+      "thread_ids": {
+        "t_202": "t_202~r146"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 147,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r147"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r147"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 148,
+      "creator_ids": {
+        "c_042": "c_042"
+      },
+      "thread_ids": {
+        "t_042": "t_042"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 149,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r149"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r149"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "role brand_rep → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 150,
+      "creator_ids": {
+        "c_019": "c_019"
+      },
+      "thread_ids": {
+        "t_019": "t_019"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 151,
+      "creator_ids": {
+        "cr_774": "cr_774"
+      },
+      "thread_ids": {
+        "th_3309": "th_3309"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 152,
+      "creator_ids": {
+        "c_09": "c_09~r152"
+      },
+      "thread_ids": {
+        "t_909": "t_909~r152"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 153,
+      "creator_ids": {
+        "cr_5542": "cr_5542"
+      },
+      "thread_ids": {
+        "th_7733": "th_7733~r153"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 154,
+      "creator_ids": {
+        "c_021": "c_021"
+      },
+      "thread_ids": {
+        "t_021": "t_021"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 155,
+      "creator_ids": {
+        "c_012": "c_012"
+      },
+      "thread_ids": {
+        "t_012": "t_012"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 156,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r156"
+      },
+      "thread_ids": {
+        "th_9932": "th_9932~r156"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 157,
+      "creator_ids": {
+        "cr_892": "cr_892~r157"
+      },
+      "thread_ids": {
+        "th_4421": "th_4421~r157"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 158,
+      "creator_ids": {
+        "c_011": "c_011"
+      },
+      "thread_ids": {
+        "t_011": "t_011"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 159,
+      "creator_ids": {
+        "cr_892": "cr_892~r159"
+      },
+      "thread_ids": {
+        "th_5510": "th_5510~r159"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 160,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r160"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r160"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 161,
+      "creator_ids": {
+        "c_09": "c_09~r161"
+      },
+      "thread_ids": {
+        "t_909": "t_909~r161"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 162,
+      "creator_ids": {
+        "INF-8821": "INF-8821"
+      },
+      "thread_ids": {
+        "THR-9921": "THR-9921~r162"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 163,
+      "creator_ids": {
+        "c_11": "c_11~r163"
+      },
+      "thread_ids": {
+        "t_1111": "t_1111"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 164,
+      "creator_ids": {
+        "c_12": "c_12~r164"
+      },
+      "thread_ids": {
+        "t_112": "t_112"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 165,
+      "creator_ids": {
+        "cr_892": "cr_892~r165"
+      },
+      "thread_ids": {
+        "th_4410": "th_4410~r165"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 166,
+      "creator_ids": {
+        "c_033": "c_033"
+      },
+      "thread_ids": {
+        "t_033": "t_033"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 167,
+      "creator_ids": {
+        "c_04": "c_04~r167"
+      },
+      "thread_ids": {
+        "t_404": "t_404~r167"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 168,
+      "creator_ids": {
+        "cr_3321": "cr_3321~r168"
+      },
+      "thread_ids": {
+        "th_2219": "th_2219"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 169,
+      "creator_ids": {
+        "c_04": "c_04~r169"
+      },
+      "thread_ids": {
+        "t_404": "t_404~r169"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 170,
+      "creator_ids": {
+        "c_027": "c_027"
+      },
+      "thread_ids": {
+        "t_027": "t_027"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 171,
+      "creator_ids": {
+        "c_05": "c_05"
+      },
+      "thread_ids": {
+        "t_505": "t_505"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 172,
+      "creator_ids": {
+        "c_03": "c_03~r172"
+      },
+      "thread_ids": {
+        "t_303": "t_303~r172"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 173,
+      "creator_ids": {
+        "c_01": "c_01~r173"
+      },
+      "thread_ids": {
+        "t_101": "t_101~r173"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 174,
+      "creator_ids": {
+        "cr_892": "cr_892~r174"
+      },
+      "thread_ids": {
+        "th_5510": "th_5510~r174"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 175,
+      "creator_ids": {},
+      "thread_ids": {},
+      "changes": [],
+      "status": "rejected",
+      "reason": "input: not a JSON record"
+    },
+    {
+      "row": 176,
+      "creator_ids": {
+        "cr_9981": "cr_9981"
+      },
+      "thread_ids": {
+        "th_1123": "th_1123~r176"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 177,
+      "creator_ids": {
+        "c_03": "c_03~r177"
+      },
+      "thread_ids": {
+        "t_303": "t_303~r177"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 178,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r178"
+      },
+      "thread_ids": {
+        "th_9901": "th_9901~r178"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 179,
+      "creator_ids": {
+        "c_013": "c_013"
+      },
+      "thread_ids": {
+        "t_013": "t_013"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 180,
+      "creator_ids": {
+        "cr_892": "cr_892~r180"
+      },
+      "thread_ids": {
+        "th_551": "th_551~r180"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 181,
+      "creator_ids": {
+        "cr_5591": "cr_5591"
+      },
+      "thread_ids": {
+        "th_3341": "th_3341~r181"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 182,
+      "creator_ids": {
+        "cr_6789": "cr_6789"
+      },
+      "thread_ids": {
+        "th_4432": "th_4432"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 183,
+      "creator_ids": {
+        "c_05": "c_05~r183"
+      },
+      "thread_ids": {
+        "t_505": "t_505~r183"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 184,
+      "creator_ids": {
+        "c_05": "c_05~r184"
+      },
+      "thread_ids": {
+        "t_505": "t_505~r184"
+      },
+      "changes": [
+        "preferences: object to named values",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 185,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r185"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r185"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 186,
+      "creator_ids": {
+        "cr_112": "cr_112"
+      },
+      "thread_ids": {
+        "th_5501": "th_5501"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 187,
+      "creator_ids": {
+        "cr_1190": "cr_1190"
+      },
+      "thread_ids": {
+        "th_5543": "th_5543"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 188,
+      "creator_ids": {
+        "c_037": "c_037"
+      },
+      "thread_ids": {
+        "t_037": "t_037"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 189,
+      "creator_ids": {
+        "c_036": "c_036"
+      },
+      "thread_ids": {
+        "t_036": "t_036"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 190,
+      "creator_ids": {
+        "c_028": "c_028"
+      },
+      "thread_ids": {
+        "t_028": "t_028"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 191,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r191"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r191"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 192,
+      "creator_ids": {
+        "cr_9934": "cr_9934"
+      },
+      "thread_ids": {
+        "th_6653": "th_6653"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 193,
+      "creator_ids": {
+        "c_039": "c_039"
+      },
+      "thread_ids": {
+        "t_039": "t_039"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 194,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r194"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r194"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps",
+        "role brand_rep → brand"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 195,
+      "creator_ids": {
+        "cr_1129": "cr_1129~r195"
+      },
+      "thread_ids": {
+        "th_5501": "th_5501~r195"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 196,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r196"
+      },
+      "thread_ids": {
+        "th_9901": "th_9901~r196"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 197,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r197"
+      },
+      "thread_ids": {
+        "th_9902": "th_9902~r197"
+      },
+      "changes": [
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 198,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r198"
+      },
+      "thread_ids": {
+        "th_992": "th_992"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 199,
+      "creator_ids": {
+        "c_892": "c_892"
+      },
+      "thread_ids": {
+        "t_441": "t_441"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 200,
+      "creator_ids": {
+        "c_14": "c_14~r200"
+      },
+      "thread_ids": {
+        "t_1414": "t_1414"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "normalized evaluation timestamp",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 201,
+      "creator_ids": {
+        "cr_8821": "cr_8821~r201"
+      },
+      "thread_ids": {
+        "th_9921": "th_9921~r201"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "creator role assistant from sender identity",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator",
+        "reference budget: int to text"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 202,
+      "creator_ids": {
+        "c_029": "c_029"
+      },
+      "thread_ids": {
+        "t_029": "t_029"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "assumed inbound user / creator assistant convention",
+        "normalized message timestamps",
+        "role user → brand",
+        "role assistant → creator"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 203,
+      "creator_ids": {
+        "cr_1109": "cr_1109"
+      },
+      "thread_ids": {
+        "th_5541": "th_5541~r203"
+      },
+      "changes": [
+        "preferences: string to list",
+        "restrictions: string to list",
+        "renamed reused thread ID and remapped reference",
+        "normalized message timestamps"
+      ],
+      "status": "repaired"
+    }
+  ],
+  "sha256": "2dff593eb574fc821a53952d88610b2ffbf998aad4bf8de2147f8e83ef5ffbf0"
+}

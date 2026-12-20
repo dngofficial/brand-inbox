@@ -1,0 +1,2582 @@
+{
+  "shared_creator_names": [
+    "alex chen",
+    "alex rivera",
+    "arjun mehta",
+    "chef julian",
+    "chef marco",
+    "david chen",
+    "duckie",
+    "elara vance",
+    "elena ross",
+    "elena rossi",
+    "elena vance",
+    "jasmine thorne",
+    "jax miller",
+    "jordan lee",
+    "jordan rivera",
+    "jules rivera",
+    "leo vance",
+    "marcus chen",
+    "marcus thorne",
+    "maya lin",
+    "priya patel",
+    "priya sharma",
+    "sarah jenkins",
+    "sneha kapoor",
+    "sophie chen",
+    "travel with tara",
+    "vikram singh"
+  ],
+  "exact_conversations": [],
+  "possible_duplicates": [],
+  "method": "Normalized roles and text for exact duplicates. Word trigram Jaccard >= 0.65 for pairs with at least 8 trigrams.",
+  "shared_creator_names_by_pair": {
+    "1/2": [
+      "alex chen",
+      "alex rivera",
+      "arjun mehta",
+      "chef julian",
+      "david chen",
+      "elara vance",
+      "elena ross",
+      "elena rossi",
+      "elena vance",
+      "jax miller",
+      "jordan lee",
+      "jules rivera",
+      "marcus chen",
+      "marcus thorne",
+      "maya lin",
+      "priya patel",
+      "priya sharma",
+      "sarah jenkins",
+      "sneha kapoor",
+      "travel with tara",
+      "vikram singh"
+    ],
+    "1/3": [
+      "alex chen",
+      "chef marco",
+      "elena ross",
+      "elena vance",
+      "marcus chen",
+      "marcus thorne",
+      "priya patel"
+    ],
+    "1/4": [
+      "alex rivera",
+      "chef julian",
+      "duckie",
+      "elena ross",
+      "elena rossi",
+      "jasmine thorne",
+      "jordan lee",
+      "jordan rivera",
+      "leo vance",
+      "marcus chen",
+      "marcus thorne",
+      "maya lin",
+      "priya patel",
+      "sarah jenkins",
+      "sophie chen"
+    ],
+    "2/3": [
+      "alex chen",
+      "dev patel",
+      "elena ross",
+      "elena rostova",
+      "elena vance",
+      "marcus chen",
+      "marcus johnson",
+      "marcus thorne",
+      "priya patel"
+    ],
+    "2/4": [
+      "alex kim",
+      "alex rivera",
+      "carlos mendez",
+      "chef julian",
+      "elena ross",
+      "elena rossi",
+      "jordan lee",
+      "jules chen",
+      "lily chen",
+      "marcus chen",
+      "marcus thorne",
+      "maya lin",
+      "priya patel",
+      "priya singh",
+      "samira patel",
+      "sarah jenkins",
+      "sloane tech"
+    ],
+    "3/4": [
+      "elena ross",
+      "marcus chen",
+      "marcus thorne",
+      "priya patel"
+    ]
+  },
+  "threads": 541,
+  "categories": {
+    "negotiation": 170,
+    "paid_opportunity": 89,
+    "decline": 50,
+    "needs_review": 41,
+    "gifting": 28,
+    "spam": 45,
+    "follow_up": 118
+  },
+  "sources": {
+    "th_7732": {
+      "batch": 1,
+      "row": 1
+    },
+    "t_045": {
+      "batch": 1,
+      "row": 2
+    },
+    "t_808": {
+      "batch": 1,
+      "row": 3
+    },
+    "th_9942": {
+      "batch": 1,
+      "row": 4
+    },
+    "th_4410": {
+      "batch": 1,
+      "row": 5
+    },
+    "th_9921": {
+      "batch": 1,
+      "row": 7
+    },
+    "t_606": {
+      "batch": 1,
+      "row": 8
+    },
+    "th_9942~r9": {
+      "batch": 1,
+      "row": 9
+    },
+    "t_044": {
+      "batch": 1,
+      "row": 10
+    },
+    "th_5510": {
+      "batch": 1,
+      "row": 11
+    },
+    "t_1616": {
+      "batch": 1,
+      "row": 12
+    },
+    "t_035": {
+      "batch": 1,
+      "row": 13
+    },
+    "t_017": {
+      "batch": 1,
+      "row": 14
+    },
+    "th_2298": {
+      "batch": 1,
+      "row": 15
+    },
+    "th_9921~r16": {
+      "batch": 1,
+      "row": 16
+    },
+    "th_9932": {
+      "batch": 1,
+      "row": 17
+    },
+    "t_023": {
+      "batch": 1,
+      "row": 18
+    },
+    "t_909": {
+      "batch": 1,
+      "row": 19
+    },
+    "t_002": {
+      "batch": 1,
+      "row": 20
+    },
+    "th_8876": {
+      "batch": 1,
+      "row": 21
+    },
+    "t_141": {
+      "batch": 1,
+      "row": 22
+    },
+    "th_4402": {
+      "batch": 1,
+      "row": 23
+    },
+    "t_161": {
+      "batch": 1,
+      "row": 24
+    },
+    "th_7732~r25": {
+      "batch": 1,
+      "row": 25
+    },
+    "t_202": {
+      "batch": 1,
+      "row": 26
+    },
+    "th_4421": {
+      "batch": 1,
+      "row": 27
+    },
+    "t_041": {
+      "batch": 1,
+      "row": 28
+    },
+    "t_707": {
+      "batch": 1,
+      "row": 29
+    },
+    "t_707~r30": {
+      "batch": 1,
+      "row": 30
+    },
+    "th_9921~r31": {
+      "batch": 1,
+      "row": 31
+    },
+    "t_018": {
+      "batch": 1,
+      "row": 32
+    },
+    "th_6652": {
+      "batch": 1,
+      "row": 33
+    },
+    "t_115": {
+      "batch": 1,
+      "row": 34
+    },
+    "t_003": {
+      "batch": 1,
+      "row": 35
+    },
+    "t_004": {
+      "batch": 1,
+      "row": 36
+    },
+    "t_009": {
+      "batch": 1,
+      "row": 37
+    },
+    "th_9901": {
+      "batch": 1,
+      "row": 38
+    },
+    "th_9921~r40": {
+      "batch": 1,
+      "row": 40
+    },
+    "t_015": {
+      "batch": 1,
+      "row": 41
+    },
+    "t_1010": {
+      "batch": 1,
+      "row": 42
+    },
+    "t_016": {
+      "batch": 1,
+      "row": 43
+    },
+    "th_1123": {
+      "batch": 1,
+      "row": 44
+    },
+    "th_3391": {
+      "batch": 1,
+      "row": 45
+    },
+    "th_9921~r46": {
+      "batch": 1,
+      "row": 46
+    },
+    "th_9942~r47": {
+      "batch": 1,
+      "row": 47
+    },
+    "th_441": {
+      "batch": 1,
+      "row": 48
+    },
+    "t_1313": {
+      "batch": 1,
+      "row": 49
+    },
+    "t_030": {
+      "batch": 1,
+      "row": 50
+    },
+    "th_4410~r52": {
+      "batch": 1,
+      "row": 52
+    },
+    "th_9982": {
+      "batch": 1,
+      "row": 53
+    },
+    "th_8842": {
+      "batch": 1,
+      "row": 54
+    },
+    "th_7733": {
+      "batch": 1,
+      "row": 55
+    },
+    "th_1109": {
+      "batch": 1,
+      "row": 56
+    },
+    "t_808~r57": {
+      "batch": 1,
+      "row": 57
+    },
+    "th_7723": {
+      "batch": 1,
+      "row": 58
+    },
+    "THR-9921": {
+      "batch": 1,
+      "row": 59
+    },
+    "th_4421~r60": {
+      "batch": 1,
+      "row": 60
+    },
+    "th_9921~r61": {
+      "batch": 1,
+      "row": 61
+    },
+    "th_5541": {
+      "batch": 1,
+      "row": 62
+    },
+    "th_9921~r63": {
+      "batch": 1,
+      "row": 63
+    },
+    "t_111": {
+      "batch": 1,
+      "row": 64
+    },
+    "t_006": {
+      "batch": 1,
+      "row": 65
+    },
+    "t_202~r66": {
+      "batch": 1,
+      "row": 66
+    },
+    "t_040": {
+      "batch": 1,
+      "row": 67
+    },
+    "TH-9902": {
+      "batch": 1,
+      "row": 68
+    },
+    "th_7733~r69": {
+      "batch": 1,
+      "row": 69
+    },
+    "t_808~r70": {
+      "batch": 1,
+      "row": 70
+    },
+    "t_031": {
+      "batch": 1,
+      "row": 71
+    },
+    "th_9901~r72": {
+      "batch": 1,
+      "row": 72
+    },
+    "t_404": {
+      "batch": 1,
+      "row": 73
+    },
+    "th_4410~r74": {
+      "batch": 1,
+      "row": 74
+    },
+    "TH-9921": {
+      "batch": 1,
+      "row": 75
+    },
+    "th_2274": {
+      "batch": 1,
+      "row": 76
+    },
+    "th_7733~r77": {
+      "batch": 1,
+      "row": 77
+    },
+    "th_7732~r78": {
+      "batch": 1,
+      "row": 78
+    },
+    "t_707~r79": {
+      "batch": 1,
+      "row": 79
+    },
+    "th_4419": {
+      "batch": 1,
+      "row": 80
+    },
+    "t_113": {
+      "batch": 1,
+      "row": 81
+    },
+    "t_043": {
+      "batch": 1,
+      "row": 82
+    },
+    "th_7733~r83": {
+      "batch": 1,
+      "row": 83
+    },
+    "t_020": {
+      "batch": 1,
+      "row": 84
+    },
+    "t_114": {
+      "batch": 1,
+      "row": 85
+    },
+    "th_5510~r86": {
+      "batch": 1,
+      "row": 86
+    },
+    "t_1212": {
+      "batch": 1,
+      "row": 87
+    },
+    "t_022": {
+      "batch": 1,
+      "row": 88
+    },
+    "th_9942~r89": {
+      "batch": 1,
+      "row": 89
+    },
+    "t_121": {
+      "batch": 1,
+      "row": 90
+    },
+    "th_9921~r91": {
+      "batch": 1,
+      "row": 91
+    },
+    "th_5544": {
+      "batch": 1,
+      "row": 92
+    },
+    "t_303": {
+      "batch": 1,
+      "row": 93
+    },
+    "th_2284": {
+      "batch": 1,
+      "row": 94
+    },
+    "th_9902": {
+      "batch": 1,
+      "row": 95
+    },
+    "th_9901~r96": {
+      "batch": 1,
+      "row": 96
+    },
+    "th_551": {
+      "batch": 1,
+      "row": 97
+    },
+    "t_606~r98": {
+      "batch": 1,
+      "row": 98
+    },
+    "t_110": {
+      "batch": 1,
+      "row": 99
+    },
+    "t_151": {
+      "batch": 1,
+      "row": 100
+    },
+    "t_111~r101": {
+      "batch": 1,
+      "row": 101
+    },
+    "th_9921~r102": {
+      "batch": 1,
+      "row": 102
+    },
+    "t_101": {
+      "batch": 1,
+      "row": 103
+    },
+    "th_441~r104": {
+      "batch": 1,
+      "row": 104
+    },
+    "t_038": {
+      "batch": 1,
+      "row": 105
+    },
+    "t_001": {
+      "batch": 1,
+      "row": 106
+    },
+    "th_9921~r107": {
+      "batch": 1,
+      "row": 107
+    },
+    "th_6654": {
+      "batch": 1,
+      "row": 108
+    },
+    "th_5510~r109": {
+      "batch": 1,
+      "row": 109
+    },
+    "TH-9921~r110": {
+      "batch": 1,
+      "row": 110
+    },
+    "th_5510~r111": {
+      "batch": 1,
+      "row": 111
+    },
+    "th_4456": {
+      "batch": 1,
+      "row": 112
+    },
+    "th_441~r113": {
+      "batch": 1,
+      "row": 113
+    },
+    "t_034": {
+      "batch": 1,
+      "row": 114
+    },
+    "th_4410~r115": {
+      "batch": 1,
+      "row": 115
+    },
+    "TH-9921~r116": {
+      "batch": 1,
+      "row": 116
+    },
+    "t_024": {
+      "batch": 1,
+      "row": 117
+    },
+    "THR-441": {
+      "batch": 1,
+      "row": 118
+    },
+    "t_110~r119": {
+      "batch": 1,
+      "row": 119
+    },
+    "th_4410~r120": {
+      "batch": 1,
+      "row": 120
+    },
+    "th_9942~r121": {
+      "batch": 1,
+      "row": 121
+    },
+    "th_9942~r122": {
+      "batch": 1,
+      "row": 122
+    },
+    "t_101~r123": {
+      "batch": 1,
+      "row": 123
+    },
+    "th_9901~r124": {
+      "batch": 1,
+      "row": 124
+    },
+    "t_014": {
+      "batch": 1,
+      "row": 125
+    },
+    "t_008": {
+      "batch": 1,
+      "row": 126
+    },
+    "t_046": {
+      "batch": 1,
+      "row": 127
+    },
+    "th_4410~r128": {
+      "batch": 1,
+      "row": 128
+    },
+    "th_9942~r129": {
+      "batch": 1,
+      "row": 129
+    },
+    "t_032": {
+      "batch": 1,
+      "row": 130
+    },
+    "t_026": {
+      "batch": 1,
+      "row": 131
+    },
+    "t_005": {
+      "batch": 1,
+      "row": 132
+    },
+    "th_441~r133": {
+      "batch": 1,
+      "row": 133
+    },
+    "t_007": {
+      "batch": 1,
+      "row": 134
+    },
+    "t_025": {
+      "batch": 1,
+      "row": 135
+    },
+    "th_2299": {
+      "batch": 1,
+      "row": 136
+    },
+    "th_5541~r137": {
+      "batch": 1,
+      "row": 137
+    },
+    "t_1515": {
+      "batch": 1,
+      "row": 138
+    },
+    "th_2218": {
+      "batch": 1,
+      "row": 139
+    },
+    "t_010": {
+      "batch": 1,
+      "row": 140
+    },
+    "TH-9921~r141": {
+      "batch": 1,
+      "row": 141
+    },
+    "t_131": {
+      "batch": 1,
+      "row": 142
+    },
+    "t_606~r143": {
+      "batch": 1,
+      "row": 143
+    },
+    "th_3341": {
+      "batch": 1,
+      "row": 144
+    },
+    "t_047": {
+      "batch": 1,
+      "row": 145
+    },
+    "t_202~r146": {
+      "batch": 1,
+      "row": 146
+    },
+    "th_9921~r147": {
+      "batch": 1,
+      "row": 147
+    },
+    "t_042": {
+      "batch": 1,
+      "row": 148
+    },
+    "th_9921~r149": {
+      "batch": 1,
+      "row": 149
+    },
+    "t_019": {
+      "batch": 1,
+      "row": 150
+    },
+    "th_3309": {
+      "batch": 1,
+      "row": 151
+    },
+    "t_909~r152": {
+      "batch": 1,
+      "row": 152
+    },
+    "th_7733~r153": {
+      "batch": 1,
+      "row": 153
+    },
+    "t_021": {
+      "batch": 1,
+      "row": 154
+    },
+    "t_012": {
+      "batch": 1,
+      "row": 155
+    },
+    "th_9932~r156": {
+      "batch": 1,
+      "row": 156
+    },
+    "th_4421~r157": {
+      "batch": 1,
+      "row": 157
+    },
+    "t_011": {
+      "batch": 1,
+      "row": 158
+    },
+    "th_5510~r159": {
+      "batch": 1,
+      "row": 159
+    },
+    "th_9921~r160": {
+      "batch": 1,
+      "row": 160
+    },
+    "t_909~r161": {
+      "batch": 1,
+      "row": 161
+    },
+    "THR-9921~r162": {
+      "batch": 1,
+      "row": 162
+    },
+    "t_1111": {
+      "batch": 1,
+      "row": 163
+    },
+    "t_112": {
+      "batch": 1,
+      "row": 164
+    },
+    "th_4410~r165": {
+      "batch": 1,
+      "row": 165
+    },
+    "t_033": {
+      "batch": 1,
+      "row": 166
+    },
+    "t_404~r167": {
+      "batch": 1,
+      "row": 167
+    },
+    "th_2219": {
+      "batch": 1,
+      "row": 168
+    },
+    "t_404~r169": {
+      "batch": 1,
+      "row": 169
+    },
+    "t_027": {
+      "batch": 1,
+      "row": 170
+    },
+    "t_505": {
+      "batch": 1,
+      "row": 171
+    },
+    "t_303~r172": {
+      "batch": 1,
+      "row": 172
+    },
+    "t_101~r173": {
+      "batch": 1,
+      "row": 173
+    },
+    "th_5510~r174": {
+      "batch": 1,
+      "row": 174
+    },
+    "th_1123~r176": {
+      "batch": 1,
+      "row": 176
+    },
+    "t_303~r177": {
+      "batch": 1,
+      "row": 177
+    },
+    "th_9901~r178": {
+      "batch": 1,
+      "row": 178
+    },
+    "t_013": {
+      "batch": 1,
+      "row": 179
+    },
+    "th_551~r180": {
+      "batch": 1,
+      "row": 180
+    },
+    "th_3341~r181": {
+      "batch": 1,
+      "row": 181
+    },
+    "th_4432": {
+      "batch": 1,
+      "row": 182
+    },
+    "t_505~r183": {
+      "batch": 1,
+      "row": 183
+    },
+    "t_505~r184": {
+      "batch": 1,
+      "row": 184
+    },
+    "th_9921~r185": {
+      "batch": 1,
+      "row": 185
+    },
+    "th_5501": {
+      "batch": 1,
+      "row": 186
+    },
+    "th_5543": {
+      "batch": 1,
+      "row": 187
+    },
+    "t_037": {
+      "batch": 1,
+      "row": 188
+    },
+    "t_036": {
+      "batch": 1,
+      "row": 189
+    },
+    "t_028": {
+      "batch": 1,
+      "row": 190
+    },
+    "th_9921~r191": {
+      "batch": 1,
+      "row": 191
+    },
+    "th_6653": {
+      "batch": 1,
+      "row": 192
+    },
+    "t_039": {
+      "batch": 1,
+      "row": 193
+    },
+    "th_9921~r194": {
+      "batch": 1,
+      "row": 194
+    },
+    "th_5501~r195": {
+      "batch": 1,
+      "row": 195
+    },
+    "th_9901~r196": {
+      "batch": 1,
+      "row": 196
+    },
+    "th_9902~r197": {
+      "batch": 1,
+      "row": 197
+    },
+    "th_992": {
+      "batch": 1,
+      "row": 198
+    },
+    "t_441": {
+      "batch": 1,
+      "row": 199
+    },
+    "t_1414": {
+      "batch": 1,
+      "row": 200
+    },
+    "th_9921~r201": {
+      "batch": 1,
+      "row": 201
+    },
+    "t_029": {
+      "batch": 1,
+      "row": 202
+    },
+    "th_5541~r203": {
+      "batch": 1,
+      "row": 203
+    },
+    "p2-t-5e88d4": {
+      "batch": 2,
+      "row": 1
+    },
+    "p2-t-4m3n7": {
+      "batch": 2,
+      "row": 2
+    },
+    "p2-t-001": {
+      "batch": 2,
+      "row": 3
+    },
+    "p2-t-9d2b44": {
+      "batch": 2,
+      "row": 4
+    },
+    "p2-t-505": {
+      "batch": 2,
+      "row": 5
+    },
+    "p2-t-002": {
+      "batch": 2,
+      "row": 6
+    },
+    "p2-t-fit-decline-04": {
+      "batch": 2,
+      "row": 7
+    },
+    "p2-t-4402": {
+      "batch": 2,
+      "row": 8
+    },
+    "p2-t-narrative-design-06": {
+      "batch": 2,
+      "row": 9
+    },
+    "p2-t-9942": {
+      "batch": 2,
+      "row": 10
+    },
+    "p2-t-1129": {
+      "batch": 2,
+      "row": 11
+    },
+    "p2-t-avant-garde-07": {
+      "batch": 2,
+      "row": 12
+    },
+    "p2-t-tool-brand-17": {
+      "batch": 2,
+      "row": 13
+    },
+    "p2-t-realism-scholar-19": {
+      "batch": 2,
+      "row": 14
+    },
+    "p2-t-015": {
+      "batch": 2,
+      "row": 15
+    },
+    "p2-t-5523": {
+      "batch": 2,
+      "row": 16
+    },
+    "p2-t-001~r17": {
+      "batch": 2,
+      "row": 17
+    },
+    "p2-t-3398": {
+      "batch": 2,
+      "row": 18
+    },
+    "p2-t-holiday-campaign-05": {
+      "batch": 2,
+      "row": 19
+    },
+    "p2-t-global-seo-15": {
+      "batch": 2,
+      "row": 20
+    },
+    "p2-t-014": {
+      "batch": 2,
+      "row": 21
+    },
+    "p2-t-sem-optimization-14": {
+      "batch": 2,
+      "row": 22
+    },
+    "p2-t-saas-pilot-02": {
+      "batch": 2,
+      "row": 23
+    },
+    "p2-t-11p88w": {
+      "batch": 2,
+      "row": 24
+    },
+    "p2-t-luxury-realty-11": {
+      "batch": 2,
+      "row": 25
+    },
+    "p2-t-4402~r26": {
+      "batch": 2,
+      "row": 26
+    },
+    "p2-t-3388": {
+      "batch": 2,
+      "row": 27
+    },
+    "p2-t-012": {
+      "batch": 2,
+      "row": 28
+    },
+    "p2-t-9d2b44~r29": {
+      "batch": 2,
+      "row": 29
+    },
+    "p2-t-909": {
+      "batch": 2,
+      "row": 30
+    },
+    "p2-t-lingerie-launch-05": {
+      "batch": 2,
+      "row": 31
+    },
+    "p2-t-draft-delivery-03": {
+      "batch": 2,
+      "row": 32
+    },
+    "p2-t-016": {
+      "batch": 2,
+      "row": 33
+    },
+    "p2-t-007": {
+      "batch": 2,
+      "row": 34
+    },
+    "p2-t-dissident-poet-15": {
+      "batch": 2,
+      "row": 35
+    },
+    "p2-t-corp-comms-05": {
+      "batch": 2,
+      "row": 36
+    },
+    "p2-t-773": {
+      "batch": 2,
+      "row": 37
+    },
+    "p2-t-invest-app-15": {
+      "batch": 2,
+      "row": 38
+    },
+    "p2-t-segmentation-10": {
+      "batch": 2,
+      "row": 39
+    },
+    "p2-t-5503": {
+      "batch": 2,
+      "row": 40
+    },
+    "p2-t-hardware-tagline-13": {
+      "batch": 2,
+      "row": 41
+    },
+    "p2-t-555": {
+      "batch": 2,
+      "row": 42
+    },
+    "p2-t-006": {
+      "batch": 2,
+      "row": 43
+    },
+    "p2-t-hist-fiction-18": {
+      "batch": 2,
+      "row": 44
+    },
+    "p2-t-003": {
+      "batch": 2,
+      "row": 45
+    },
+    "p2-t-004": {
+      "batch": 2,
+      "row": 46
+    },
+    "p2-t-defi-campaign-01": {
+      "batch": 2,
+      "row": 47
+    },
+    "p2-t-8832": {
+      "batch": 2,
+      "row": 48
+    },
+    "p2-t-011": {
+      "batch": 2,
+      "row": 49
+    },
+    "p2-t-medieval-phil-16": {
+      "batch": 2,
+      "row": 50
+    },
+    "p2-t-666": {
+      "batch": 2,
+      "row": 51
+    },
+    "p2-t-555~r52": {
+      "batch": 2,
+      "row": 52
+    },
+    "p2-t-33a109": {
+      "batch": 2,
+      "row": 53
+    },
+    "p2-t-666~r54": {
+      "batch": 2,
+      "row": 54
+    },
+    "p2-t-001~r55": {
+      "batch": 2,
+      "row": 55
+    },
+    "p2-t-3341": {
+      "batch": 2,
+      "row": 56
+    },
+    "p2-t-013": {
+      "batch": 2,
+      "row": 57
+    },
+    "p2-t-303": {
+      "batch": 2,
+      "row": 58
+    },
+    "p2-t-thread-001": {
+      "batch": 2,
+      "row": 59
+    },
+    "p2-t-7723": {
+      "batch": 2,
+      "row": 60
+    },
+    "p2-t-holiday-bilingual-08": {
+      "batch": 2,
+      "row": 61
+    },
+    "p2-t-9901": {
+      "batch": 2,
+      "row": 62
+    },
+    "p2-t-recruit-collab-01": {
+      "batch": 2,
+      "row": 63
+    },
+    "p2-t-collab-blog-06": {
+      "batch": 2,
+      "row": 64
+    },
+    "p2-t-5502": {
+      "batch": 2,
+      "row": 65
+    },
+    "p2-t-22a55b": {
+      "batch": 2,
+      "row": 66
+    },
+    "p2-t-bakery-collab-06": {
+      "batch": 2,
+      "row": 67
+    },
+    "p2-t-nutrition-collab-04": {
+      "batch": 2,
+      "row": 68
+    },
+    "p2-t-brief-conf-01": {
+      "batch": 2,
+      "row": 69
+    },
+    "p2-t-hiker-gear-01": {
+      "batch": 2,
+      "row": 70
+    },
+    "p2-t-luxury-brand-08": {
+      "batch": 2,
+      "row": 71
+    },
+    "p2-t-venue-launch-04": {
+      "batch": 2,
+      "row": 72
+    },
+    "p2-t-film-critic-14": {
+      "batch": 2,
+      "row": 73
+    },
+    "p2-t-viral-thread-18": {
+      "batch": 2,
+      "row": 74
+    },
+    "p2-t-7d22c3": {
+      "batch": 2,
+      "row": 75
+    },
+    "p2-t-retainer-proposal-07": {
+      "batch": 2,
+      "row": 76
+    },
+    "p2-t-6671": {
+      "batch": 2,
+      "row": 77
+    },
+    "p2-t-vazov-expert-03": {
+      "batch": 2,
+      "row": 78
+    },
+    "p2-t-5521": {
+      "batch": 2,
+      "row": 79
+    },
+    "p2-t-comedy-screen-13": {
+      "batch": 2,
+      "row": 80
+    },
+    "p2-t-111": {
+      "batch": 2,
+      "row": 81
+    },
+    "p2-t-3321": {
+      "batch": 2,
+      "row": 82
+    },
+    "p2-t-55k10m": {
+      "batch": 2,
+      "row": 83
+    },
+    "p2-t-9942~r84": {
+      "batch": 2,
+      "row": 84
+    },
+    "p2-t-retention-11": {
+      "batch": 2,
+      "row": 85
+    },
+    "p2-t-991": {
+      "batch": 2,
+      "row": 86
+    },
+    "p2-t-streetwear-drop-02": {
+      "batch": 2,
+      "row": 87
+    },
+    "p2-t-9d2b44~r88": {
+      "batch": 2,
+      "row": 88
+    },
+    "p2-t-bilingual-poet-20": {
+      "batch": 2,
+      "row": 89
+    },
+    "p2-t-7723~r90": {
+      "batch": 2,
+      "row": 90
+    },
+    "p2-t-009": {
+      "batch": 2,
+      "row": 91
+    },
+    "p2-t-222": {
+      "batch": 2,
+      "row": 92
+    },
+    "p2-t-8899": {
+      "batch": 2,
+      "row": 93
+    },
+    "p2-t-707": {
+      "batch": 2,
+      "row": 94
+    },
+    "p2-t-777": {
+      "batch": 2,
+      "row": 95
+    },
+    "p2-t-005": {
+      "batch": 2,
+      "row": 96
+    },
+    "p2-t-404": {
+      "batch": 2,
+      "row": 97
+    },
+    "p2-t-ambassador-17": {
+      "batch": 2,
+      "row": 98
+    },
+    "p2-t-5501": {
+      "batch": 2,
+      "row": 99
+    },
+    "p2-t-505~r100": {
+      "batch": 2,
+      "row": 100
+    },
+    "p2-t-1145": {
+      "batch": 2,
+      "row": 101
+    },
+    "p2-t-9981": {
+      "batch": 2,
+      "row": 102
+    },
+    "p2-t-004~r103": {
+      "batch": 2,
+      "row": 103
+    },
+    "p2-t-003~r104": {
+      "batch": 2,
+      "row": 104
+    },
+    "p2-t-tech-follow-03": {
+      "batch": 2,
+      "row": 105
+    },
+    "p2-t-005~r106": {
+      "batch": 2,
+      "row": 106
+    },
+    "p2-t-supplement-spam-01": {
+      "batch": 2,
+      "row": 107
+    },
+    "p2-t-pet-review-05": {
+      "batch": 2,
+      "row": 108
+    },
+    "p2-t-9932": {
+      "batch": 2,
+      "row": 109
+    },
+    "p2-t-1123": {
+      "batch": 2,
+      "row": 110
+    },
+    "p2-t-992b4c": {
+      "batch": 2,
+      "row": 111
+    },
+    "p2-t-home-gift-02": {
+      "batch": 2,
+      "row": 112
+    },
+    "p2-t-992b4c~r113": {
+      "batch": 2,
+      "row": 113
+    },
+    "p2-t-9921": {
+      "batch": 2,
+      "row": 114
+    },
+    "p2-t-333": {
+      "batch": 2,
+      "row": 115
+    },
+    "p2-t-noir-urban-01": {
+      "batch": 2,
+      "row": 116
+    },
+    "p2-t-final-delivery-05": {
+      "batch": 2,
+      "row": 117
+    },
+    "p2-t-auto-launch-18": {
+      "batch": 2,
+      "row": 118
+    },
+    "p2-t-222~r119": {
+      "batch": 2,
+      "row": 119
+    },
+    "p2-t-reputation-16": {
+      "batch": 2,
+      "row": 120
+    },
+    "p2-t-333~r121": {
+      "batch": 2,
+      "row": 121
+    },
+    "p2-t-44502": {
+      "batch": 2,
+      "row": 122
+    },
+    "p2-t-664": {
+      "batch": 2,
+      "row": 123
+    },
+    "p2-t-beauty-campaign-03": {
+      "batch": 2,
+      "row": 124
+    },
+    "p2-t-808": {
+      "batch": 2,
+      "row": 125
+    },
+    "p2-t-202": {
+      "batch": 2,
+      "row": 126
+    },
+    "p2-t-payment-followup-06": {
+      "batch": 2,
+      "row": 127
+    },
+    "p2-t-land-use-12": {
+      "batch": 2,
+      "row": 128
+    },
+    "p2-t-product-receipt-02": {
+      "batch": 2,
+      "row": 129
+    },
+    "p2-t-automation-tool-13": {
+      "batch": 2,
+      "row": 130
+    },
+    "p2-t-eg-sales-001": {
+      "batch": 2,
+      "row": 131
+    },
+    "p2-t-004~r132": {
+      "batch": 2,
+      "row": 132
+    },
+    "p2-t-101": {
+      "batch": 2,
+      "row": 133
+    },
+    "p2-t-green-product-16": {
+      "batch": 2,
+      "row": 134
+    },
+    "p2-t-808~r135": {
+      "batch": 2,
+      "row": 135
+    },
+    "p2-t-saas-lead-19": {
+      "batch": 2,
+      "row": 136
+    },
+    "p2-t-003~r137": {
+      "batch": 2,
+      "row": 137
+    },
+    "p2-t-pet-store-19": {
+      "batch": 2,
+      "row": 138
+    },
+    "p2-t-4455": {
+      "batch": 2,
+      "row": 139
+    },
+    "p2-t-404~r140": {
+      "batch": 2,
+      "row": 140
+    },
+    "p2-t-9901~r141": {
+      "batch": 2,
+      "row": 141
+    },
+    "p2-t-77f832": {
+      "batch": 2,
+      "row": 142
+    },
+    "p2-t-saas-pilot-11": {
+      "batch": 2,
+      "row": 143
+    },
+    "p2-t-777~r144": {
+      "batch": 2,
+      "row": 144
+    },
+    "p2-t-010": {
+      "batch": 2,
+      "row": 145
+    },
+    "p2-t-writing-instructor-10": {
+      "batch": 2,
+      "row": 146
+    },
+    "p2-t-9d4e5f6a": {
+      "batch": 2,
+      "row": 147
+    },
+    "p2-t-606": {
+      "batch": 2,
+      "row": 148
+    },
+    "p2-t-9932~r149": {
+      "batch": 2,
+      "row": 149
+    },
+    "p2-t-desk-setup-20": {
+      "batch": 2,
+      "row": 150
+    },
+    "p2-t-101~r151": {
+      "batch": 2,
+      "row": 151
+    },
+    "p2-t-ai-assist-09": {
+      "batch": 2,
+      "row": 152
+    },
+    "p2-t-9a11f2": {
+      "batch": 2,
+      "row": 153
+    },
+    "p2-t-66j33n": {
+      "batch": 2,
+      "row": 154
+    },
+    "p2-t-5567": {
+      "batch": 2,
+      "row": 155
+    },
+    "p2-t-111~r156": {
+      "batch": 2,
+      "row": 156
+    },
+    "p2-t-444": {
+      "batch": 2,
+      "row": 157
+    },
+    "p2-t-002~r158": {
+      "batch": 2,
+      "row": 158
+    },
+    "p2-t-8c55a1": {
+      "batch": 2,
+      "row": 159
+    },
+    "p2-t-7d2e1c4b": {
+      "batch": 2,
+      "row": 160
+    },
+    "p2-t-1b3c9": {
+      "batch": 2,
+      "row": 161
+    },
+    "p2-t-balkan-scholar-02": {
+      "batch": 2,
+      "row": 162
+    },
+    "p2-t-444~r163": {
+      "batch": 2,
+      "row": 163
+    },
+    "p2-t-sneaker-drop-09": {
+      "batch": 2,
+      "row": 164
+    },
+    "p2-t-product-launch-20": {
+      "batch": 2,
+      "row": 165
+    },
+    "p2-t-romanticism-09": {
+      "batch": 2,
+      "row": 166
+    },
+    "p2-t-882": {
+      "batch": 2,
+      "row": 167
+    },
+    "p2-t-002~r168": {
+      "batch": 2,
+      "row": 168
+    },
+    "p2-t-3b77c9": {
+      "batch": 2,
+      "row": 169
+    },
+    "p2-t-revision-handling-04": {
+      "batch": 2,
+      "row": 170
+    },
+    "p2-t-travel-campaign-14": {
+      "batch": 2,
+      "row": 171
+    },
+    "p2-t-9942~r172": {
+      "batch": 2,
+      "row": 172
+    },
+    "p2-t-303~r173": {
+      "batch": 2,
+      "row": 173
+    },
+    "p2-t-909~r174": {
+      "batch": 2,
+      "row": 174
+    },
+    "p2-t-7789": {
+      "batch": 2,
+      "row": 175
+    },
+    "p2-t-beauty-pitch-01": {
+      "batch": 2,
+      "row": 176
+    },
+    "p2-t-sponsor-eco-07": {
+      "batch": 2,
+      "row": 177
+    },
+    "p2-t-99b2c4": {
+      "batch": 2,
+      "row": 178
+    },
+    "p2-t-707~r179": {
+      "batch": 2,
+      "row": 179
+    },
+    "p2-t-crisis-comms-12": {
+      "batch": 2,
+      "row": 180
+    },
+    "p2-t-202~r181": {
+      "batch": 2,
+      "row": 181
+    },
+    "p2-t-606~r182": {
+      "batch": 2,
+      "row": 182
+    },
+    "p2-t-realty-copy-08": {
+      "batch": 2,
+      "row": 183
+    },
+    "p2-t-8844": {
+      "batch": 2,
+      "row": 184
+    },
+    "p2-t-fintech-launch-12": {
+      "batch": 2,
+      "row": 185
+    },
+    "p2-t-speculative-17": {
+      "batch": 2,
+      "row": 186
+    },
+    "p2-t-9d4c1a8f": {
+      "batch": 2,
+      "row": 187
+    },
+    "p2-t-555~r188": {
+      "batch": 2,
+      "row": 188
+    },
+    "p2-t-gadget-launch-07": {
+      "batch": 2,
+      "row": 189
+    },
+    "p2-t-9912": {
+      "batch": 2,
+      "row": 190
+    },
+    "p2-t-saas-tool-03": {
+      "batch": 2,
+      "row": 191
+    },
+    "p2-t-005~r192": {
+      "batch": 2,
+      "row": 192
+    },
+    "p2-t-5501~r193": {
+      "batch": 2,
+      "row": 193
+    },
+    "p2-t-secure-app-10": {
+      "batch": 2,
+      "row": 194
+    },
+    "p2-t-lit-fiction-04": {
+      "batch": 2,
+      "row": 195
+    },
+    "p2-t-9932~r196": {
+      "batch": 2,
+      "row": 196
+    },
+    "p2-t-4456": {
+      "batch": 2,
+      "row": 197
+    },
+    "p2-t-008": {
+      "batch": 2,
+      "row": 198
+    },
+    "p2-t-brief-confirmation-08": {
+      "batch": 2,
+      "row": 199
+    },
+    "p2-t-9942z": {
+      "batch": 2,
+      "row": 200
+    },
+    "t-b70c83787a7adb6e5824": {
+      "batch": 3,
+      "row": 1,
+      "export": "A",
+      "position": 1
+    },
+    "t-6a0810d2b619204f0b81": {
+      "batch": 3,
+      "row": 2,
+      "export": "A",
+      "position": 1
+    },
+    "t-b5ce52b34087f5c44bfb": {
+      "batch": 3,
+      "row": 3,
+      "export": "A",
+      "position": 1
+    },
+    "t-01f4ef9c0cffe9cb2c81": {
+      "batch": 3,
+      "row": 4,
+      "export": "A",
+      "position": 1
+    },
+    "t-ac32a611b146bae063f1": {
+      "batch": 3,
+      "row": 5,
+      "export": "A",
+      "position": 1
+    },
+    "t-5f80d52337ae925e40ff": {
+      "batch": 3,
+      "row": 6,
+      "export": "A",
+      "position": 1
+    },
+    "t-2aad52e35499edd18787": {
+      "batch": 3,
+      "row": 7,
+      "export": "A",
+      "position": 1
+    },
+    "t-e2253b1770067934fadf": {
+      "batch": 3,
+      "row": 8,
+      "export": "A",
+      "position": 1
+    },
+    "t-9fb1472825e02aa16fab": {
+      "batch": 3,
+      "row": 9,
+      "export": "A",
+      "position": 1
+    },
+    "t-c249895c905ad167a77a": {
+      "batch": 3,
+      "row": 10,
+      "export": "A",
+      "position": 1
+    },
+    "t-df337ee36576b879eb83": {
+      "batch": 3,
+      "row": 11,
+      "export": "A",
+      "position": 1
+    },
+    "t-f294326aa4e54bd2e7b0": {
+      "batch": 3,
+      "row": 12,
+      "export": "A",
+      "position": 1
+    },
+    "t-9953eb618af16c696993": {
+      "batch": 3,
+      "row": 13,
+      "export": "A",
+      "position": 1
+    },
+    "t-a9f11f80aada635cdc95": {
+      "batch": 3,
+      "row": 14,
+      "export": "A",
+      "position": 1
+    },
+    "t-25f3210226f6504f6eea": {
+      "batch": 3,
+      "row": 15,
+      "export": "A",
+      "position": 1
+    },
+    "t-e24d7df0ec782f859fab": {
+      "batch": 3,
+      "row": 16,
+      "export": "A",
+      "position": 1
+    },
+    "t-234b1a84092664449d2b": {
+      "batch": 3,
+      "row": 17,
+      "export": "A",
+      "position": 1
+    },
+    "t-219f1db340c77a7c8ea5": {
+      "batch": 3,
+      "row": 18,
+      "export": "A",
+      "position": 1
+    },
+    "t-1b288e7622469840300a": {
+      "batch": 3,
+      "row": 19,
+      "export": "A",
+      "position": 1
+    },
+    "t-a451182c0f2b1c3c3551": {
+      "batch": 3,
+      "row": 20,
+      "export": "A",
+      "position": 1
+    },
+    "t-cf28a166b1b38200bdfd": {
+      "batch": 3,
+      "row": 21,
+      "export": "A",
+      "position": 1
+    },
+    "t-aab94c93ba6e8133eef9": {
+      "batch": 3,
+      "row": 22,
+      "export": "A",
+      "position": 1
+    },
+    "t-9a80662d64c0ada13f2d": {
+      "batch": 3,
+      "row": 23,
+      "export": "A",
+      "position": 1
+    },
+    "t-8548b78f5d87e13f84c3": {
+      "batch": 3,
+      "row": 24,
+      "export": "A",
+      "position": 1
+    },
+    "t-29476e18c0a8ba984746": {
+      "batch": 3,
+      "row": 25,
+      "export": "A",
+      "position": 1
+    },
+    "t-50813b30a4bce8c2dcb3": {
+      "batch": 3,
+      "row": 26,
+      "export": "A",
+      "position": 1
+    },
+    "t-bda88d5450518394f1e5": {
+      "batch": 3,
+      "row": 27,
+      "export": "A",
+      "position": 1
+    },
+    "t-c6ef604c56a915d3ef8c": {
+      "batch": 3,
+      "row": 28,
+      "export": "A",
+      "position": 1
+    },
+    "t-562e8989345423036852": {
+      "batch": 3,
+      "row": 29,
+      "export": "A",
+      "position": 1
+    },
+    "t-d09015868a7459fae1b8": {
+      "batch": 3,
+      "row": 30,
+      "export": "A",
+      "position": 1
+    },
+    "t-1f6774649a58e510a8f3": {
+      "batch": 3,
+      "row": 31,
+      "export": "A",
+      "position": 1
+    },
+    "t-7934aef1271989ce6484": {
+      "batch": 3,
+      "row": 32,
+      "export": "A",
+      "position": 1
+    },
+    "t-4ca14aaf3c4225192894": {
+      "batch": 3,
+      "row": 33,
+      "export": "A",
+      "position": 1
+    },
+    "t-d8b3937874dfcaebb85c": {
+      "batch": 3,
+      "row": 34,
+      "export": "A",
+      "position": 1
+    },
+    "t-a80f4cf1d37dd24383bb": {
+      "batch": 3,
+      "row": 35,
+      "export": "A",
+      "position": 1
+    },
+    "t-fcfaf42fc99bc7d3e682": {
+      "batch": 3,
+      "row": 36,
+      "export": "A",
+      "position": 1
+    },
+    "t-fe607423df54baefc03a": {
+      "batch": 3,
+      "row": 37,
+      "export": "A",
+      "position": 1
+    },
+    "t-3fd6214f8290730fc320": {
+      "batch": 3,
+      "row": 38,
+      "export": "A",
+      "position": 1
+    },
+    "t-ad43c551754028f84676": {
+      "batch": 3,
+      "row": 39,
+      "export": "A",
+      "position": 1
+    },
+    "t-50cc798ed2e90f6c7765": {
+      "batch": 3,
+      "row": 40,
+      "export": "A",
+      "position": 1
+    },
+    "t-859b032857732b8ded69": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 1
+    },
+    "t-06e5aac9fb4066cb6a5c": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 2
+    },
+    "t-ae5dac4f1b78478b9ace": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 3
+    },
+    "t-07b329f0cd358a47322c": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 4
+    },
+    "t-0b6c426f5e9efb122c5c": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 5
+    },
+    "t-d5523e4cfa69cb7ef3fc": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 6
+    },
+    "t-1007b23245cef900ba25": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 7
+    },
+    "t-7e567479fcca9bc477c2": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 8
+    },
+    "t-7a07e4dd391582b6794a": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 9
+    },
+    "t-8b441258485fcb079d8e": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 10
+    },
+    "t-10b4f46b0924217b8edf": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 11
+    },
+    "t-713d719fab21b9fa3388": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 12
+    },
+    "t-500cc73b39fe6dafec61": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 13
+    },
+    "t-bcb99a6290e3d17b543b": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 14
+    },
+    "t-698dd97e29d267eaed18": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 15
+    },
+    "t-234a0d69acd9d590d087": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 24
+    },
+    "t-82c83fe6fcdeddd06150": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 25
+    },
+    "t-430474a63c41c3db79f5": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 26
+    },
+    "t-1739c071388ccb5a30f6": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 27
+    },
+    "t-0b32c78a341c79f6922f": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 28
+    },
+    "t-eaa70161fa3f47dcbe7c": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 29
+    },
+    "t-4e8cfbe92af47050f5c7": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 30
+    },
+    "t-2862e87d12f4e54b4a0b": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 31
+    },
+    "t-c57e9013bbf386967a34": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 32
+    },
+    "t-cf64c9dd35f194d488c7": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 33
+    },
+    "t-c6fcbcef23e50d3fd8c3": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 34
+    },
+    "t-f19cf538728e0fc06990": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 35
+    },
+    "t-807fac77a85d4e4dc333": {
+      "batch": 3,
+      "row": 1,
+      "export": "B",
+      "position": 36
+    },
+    "t-9780e0117de1bcccf238": {
+      "batch": 3,
+      "row": 2,
+      "export": "B",
+      "position": 1
+    },
+    "t-fcef0c5934166d9a52bf": {
+      "batch": 3,
+      "row": 3,
+      "export": "B",
+      "position": 1
+    },
+    "t-5c636cc663785b98700b": {
+      "batch": 3,
+      "row": 4,
+      "export": "B",
+      "position": 1
+    },
+    "t-756d2e294bed007a4270": {
+      "batch": 3,
+      "row": 5,
+      "export": "B",
+      "position": 1
+    },
+    "t-a8816d1b5b864eeb4449": {
+      "batch": 3,
+      "row": 6,
+      "export": "B",
+      "position": 1
+    },
+    "t-b48b09161a4c8e6202ca": {
+      "batch": 3,
+      "row": 7,
+      "export": "B",
+      "position": 1
+    },
+    "t-5708a23bedf827a9a460": {
+      "batch": 3,
+      "row": 8,
+      "export": "B",
+      "position": 1
+    },
+    "t-4fd70c7e3b2308244a77": {
+      "batch": 3,
+      "row": 9,
+      "export": "B",
+      "position": 1
+    },
+    "t-7e6e226e33980c2db893": {
+      "batch": 3,
+      "row": 10,
+      "export": "B",
+      "position": 1
+    },
+    "t-cc0bc7d6a750049f9bab": {
+      "batch": 3,
+      "row": 11,
+      "export": "B",
+      "position": 1
+    },
+    "t-69f64d2579b35e8558e6": {
+      "batch": 3,
+      "row": 12,
+      "export": "B",
+      "position": 1
+    },
+    "t-95d68dd96ad025c7bec8": {
+      "batch": 3,
+      "row": 13,
+      "export": "B",
+      "position": 1
+    },
+    "t-82c2587cb29b2a378874": {
+      "batch": 3,
+      "row": 15,
+      "export": "B",
+      "position": 1
+    },
+    "t-74eb938831506d0042cb": {
+      "batch": 3,
+      "row": 16,
+      "export": "B",
+      "position": 1
+    },
+    "t-0d3ef15d96bfbda5f9b0": {
+      "batch": 3,
+      "row": 17,
+      "export": "B",
+      "position": 1
+    },
+    "t-2fcf8b8f04737fbef675": {
+      "batch": 3,
+      "row": 18,
+      "export": "B",
+      "position": 1
+    },
+    "t-815a0907a0ea1c381d7e": {
+      "batch": 3,
+      "row": 19,
+      "export": "B",
+      "position": 1
+    },
+    "t-87ba3138995c9c584c41": {
+      "batch": 3,
+      "row": 20,
+      "export": "B",
+      "position": 1
+    },
+    "t-ddcc373a07fcc8e344fb": {
+      "batch": 3,
+      "row": 21,
+      "export": "B",
+      "position": 1
+    },
+    "t-64ceac50f78acbfed3c1": {
+      "batch": 3,
+      "row": 22,
+      "export": "B",
+      "position": 1
+    },
+    "t-2b4f36a538c9fc240bb4": {
+      "batch": 3,
+      "row": 23,
+      "export": "B",
+      "position": 1
+    },
+    "t-a3efb731ee4eb244e12d": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 1
+    },
+    "t-ba66fb889d68744a33a5": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 2
+    },
+    "t-bc7bc5e0b270fb251efc": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 3
+    },
+    "t-f75770a5499ac8915b6a": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 4
+    },
+    "t-15014bd7816649457402": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 5
+    },
+    "t-280ac5a1728bbdfee166": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 6
+    },
+    "t-bd43c64d37e5150fe7fb": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 7
+    },
+    "t-2a651b39bc17785a7945": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 8
+    },
+    "t-80f0fcc0df7aeb71f527": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 9
+    },
+    "t-31f952b1af02417f1e15": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 10
+    },
+    "t-743fb9250b571a4753bd": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 11
+    },
+    "t-e6847cb4bc89b3162117": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 12
+    },
+    "t-62ce5f41a4addb6b40f1": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 13
+    },
+    "t-c79df5caf2755d377e9a": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 14
+    },
+    "t-ec004798c1e7b72bffdf": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 15
+    },
+    "t-7d89017f439919677c70": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 16
+    },
+    "t-935a2927b7a17f012fe5": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 17
+    },
+    "t-0b5d21aa7feb666f0e53": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 18
+    },
+    "t-5a16aca96cdea5623920": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 19
+    },
+    "t-be913406d96c141f3cfe": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 20
+    },
+    "t-4d8c30fe65cbc0a06e53": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 21
+    },
+    "t-fa177a701573210ffd17": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 22
+    },
+    "t-8447a8622092ed3f0d65": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 23
+    },
+    "t-6c1457395db9537fa3c7": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 24
+    },
+    "t-2d062935b766e506cf7d": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 25
+    },
+    "t-39fd0010a2571ca8015c": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 26
+    },
+    "t-31b398e4b44bea7dda93": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 27
+    },
+    "t-12b916309e8f75bf2da5": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 28
+    },
+    "t-1b1ba52aaf0b1bca529a": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 29
+    },
+    "t-eb9a3c3ea881aaf45ea6": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 30
+    },
+    "t-702a14a40bc6f7310dba": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 31
+    },
+    "t-8dd45e1f02cbc9817f34": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 32
+    },
+    "t-33bdc2b8eca05e257684": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 33
+    },
+    "t-8d9d0ce41dd5a6f31973": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 34
+    },
+    "t-91959a11bd70ca22c880": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 35
+    },
+    "t-7c57b36a28bd06b08d08": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 36
+    },
+    "t-0c481c0343bde0ebfdb5": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 37
+    },
+    "t-95801eff88587496137a": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 38
+    },
+    "t-ad6f1e8e71569716d1da": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 39
+    },
+    "t-9e5ce94ed45753ff9e24": {
+      "batch": 3,
+      "row": 24,
+      "export": "B",
+      "position": 40
+    },
+    "t-6a1e33fd11f8b5537b5e": {
+      "batch": 3,
+      "row": 25,
+      "export": "B",
+      "position": 1
+    },
+    "t-d8c83e2a640e55c40b44": {
+      "batch": 3,
+      "row": 26,
+      "export": "B",
+      "position": 1
+    },
+    "t-ba98414dfdd39b07b1b2": {
+      "batch": 3,
+      "row": 27,
+      "export": "B",
+      "position": 1
+    },
+    "t-d566dab01f6cf26d6b93": {
+      "batch": 3,
+      "row": 28,
+      "export": "B",
+      "position": 1
+    },
+    "t-138da1ad7355eaf06568": {
+      "batch": 3,
+      "row": 30,
+      "export": "B",
+      "position": 1
+    },
+    "t-1b363bdad85eebd273c2": {
+      "batch": 3,
+      "row": 31,
+      "export": "B",
+      "position": 1
+    },
+    "t-0c65552fe8ade4f49a9c": {
+      "batch": 3,
+      "row": 33,
+      "export": "B",
+      "position": 1
+    },
+    "t-a695047e242ebb7a4c2d": {
+      "batch": 3,
+      "row": 35,
+      "export": "B",
+      "position": 1
+    },
+    "t-f421b59f0fbcc56d64a3": {
+      "batch": 3,
+      "row": 36,
+      "export": "B",
+      "position": 1
+    },
+    "t-2084711cd7ba2b739139": {
+      "batch": 3,
+      "row": 37,
+      "export": "B",
+      "position": 1
+    },
+    "t-b057d46984d7e4eee943": {
+      "batch": 3,
+      "row": 37,
+      "export": "B",
+      "position": 2
+    },
+    "t-a84f0e62ba640d721b30": {
+      "batch": 3,
+      "row": 39,
+      "export": "B",
+      "position": 1
+    },
+    "t-68683dd741250e59bfa0": {
+      "batch": 3,
+      "row": 40,
+      "export": "B",
+      "position": 1
+    }
+  },
+  "remapped_ids": []
+}

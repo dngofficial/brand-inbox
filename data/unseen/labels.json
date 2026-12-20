@@ -1,0 +1,192 @@
+{
+  "provenance": "Frozen synthetic check with different creators and brands, Codex-authored, no human adjudication.",
+  "labels": [
+    {
+      "thread_id": "final-b01",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "€950",
+        "deliverables": "one video",
+        "timeline": "due 2027-02-03",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "final-b02",
+      "category": "paid_opportunity",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a short paid demonstration",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "no_minimum"
+    },
+    {
+      "thread_id": "final-b03",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$950",
+        "deliverables": "two videos",
+        "timeline": null,
+        "usage_rights": "no paid ads",
+        "exclusivity": null
+      },
+      "expected_fee_status": "below_minimum"
+    },
+    {
+      "thread_id": "final-b04",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "£680",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": "90-day license for retail screens",
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "final-b05",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "one post",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b06",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b07",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a filmed demo",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b08",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$900",
+        "deliverables": "a holiday window display",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "final-b09",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b10",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b11",
+      "category": "needs_review",
+      "priority": "high",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": "$1,400",
+        "deliverables": "a beach event",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b12",
+      "category": "needs_review",
+      "priority": "normal",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b13",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "final-b14",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    }
+  ]
+}

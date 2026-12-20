@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-18",
+  "requested_provider": "fixture",
+  "answers": [
+    {
+      "thread_id": "demo-1",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "summary": "The brand is proposing a paid campaign.",
+      "next_action": "Clarify timeline and usage rights.",
+      "missing_info": [
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "m1 · We're planning a paid winter campaign for a hiking backpack. Would you be interested in creating one Instagram Reel? Our budget is $800. Could you share availability?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$800",
+        "deliverables": "one Instagram Reel",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "m1",
+        "deliverables": "m1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": {
+          "quote": "$800",
+          "message_id": "m1",
+          "amount": "800",
+          "currency": "$"
+        },
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "default",
+      "as_of": "2026-12-18",
+      "rank": 1,
+      "drafted_reply": {
+        "subject": "Re: Winter hiking campaign",
+        "body": "Hi Sam,\n\nThanks for the details on one Instagram Reel! Could you share the proposed timeline and usage rights?\n\nThanks,\nMaya"
+      }
+    },
+    {
+      "thread_id": "demo-3",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 13 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "m2 · Thanks! Can you share the campaign brief and budget?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "default",
+      "as_of": "2026-12-18",
+      "rank": 2,
+      "drafted_reply": {
+        "subject": "Re: Proposed partnership",
+        "body": "Hi Alex,\n\nJust following up on my last note. Could you send the brief and budget if the project is still active?\n\nThanks,\nMaya"
+      }
+    }
+  ]
+}

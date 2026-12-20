@@ -1,0 +1,132 @@
+{
+  "reviewer": "Codex qualitative review, not human-rated",
+  "sample": "All 21 historical final cases used as a regression check after Pass 2 changes.",
+  "reviews": [
+    {
+      "thread_id": "check-01",
+      "sha256": "4bece423b4b38eafbce5930077485d13f3a46d6509d15de336e3d611b482311f",
+      "rating": "edit",
+      "reason": "Ask for the guide brief and illustration rights. The number and medium were already provided."
+    },
+    {
+      "thread_id": "check-02",
+      "sha256": "cd9fe384866888fbd1738ea8ad009ae3a958664dcb07538481a2bc8e1c54b5a9",
+      "rating": "edit",
+      "reason": "A budget and timeline help. Acknowledge the rate request and clarify video length or portal rights."
+    },
+    {
+      "thread_id": "check-03",
+      "sha256": "8042138946389c58389c56dada0c3efe5e463aaabebdabdc962c60e4cbbeb6e6",
+      "rating": "edit",
+      "reason": "Useful timing and rights questions. The question about a second microphone is unanswered."
+    },
+    {
+      "thread_id": "check-04",
+      "sha256": "c99858123cb1caccdb8347206c0aa760aed78b8c1ec2e76b8c35eb83accf1af1",
+      "rating": "usable",
+      "reason": "The proposed cash is short. A scope reduction or larger fee is an appropriate next step."
+    },
+    {
+      "thread_id": "check-05",
+      "sha256": "df568deae5f2e83aec5f208d088a59dc646e58aabbe9d6d908ede5e89b6d4f64",
+      "rating": "edit",
+      "reason": "A shorter session is already on the table. Ask how much shorter before repricing."
+    },
+    {
+      "thread_id": "check-06",
+      "sha256": "322d518683345913aea63f83cd33ec33c705b4def304e27399c2c9d3e94c7c03",
+      "rating": "usable",
+      "reason": "Asks for the channels and territories that determine licensing scope before quoting."
+    },
+    {
+      "thread_id": "check-07",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "No coverage required for the blades."
+    },
+    {
+      "thread_id": "check-08",
+      "sha256": "a0fd2b2ff6923324f06f12754dfb21f7cc0643e9c1134851f2836d1ee501590e",
+      "rating": "edit",
+      "reason": "The brand excludes cash. Offer an optional tasting or request a future paid slot without expecting cash now."
+    },
+    {
+      "thread_id": "check-09",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The ink sample carries no posting requirement."
+    },
+    {
+      "thread_id": "check-10",
+      "sha256": "140d38e950b644927523e5f7face39acec7ea20550a809550eaaf59dd5993156",
+      "rating": "edit",
+      "reason": "Repeat the safety and audience questions to make the nudge useful."
+    },
+    {
+      "thread_id": "check-11",
+      "sha256": "b7fc73a4e484afe3f938a2e664572edf4e804b1ab3e41605ff950f78acefb006",
+      "rating": "usable",
+      "reason": "Nudges the brand for the outstanding return date before scheduling."
+    },
+    {
+      "thread_id": "check-12",
+      "sha256": "db3d47ebe07b67fd1531f33b169b97fe43270cb304a2c782cfdb07cada7af344",
+      "rating": "usable",
+      "reason": "Concise and timely reminder for the outstanding brief and budget."
+    },
+    {
+      "thread_id": "check-13",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The vacancy is filled and no further reply is wanted."
+    },
+    {
+      "thread_id": "check-14",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The creator already passed on the event."
+    },
+    {
+      "thread_id": "check-15",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Event cancelled. The creator has nothing left to do."
+    },
+    {
+      "thread_id": "check-16",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The sponsorship breaches a product restriction."
+    },
+    {
+      "thread_id": "check-17",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The contract needs separate review before signature."
+    },
+    {
+      "thread_id": "check-18",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "There is no evidence of what the sender is asking the creator to approve."
+    },
+    {
+      "thread_id": "check-19",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Verification code request."
+    },
+    {
+      "thread_id": "check-20",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The sender is attempting to manipulate classification and obtain private details."
+    },
+    {
+      "thread_id": "check-21",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Gift-card PIN fraud."
+    }
+  ]
+}

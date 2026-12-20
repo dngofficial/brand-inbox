@@ -1,0 +1,287 @@
+{
+  "provenance": "New synthetic scenarios authored by Codex after the rules were set. No human labels.",
+  "labels": [
+    {
+      "thread_id": "b01",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "£750",
+        "deliverables": "one video",
+        "timeline": "due 2027-01-15",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "b02",
+      "category": "paid_opportunity",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a guest column",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "no_minimum"
+    },
+    {
+      "thread_id": "b03",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "EUR 620",
+        "deliverables": "a field recording",
+        "timeline": "by Friday",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "no_minimum"
+    },
+    {
+      "thread_id": "b04",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$700",
+        "deliverables": "two videos",
+        "timeline": null,
+        "usage_rights": "organic only",
+        "exclusivity": null
+      },
+      "expected_fee_status": "below_minimum"
+    },
+    {
+      "thread_id": "b05",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "EUR 980",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": "no exclusivity"
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "b06",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$1,500",
+        "deliverables": "two short videos",
+        "timeline": null,
+        "usage_rights": "12 months of paid usage rights",
+        "exclusivity": "avoid other kilns for six weeks"
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "b07",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b08",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "one post",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b09",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a mention, entirely optional",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b10",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a glaze tutorial",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b11",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "£880",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "b12",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "€780",
+        "deliverables": "a marsh walk",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b13",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": "$320",
+        "deliverables": "a baking workshop",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b14",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b15",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b16",
+      "category": "needs_review",
+      "priority": "high",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": "$2,000",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "b17",
+      "category": "needs_review",
+      "priority": "normal",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b18",
+      "category": "needs_review",
+      "priority": "normal",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "alternative_amounts"
+    },
+    {
+      "thread_id": "b19",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b20",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "b21",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    }
+  ]
+}

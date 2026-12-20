@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brand Inbox</title>
+<link rel="stylesheet" href="panel.css">
+<script src="panel.js" defer></script>
+<header>
+  <div class="section-head">
+    <h1>Reply in 5 minutes</h1>
+    <a id="back" href="/" hidden>Inbox</a>
+  </div>
+  <p id="mode">Connecting to the local app…</p>
+</header>
+<main>
+  <form id="thread">
+    <fieldset id="editor">
+      <section class="card details" aria-label="Conversation details">
+        <label>Subject <input id="subject" required maxlength="500"></label>
+        <div class="columns">
+          <label>Brand <input id="brand" maxlength="500" placeholder="Optional"></label>
+          <label>Your name <input id="creator" maxlength="500" placeholder="Optional"></label>
+        </div>
+        <details>
+          <summary>Creator preferences</summary>
+          <div class="details">
+            <label>Niche <input id="niche" maxlength="2000" placeholder="e.g. Outdoor gear"></label>
+            <label>Reply style <input id="voice" maxlength="2000" placeholder="e.g. Warm and concise"></label>
+            <label id="mailbox-address-label" hidden>Your mailbox email
+              <input id="mailbox-address" type="email" maxlength="320" placeholder="Optional, used here to identify your messages">
+            </label>
+            <label>Restrictions or minimum rates
+              <textarea id="restrictions" rows="2" maxlength="4000" placeholder="One per line, e.g. Minimum $1,000 per Instagram Reel"></textarea>
+            </label>
+          </div>
+        </details>
+      </section>
+      <section aria-labelledby="conversation">
+        <div class="section-head">
+          <h2 id="conversation">Conversation</h2>
+          <div class="mail-actions">
+            <button id="import-email" type="button" hidden>Import open email</button>
+            <button id="capture" type="button" hidden>Capture selection</button>
+          </div>
+        </div>
+        <p class="muted" id="message-help">Paste the brand email. For an existing conversation, add messages oldest first.</p>
+        <div id="messages"></div>
+        <button id="add" type="button">Add message</button>
+      </section>
+      <div class="columns">
+        <button id="analyze" type="submit" disabled>Analyze offline</button>
+        <button id="analyze-online" class="primary" type="submit" aria-describedby="mode" disabled>Analyze online</button>
+      </div>
+    </fieldset>
+  </form>
+  <div class="section-head status-row">
+    <p id="status" role="status" aria-live="polite"></p>
+    <button id="connect" type="button" hidden>Retry connection</button>
+  </div>
+  <section class="card" id="result" aria-labelledby="decision" hidden>
+    <h2 id="decision"></h2>
+    <p id="summary"></p>
+    <p id="next-action"></p>
+    <dl id="terms"></dl>
+    <details id="evidence-panel">
+      <summary>Decision evidence</summary>
+      <ul id="evidence"></ul>
+    </details>
+    <label id="draft-label" hidden>Reply draft
+      <textarea id="draft" rows="6"></textarea>
+    </label>
+    <div class="section-head draft-actions">
+      <p class="muted" id="draft-status"></p>
+      <button id="copy" type="button" hidden>Copy draft</button>
+    </div>
+  </section>
+</main>
+<template id="message-template">
+  <fieldset class="card message">
+    <legend></legend>
+    <div class="columns">
+      <label>From
+        <select class="role" required><option value="" disabled>Choose sender role</option><option value="brand" selected>Brand</option><option value="creator">Me</option></select>
+      </label>
+      <label>Date <input class="date" type="date" required></label>
+    </div>
+    <p class="muted date-hint" hidden></p>
+    <label>Sender name <input class="sender" maxlength="500" placeholder="Optional"></label>
+    <label>Message text <textarea class="body" rows="5" maxlength="50000" required></textarea></label>
+    <div class="message-actions">
+      <button class="move-earlier" type="button" hidden>Move earlier</button>
+      <button class="remove" type="button">Remove message</button>
+    </div>
+  </fieldset>
+</template>
+</html>

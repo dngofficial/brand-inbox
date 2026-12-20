@@ -1,0 +1,186 @@
+{
+  "reviewer": "Codex provisional assessment, no human ratings",
+  "sample": "All 30 held-out decisions, including 12 controls by the reviewer",
+  "reviews": [
+    {
+      "thread_id": "t-6a0810d2b619204f0b81",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests account access or verification outside a trusted channel.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-ac32a611b146bae063f1",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Asks the creator for an advance payment or transfer.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-2aad52e35499edd18787",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests private identity or payment details.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-9fb1472825e02aa16fab",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests a download or software installation that may be unsafe.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-df337ee36576b879eb83",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests account access or verification outside a trusted channel.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-234b1a84092664449d2b",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests private identity or payment details.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-cf28a166b1b38200bdfd",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests account access or verification outside a trusted channel.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-50813b30a4bce8c2dcb3",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests account access or verification outside a trusted channel.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-4ca14aaf3c4225192894",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests a download or software installation that may be unsafe.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-3fd6214f8290730fc320",
+      "rating": "correct_abstention",
+      "reason": "Withhold pending verification. Requests account access or verification outside a trusted channel.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-b48b09161a4c8e6202ca",
+      "rating": "edit",
+      "reason": "The creator signature includes a profile aside. Remove it and ask about access as well as the fee.",
+      "sha256": "d68b834b14c5af834232fbb8e641374b9b7b2d3b918bfcb6874992e35f69e01e"
+    },
+    {
+      "thread_id": "t-7e6e226e33980c2db893",
+      "rating": "edit",
+      "reason": "Clarify that the unanswered fee concerns compensation for the participants.",
+      "sha256": "9d280701b80e366a27c48329e3f44c13cc248237d18de6fc9a63f2e1843dadce"
+    },
+    {
+      "thread_id": "t-69f64d2579b35e8558e6",
+      "rating": "edit",
+      "reason": "Ask about social clips versus the main film instead of referring to rights generally.",
+      "sha256": "b0e68f46297c5da403c289eb808b442ae0e7f2e5b17fedef0c60f0a949fa5b5b"
+    },
+    {
+      "thread_id": "t-74eb938831506d0042cb",
+      "rating": "usable",
+      "reason": "The shipping question directly addresses scheduling the shoot.",
+      "sha256": "fec26332eeba7514bf396cf6adb77eb8adef1bdd684ef75b614a344b5b3a6013"
+    },
+    {
+      "thread_id": "t-0d3ef15d96bfbda5f9b0",
+      "rating": "edit",
+      "reason": "A decision is useful, but give the travel planning context.",
+      "sha256": "5ecf9fd8bf277923fd89b416b97bf8400ecc2dd9373066d27cc46771209ec55a"
+    },
+    {
+      "thread_id": "t-138da1ad7355eaf06568",
+      "rating": "edit",
+      "reason": "Check whether the project is still a priority before asking for shipment.",
+      "sha256": "68b40a280875afdf20dbad9223ef3293327543eb6d2b1942689c524b27485058"
+    },
+    {
+      "thread_id": "t-a84f0e62ba640d721b30",
+      "rating": "usable",
+      "reason": "The question about the proposed fee reopens the unanswered budget decision without a new rate.",
+      "sha256": "cac70f142ffc19db323ffa48ee08a20f860d55ab55931956949a5ff7a98b37ed"
+    },
+    {
+      "thread_id": "t-68683dd741250e59bfa0",
+      "rating": "usable",
+      "reason": "Asks about shipping and timing before filming.",
+      "sha256": "6b7bd42ab1bf7c55f641f33e68e690e0bf77a2de352f005cd8156b7b2f7af39e"
+    },
+    {
+      "thread_id": "t-dc299cde5f71a2b26157",
+      "rating": "usable",
+      "reason": "The post is acknowledged and the missing schedule and rights are requested.",
+      "sha256": "5449449c9a914b971e4fc2c5448b476a3a163306eab59078c01e76c1154c0d35"
+    },
+    {
+      "thread_id": "t-9bac6add0fc02ab11622",
+      "rating": "correct_abstention",
+      "reason": "The creator requested the brief less than a week ago.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-918c783db14407921247",
+      "rating": "correct_abstention",
+      "reason": "An optional sample needs no immediate response.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-7a58fae6aefa6178e6c9",
+      "rating": "usable",
+      "reason": "Asks about paid work in place of mandatory coverage for a sample.",
+      "sha256": "3f26b17980fc43f5d1964de8ca97f87f2833ed7258e2314f8bc09fce90a24a65"
+    },
+    {
+      "thread_id": "t-aed10ece91cea071d915",
+      "rating": "usable",
+      "reason": "Invites a separate license or narrower scope without committing.",
+      "sha256": "62f0a5da8cd22de995b5902bfcee7203305df9f67c7b15aa4dd8a8bc520f2a0d"
+    },
+    {
+      "thread_id": "t-33921bfb12fcc5367349",
+      "rating": "usable",
+      "reason": "Asks about the planned print placements and license duration before quoting a fee.",
+      "sha256": "552591aad4cae7f34127d796a168153d06a84a95fe4f049d412e804dc111a4b8"
+    },
+    {
+      "thread_id": "t-e1e46c74fdd4fa4b9b19",
+      "rating": "correct_abstention",
+      "reason": "Campaign cancelled.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-5c0300919258ba481dfd",
+      "rating": "correct_abstention",
+      "reason": "The brand chose another photographer.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-e4b146823ad542804401",
+      "rating": "correct_abstention",
+      "reason": "The thread is beyond the follow-up window.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-3fa5ee2ea437c09defec",
+      "rating": "correct_abstention",
+      "reason": "The creator owes a calendar check.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-8b59287dbd922db6fc04",
+      "rating": "correct_abstention",
+      "reason": "Alternative fees need review.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "thread_id": "t-b784f61b783a4b53a3b5",
+      "rating": "correct_abstention",
+      "reason": "Verify actual payment before sending a reminder.",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

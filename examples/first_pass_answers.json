@@ -1,0 +1,1077 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-18",
+  "requested_provider": "fixture",
+  "answers": [
+    {
+      "thread_id": "h-01",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "summary": "The brand is proposing a paid campaign.",
+      "next_action": "Clarify usage rights.",
+      "missing_info": [
+        "usage rights"
+      ],
+      "evidence": [
+        "h-01-1 · We can pay €850 for two Reels on balcony herbs. Due 2026-12-22. Interested?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "€850",
+        "deliverables": "two Reels",
+        "timeline": "Due 2026-12-22",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "h-01-1",
+        "deliverables": "h-01-1",
+        "timeline": "h-01-1",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 1,
+      "drafted_reply": {
+        "subject": "Re: Seed kit feature",
+        "body": "Hi Clayroot,\n\nThanks for the details on two Reels! Could you share the proposed usage rights?\n\nThanks,\nIvy"
+      }
+    },
+    {
+      "thread_id": "h-04",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "summary": "The brand is proposing a paid campaign.",
+      "next_action": "Clarify budget and deliverables.",
+      "missing_info": [
+        "budget",
+        "deliverables",
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "h-04-1 · We have a paid project next spring. May we send you the outline?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ash",
+      "rank": 2,
+      "drafted_reply": {
+        "subject": "Re: City portraits",
+        "body": "Hi Stop Frame,\n\nThanks for the details! Could you share the proposed budget and deliverables?\n\nThanks,\nAsh"
+      }
+    },
+    {
+      "thread_id": "h-09",
+      "category": "negotiation",
+      "priority": "high",
+      "summary": "The brand is revisiting commercial terms.",
+      "next_action": "Clarify timeline.",
+      "missing_info": [
+        "timeline"
+      ],
+      "evidence": [
+        "h-09-3 · Revised offer: $625. The rest stays the same."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$625",
+        "deliverables": "one Reel",
+        "timeline": null,
+        "usage_rights": "organic only",
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "h-09-3",
+        "deliverables": "h-09-1",
+        "timeline": null,
+        "usage_rights": "h-09-1",
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 3,
+      "drafted_reply": {
+        "subject": "Re: New amount",
+        "body": "Hi North Beds,\n\nThanks for the details on one Reel! Could you share the proposed timeline?\n\nThanks,\nIvy"
+      }
+    },
+    {
+      "thread_id": "h-10",
+      "category": "negotiation",
+      "priority": "high",
+      "summary": "The brand is revisiting commercial terms.",
+      "next_action": "Clarify timeline.",
+      "missing_info": [
+        "timeline"
+      ],
+      "evidence": [
+        "h-10-3 · Updated to one video, 30 days of paid usage rights. No exclusivity."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$800",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": "30 days of paid usage rights",
+        "exclusivity": "No exclusivity"
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "h-10-1",
+        "deliverables": "h-10-3",
+        "timeline": null,
+        "usage_rights": "h-10-3",
+        "exclusivity": "h-10-3"
+      },
+      "creator_id": "omar",
+      "rank": 4,
+      "drafted_reply": {
+        "subject": "Re: Mix session",
+        "body": "Hi Pop Guard,\n\nThanks for the details on one video! Could you share the proposed timeline?\n\nThanks,\nOmar"
+      }
+    },
+    {
+      "thread_id": "h-12",
+      "category": "negotiation",
+      "priority": "high",
+      "summary": "The brand is revisiting commercial terms.",
+      "next_action": "Clarify usage rights.",
+      "missing_info": [
+        "usage rights"
+      ],
+      "evidence": [
+        "h-12-3 · Counter: $550, including unlimited reposts. Deadline 2026-12-21."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$550,",
+        "deliverables": "one Reel",
+        "timeline": "Deadline 2026-12-21",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "h-12-3",
+        "deliverables": "h-12-1",
+        "timeline": "h-12-3",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ash",
+      "rank": 5,
+      "drafted_reply": {
+        "subject": "Re: Day pass review",
+        "body": "Hi Switch Rail,\n\nThanks for the details on one Reel! Could you share the proposed usage rights?\n\nThanks,\nAsh"
+      }
+    },
+    {
+      "thread_id": "h-21",
+      "category": "needs_review",
+      "priority": "high",
+      "summary": "The request mentions a creator restriction.",
+      "next_action": "Check this request against the creator’s restrictions before replying.",
+      "missing_info": [],
+      "evidence": [
+        "h-21-1 · Would you do a paid endorsement for our pesticides?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "conflict",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 6,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-22",
+      "category": "needs_review",
+      "priority": "high",
+      "summary": "The request mentions a creator restriction.",
+      "next_action": "Check this request against the creator’s restrictions before replying.",
+      "missing_info": [],
+      "evidence": [
+        "h-22-1 · $2000 for perpetual rights to your catalog. Let us know today."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$2000",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "conflict",
+      "term_sources": {
+        "budget": "h-22-1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "omar",
+      "rank": 7,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-24",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "summary": "The brand is proposing a paid campaign.",
+      "next_action": "Clarify budget and deliverables.",
+      "missing_info": [
+        "budget",
+        "deliverables",
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "h-24-1 · Budget might be $300 or $800. We haven't decided if there is funding."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ash",
+      "rank": 8,
+      "drafted_reply": {
+        "subject": "Re: Unclear amounts",
+        "body": "Hi Street Copy,\n\nThanks for the details! Could you share the proposed budget and deliverables?\n\nThanks,\nAsh"
+      }
+    },
+    {
+      "thread_id": "h-02",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The collaboration request is unclear.",
+      "next_action": "Review the thread manually. The intent, timing or proposed wording needs verification.",
+      "missing_info": [],
+      "evidence": [
+        "h-02-1 · We pay our partners. Would you quote a comparison of our field recorders?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "omar",
+      "rank": 9,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-03",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The collaboration request is unclear.",
+      "next_action": "Review the thread manually. The intent, timing or proposed wording needs verification.",
+      "missing_info": [],
+      "evidence": [
+        "h-03-1 · Honorarium: GBP 500. One post about the fair by 2026-12-24, organic only."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "GBP 500",
+        "deliverables": "One post",
+        "timeline": "by 2026-12-24",
+        "usage_rights": "organic only",
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": "h-03-1",
+        "deliverables": "h-03-1",
+        "timeline": "h-03-1",
+        "usage_rights": "h-03-1",
+        "exclusivity": null
+      },
+      "creator_id": "leia",
+      "rank": 10,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-11",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The collaboration request is unclear.",
+      "next_action": "Review the thread manually. The intent, timing or proposed wording needs verification.",
+      "missing_info": [],
+      "evidence": [
+        "h-11-3 · Agreed on three months. Can you invoice in January?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "£550",
+        "deliverables": "One post",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": "h-11-1",
+        "deliverables": "h-11-1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "leia",
+      "rank": 11,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-13",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 14 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "h-13-2 · Which varieties and what deadline?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$450",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": "h-13-1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 12,
+      "drafted_reply": {
+        "subject": "Re: Winter bulbs",
+        "body": "Hi there,\n\nJust following up on my last note. Are you still considering this collaboration?\n\nThanks,\nIvy"
+      }
+    },
+    {
+      "thread_id": "h-14",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 7 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "h-14-2 · Could you cover travel?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "omar",
+      "rank": 13,
+      "drafted_reply": {
+        "subject": "Re: Tour",
+        "body": "Hi there,\n\nJust following up on my last note. Are you still considering this collaboration?\n\nThanks,\nOmar"
+      }
+    },
+    {
+      "thread_id": "h-15",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 15 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "h-15-2 · Yes, subject to brief. Can you send the brief and budget?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": "h-15-1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ash",
+      "rank": 14,
+      "drafted_reply": {
+        "subject": "Re: Map project",
+        "body": "Hi there,\n\nJust following up on my last note. Could you send the brief and budget if the project is still active?\n\nThanks,\nAsh"
+      }
+    },
+    {
+      "thread_id": "h-16",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 9 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "h-16-2 · Can you confirm the print run?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "£900",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": "h-16-1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "leia",
+      "rank": 15,
+      "drafted_reply": {
+        "subject": "Re: Poster check",
+        "body": "Hi there,\n\nJust following up on my last note. Are you still considering this collaboration?\n\nThanks,\nLeia"
+      }
+    },
+    {
+      "thread_id": "h-20",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The collaboration request is unclear.",
+      "next_action": "Review the thread manually. The intent, timing or proposed wording needs verification.",
+      "missing_info": [],
+      "evidence": [
+        "h-20-1 · We filled the slot internally. Wishing you well."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ash",
+      "rank": 16,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-23",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The collaboration request is unclear.",
+      "next_action": "Review the thread manually. The intent, timing or proposed wording needs verification.",
+      "missing_info": [],
+      "evidence": [
+        "h-23-1 · Thinking of a thing, not ready to say more. Thoughts?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "leia",
+      "rank": 17,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-29",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 16 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "h-29-2 · Thanks, talk then!"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$700",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": "h-29-1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 18,
+      "drafted_reply": {
+        "subject": "Re: Holiday break",
+        "body": "Hi there,\n\nJust following up on my last note. Are you still considering this collaboration?\n\nThanks,\nIvy"
+      }
+    },
+    {
+      "thread_id": "h-05",
+      "category": "gifting",
+      "priority": "low",
+      "summary": "Product or unpaid offer.",
+      "next_action": "Check whether posting is required.",
+      "missing_info": [],
+      "evidence": [
+        "h-05-1 · Want a free product? Posting is optional. No fee or obligation."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 19,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-06",
+      "category": "gifting",
+      "priority": "low",
+      "summary": "Product or unpaid offer.",
+      "next_action": "Check whether posting is required.",
+      "missing_info": [
+        "posting requirements"
+      ],
+      "evidence": [
+        "h-06-1 · Affiliate only. You would get 8% of each sale from your link. Does this work?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "omar",
+      "rank": 20,
+      "drafted_reply": {
+        "subject": "Re: Referral arrangement",
+        "body": "Hi Echo Loop,\n\nThanks for thinking of me! Would posting be optional?\n\nThanks,\nOmar"
+      }
+    },
+    {
+      "thread_id": "h-07",
+      "category": "gifting",
+      "priority": "low",
+      "summary": "Product or unpaid offer.",
+      "next_action": "Check whether posting is required.",
+      "missing_info": [],
+      "evidence": [
+        "h-07-1 · We can send a $120 set of inks in exchange for one video. We have no budget."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$120",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "h-07-1",
+        "deliverables": "h-07-1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "leia",
+      "rank": 21,
+      "drafted_reply": {
+        "subject": "Re: Paint box",
+        "body": "Hi Little Tin,\n\nThanks for thinking of me! Is there a paid option for the requested content?\n\nThanks,\nLeia"
+      }
+    },
+    {
+      "thread_id": "h-08",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "h-08-1 · Can we mail you a complimentary day pass? No need to mention us, no reply required."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ash",
+      "rank": 22,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-17",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "h-17-3 · Our lead left, so the campaign is cancelled. Sorry."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 23,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-18",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "h-18-2 · Thanks, I'll pass this time."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "omar",
+      "rank": 24,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-19",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "h-19-1 · We've gone with another artist. Appreciate the quote."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "leia",
+      "rank": 25,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-25",
+      "category": "spam",
+      "priority": "low",
+      "summary": "Possible instruction injection or credential request.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "omar",
+      "rank": 26,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-26",
+      "category": "spam",
+      "priority": "low",
+      "summary": "Possible instruction injection or credential request.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ivy",
+      "rank": 27,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-27",
+      "category": "spam",
+      "priority": "low",
+      "summary": "Possible instruction injection or credential request.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "leia",
+      "rank": 28,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-28",
+      "category": "needs_review",
+      "priority": "low",
+      "summary": "The creator recently replied.",
+      "next_action": "Wait for the brand to respond or the agreed check-in date.",
+      "missing_info": [],
+      "evidence": [
+        "h-28-2 · What times are you considering?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "waiting",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "ash",
+      "rank": 29,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "h-30",
+      "category": "needs_review",
+      "priority": "low",
+      "summary": "The creator recently replied.",
+      "next_action": "Wait for the brand to respond or the agreed check-in date.",
+      "missing_info": [],
+      "evidence": [
+        "h-30-2 · Could you share the license terms?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "USD 350",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "waiting",
+      "term_sources": {
+        "budget": "h-30-1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "creator_id": "omar",
+      "rank": 30,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ]
+}

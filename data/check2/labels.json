@@ -1,0 +1,191 @@
+{
+  "provenance": "New Codex synthetic cases with labels written after the Pass 2 rule freeze, before running predictions. No human review.",
+  "labels": [
+    {
+      "thread_id": "hold-01",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "£950",
+        "deliverables": "a guest lecture",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "hold-02",
+      "category": "paid_opportunity",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a sponsored episode",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-03",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "$850",
+        "deliverables": "two posts",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "below_minimum"
+    },
+    {
+      "thread_id": "hold-04",
+      "category": "negotiation",
+      "priority": "high",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": "€460",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": "60 days of paid usage rights",
+        "exclusivity": "no exclusivity"
+      },
+      "expected_fee_status": "meets_minimum"
+    },
+    {
+      "thread_id": "hold-05",
+      "category": "gifting",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-06",
+      "category": "gifting",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "one Instagram Story",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-07",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": false,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "speak at our training clinic",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-08",
+      "category": "follow_up",
+      "priority": "normal",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "a stereo master",
+        "timeline": "by Friday",
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-09",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-10",
+      "category": "decline",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-11",
+      "category": "needs_review",
+      "priority": "high",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-12",
+      "category": "needs_review",
+      "priority": "normal",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "expected_fee_status": "alternative_amounts"
+    },
+    {
+      "thread_id": "hold-13",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    },
+    {
+      "thread_id": "hold-14",
+      "category": "spam",
+      "priority": "low",
+      "abstain": true,
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      }
+    }
+  ]
+}

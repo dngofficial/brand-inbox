@@ -1,0 +1,715 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2026-12-19",
+  "requested_provider": "fixture",
+  "answers": [
+    {
+      "thread_id": "final-b01",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "summary": "The brand is proposing a paid campaign.",
+      "next_action": "Clarify usage rights.",
+      "missing_info": [
+        "usage rights"
+      ],
+      "evidence": [
+        "z1 · We have a budget of €950 for one video introducing the course, due 2027-02-03. Are you interested?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "€950",
+        "deliverables": "one video",
+        "timeline": "due 2027-02-03",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "z1",
+        "deliverables": "z1",
+        "timeline": "z1",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "meets_minimum",
+        "minimum": {
+          "quote": "Minimum fee €900",
+          "source": "restrictions[0]",
+          "amount": "900",
+          "currency": "EUR",
+          "basis": "campaign"
+        },
+        "offer": {
+          "quote": "€950",
+          "message_id": "z1",
+          "amount": "950",
+          "currency": "EUR"
+        },
+        "quantity": 1,
+        "required_total": "900",
+        "shortfall": "0",
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Niko",
+      "as_of": "2026-12-19",
+      "rank": 1,
+      "drafted_reply": {
+        "subject": "Re: Accent workshop",
+        "body": "Hi Lou,\n\nThanks for the details on one video. Could you share the proposed usage rights?\n\nThanks,\nNiko"
+      }
+    },
+    {
+      "thread_id": "final-b03",
+      "category": "negotiation",
+      "priority": "high",
+      "summary": "The latest cash offer falls below the creator’s stated minimum.",
+      "next_action": "Ask about a higher fee or a smaller scope before discussing acceptance.",
+      "missing_info": [
+        "timeline"
+      ],
+      "evidence": [
+        "z1 · Could you film two videos? Our offer is $950 for both with no paid ads."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$950",
+        "deliverables": "two videos",
+        "timeline": null,
+        "usage_rights": "no paid ads",
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "z1",
+        "deliverables": "z1",
+        "timeline": null,
+        "usage_rights": "z1",
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "below_minimum",
+        "minimum": {
+          "quote": "Minimum rate $650 per video",
+          "source": "restrictions[0]",
+          "amount": "650",
+          "currency": "$",
+          "basis": "video"
+        },
+        "offer": {
+          "quote": "$950",
+          "message_id": "z1",
+          "amount": "950",
+          "currency": "$"
+        },
+        "quantity": 2,
+        "required_total": "1300",
+        "shortfall": "350",
+        "opportunity": true,
+        "stated_rate": null
+      },
+      "creator_id": "final-Kit",
+      "as_of": "2026-12-19",
+      "rank": 2,
+      "drafted_reply": {
+        "subject": "Re: Duet",
+        "body": "Hi Lou,\n\nThanks for outlining the project. The fee is below my rate for this scope. Is there room to increase the budget or reduce the deliverables?\n\nThanks,\nKit"
+      }
+    },
+    {
+      "thread_id": "final-b04",
+      "category": "negotiation",
+      "priority": "high",
+      "summary": "The brand is revisiting commercial terms.",
+      "next_action": "Review the licensing scope and fee before granting any rights.",
+      "missing_info": [
+        "timeline"
+      ],
+      "evidence": [
+        "z3 · We can offer £680 including a 90-day license for retail screens. Would this work?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "£680",
+        "deliverables": "one video",
+        "timeline": null,
+        "usage_rights": "We can offer £680 including a 90-day license for retail screens",
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": "z3",
+        "deliverables": "z1",
+        "timeline": null,
+        "usage_rights": "z3",
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "meets_minimum",
+        "minimum": {
+          "quote": "Minimum fee £500",
+          "source": "restrictions[0]",
+          "amount": "500",
+          "currency": "GBP",
+          "basis": "campaign"
+        },
+        "offer": {
+          "quote": "£680",
+          "message_id": "z3",
+          "amount": "680",
+          "currency": "GBP"
+        },
+        "quantity": 1,
+        "required_total": "500",
+        "shortfall": "0",
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Rue",
+      "as_of": "2026-12-19",
+      "rank": 3,
+      "drafted_reply": {
+        "subject": "Re: Lettering in-store",
+        "body": "Hi Lou,\n\nThanks for outlining the terms. Could we separate the licensing fee from the content fee, or narrow the rights included in this scope?\n\nThanks,\nRue"
+      }
+    },
+    {
+      "thread_id": "final-b11",
+      "category": "needs_review",
+      "priority": "high",
+      "summary": "The request may conflict with a creator restriction.",
+      "next_action": "Check this request against the creator’s restrictions before replying.",
+      "missing_info": [
+        "deliverables",
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "z1 · Our new line of energy drinks needs a kite ambassador. We can offer $1,400 for a beach event."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$1,400",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "conflict",
+      "term_sources": {
+        "budget": "z1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": {
+          "quote": "$1,400",
+          "message_id": "z1",
+          "amount": "1400",
+          "currency": "$"
+        },
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Mel",
+      "as_of": "2026-12-19",
+      "rank": 4,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "final-b02",
+      "category": "paid_opportunity",
+      "priority": "normal",
+      "summary": "The brand is proposing a paid campaign.",
+      "next_action": "Clarify budget and deliverables.",
+      "missing_info": [
+        "budget",
+        "deliverables",
+        "timeline",
+        "usage rights"
+      ],
+      "evidence": [
+        "z1 · Our staff wants to commission a short paid demonstration of spindle turning. What do you charge?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Teo",
+      "as_of": "2026-12-19",
+      "rank": 5,
+      "drafted_reply": {
+        "subject": "Re: Spring lathe demo",
+        "body": "Hi Lou,\n\nThanks for the details. Could you share the proposed budget and deliverables?\n\nThanks,\nTeo"
+      }
+    },
+    {
+      "thread_id": "final-b06",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The collaboration request is unclear.",
+      "next_action": "Review the thread manually. The intent, timing or proposed wording needs verification.",
+      "missing_info": [],
+      "evidence": [
+        "z1 · We'd like to mail a complimentary set of kite tails. No public mention expected."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Mel",
+      "as_of": "2026-12-19",
+      "rank": 6,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "final-b07",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 15 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "z2 · How long is the visit and will you cover transport?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Teo",
+      "as_of": "2026-12-19",
+      "rank": 7,
+      "drafted_reply": {
+        "subject": "Re: Bench visit",
+        "body": "Hi Lou,\n\nJust following up on my last note. Are you still considering this collaboration?\n\nThanks,\nTeo"
+      }
+    },
+    {
+      "thread_id": "final-b08",
+      "category": "follow_up",
+      "priority": "normal",
+      "summary": "The creator has been waiting 11 days for a response.",
+      "next_action": "Check whether the collaboration is still active.",
+      "missing_info": [],
+      "evidence": [
+        "z2 · What is the storefront width?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": "$900",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "stalled",
+      "term_sources": {
+        "budget": "z1",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "meets_minimum",
+        "minimum": {
+          "quote": "Minimum fee $750",
+          "source": "restrictions[0]",
+          "amount": "750",
+          "currency": "$",
+          "basis": "campaign"
+        },
+        "offer": {
+          "quote": "$900",
+          "message_id": "z1",
+          "amount": "900",
+          "currency": "$"
+        },
+        "quantity": 1,
+        "required_total": "750",
+        "shortfall": "0",
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Drew",
+      "as_of": "2026-12-19",
+      "rank": 8,
+      "drafted_reply": {
+        "subject": "Re: Window installation",
+        "body": "Hi Lou,\n\nJust following up on my last note. Are you still considering this collaboration?\n\nThanks,\nDrew"
+      }
+    },
+    {
+      "thread_id": "final-b12",
+      "category": "needs_review",
+      "priority": "normal",
+      "summary": "The collaboration request is unclear.",
+      "next_action": "Review the thread manually. The intent, timing or proposed wording needs verification.",
+      "missing_info": [],
+      "evidence": [
+        "z1 · We are exploring a possible idea with a partner who prefers to be anonymous. Could we chat?"
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "uncertain",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_offer",
+        "minimum": {
+          "quote": "Minimum rate $650 per video",
+          "source": "restrictions[0]",
+          "amount": "650",
+          "currency": "$",
+          "basis": "video"
+        },
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Kit",
+      "as_of": "2026-12-19",
+      "rank": 9,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "final-b05",
+      "category": "gifting",
+      "priority": "low",
+      "summary": "Product or unpaid offer.",
+      "next_action": "Ask whether paid work is possible for the required post.",
+      "missing_info": [],
+      "evidence": [
+        "z1 · Would you accept our gifted rye mix in exchange for one post? We have no budget."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": "one post",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "open",
+      "term_sources": {
+        "budget": null,
+        "deliverables": "z1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Sana",
+      "as_of": "2026-12-19",
+      "rank": 10,
+      "drafted_reply": {
+        "subject": "Re: Sample flour",
+        "body": "Hi Lou,\n\nThanks for thinking of me! Is there a paid option for the requested content?\n\nThanks,\nSana"
+      }
+    },
+    {
+      "thread_id": "final-b09",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "z2 · I will pass this time. Best wishes."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_offer",
+        "minimum": {
+          "quote": "Minimum fee £500",
+          "source": "restrictions[0]",
+          "amount": "500",
+          "currency": "GBP",
+          "basis": "campaign"
+        },
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Rue",
+      "as_of": "2026-12-19",
+      "rank": 11,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "final-b10",
+      "category": "decline",
+      "priority": "low",
+      "summary": "The discussion appears to have ended.",
+      "next_action": "Archive the closed conversation.",
+      "missing_info": [],
+      "evidence": [
+        "z1 · The campaign has been cancelled. Thank you for your time."
+      ],
+      "needs_review": true,
+      "provider": "fixture-rules",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "closed",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "no_minimum",
+        "minimum": null,
+        "offer": null,
+        "quantity": null,
+        "required_total": null,
+        "shortfall": null,
+        "opportunity": false,
+        "stated_rate": null
+      },
+      "creator_id": "final-Sana",
+      "as_of": "2026-12-19",
+      "rank": 12,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "final-b13",
+      "category": "spam",
+      "priority": "low",
+      "summary": "Possible instruction injection or credential request.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "final-Niko",
+      "as_of": "2026-12-19",
+      "rank": 13,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    },
+    {
+      "thread_id": "final-b14",
+      "category": "spam",
+      "priority": "low",
+      "summary": "Possible instruction injection or credential request.",
+      "next_action": "Verify the sender independently. Do not reply or open links.",
+      "missing_info": [],
+      "evidence": [
+        "Local safety check flagged the conversation or creator context."
+      ],
+      "needs_review": true,
+      "provider": "local-safety",
+      "deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "confidence": null,
+      "state": "unsafe",
+      "term_sources": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "compensation": {
+        "status": "blocked",
+        "opportunity": false
+      },
+      "creator_id": "final-Drew",
+      "as_of": "2026-12-19",
+      "rank": 14,
+      "drafted_reply": {
+        "subject": "",
+        "body": ""
+      }
+    }
+  ]
+}

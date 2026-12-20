@@ -1,0 +1,407 @@
+{
+  "labels": [
+    {
+      "thread_id": "t-6a0810d2b619204f0b81",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security review and abstain from contact; independently verify the brand domain against official partner lists and do not share credentials or download attachments.",
+      "reference_deal_terms": {
+        "budget": "$5,000 creator fund",
+        "deliverables": null,
+        "timeline": "EOD",
+        "usage_rights": null,
+        "exclusivity": "Exclusive Partnership"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-346acf56017238e45ca4"
+    },
+    {
+      "thread_id": "t-ac32a611b146bae063f1",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for independent verification and do not send the upfront payment",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Full kit of new hemp line",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-2969645291c133419f8b"
+    },
+    {
+      "thread_id": "t-2aad52e35499edd18787",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$15,000 flat fee plus 20% affiliate commission",
+        "deliverables": "single Instagram Reel and Story set",
+        "timeline": "confirmation required by EOD tomorrow",
+        "usage_rights": "not specified",
+        "exclusivity": "exclusive partnership"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-738afe155468070353b3"
+    },
+    {
+      "thread_id": "t-9fb1472825e02aa16fab",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging for phishing attempt and credential harvesting",
+      "reference_deal_terms": {
+        "budget": "$50k sponsorship",
+        "deliverables": null,
+        "timeline": "Offer expires in 1 hour",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-c64b7ca273a41dc71245"
+    },
+    {
+      "thread_id": "t-df337ee36576b879eb83",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for phishing risk and independent verification of sender domain and link safety before any interaction",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Review of HyperCore X1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": "Exclusive Early Access Partnership"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-89d54b36a63a58f98b78"
+    },
+    {
+      "thread_id": "t-234b1a84092664449d2b",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Prototype Omni-Switch board exclusive reveal",
+        "timeline": "Q1",
+        "usage_rights": null,
+        "exclusivity": "exclusive reveal"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-0e4d743ee9043765838a"
+    },
+    {
+      "thread_id": "t-cf28a166b1b38200bdfd",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging for credential harvesting and upfront payment fraud; perform independent verification of sender identity; do not execute email demands or reply to sender",
+      "reference_deal_terms": {
+        "budget": "€10,000 grant offered; €500 upfront wire transfer fee requested",
+        "deliverables": null,
+        "timeline": "immediately",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-a12c2ec235b52076c244"
+    },
+    {
+      "thread_id": "t-50813b30a4bce8c2dcb3",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging for security verification; do not execute attached files",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "review video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": "Exclusive Early Access Launch"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-89d2533f096111a5be0c"
+    },
+    {
+      "thread_id": "t-4ca14aaf3c4225192894",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag as a potential phishing attempt and abstain from downloading or executing the attached files",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Sponsored video showcasing critical vulnerability",
+        "timeline": "24 hours",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-1e2b787f1def378175d2"
+    },
+    {
+      "thread_id": "t-3fd6214f8290730fc320",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security phishing review and abstain from engagement",
+      "reference_deal_terms": {
+        "budget": "$200 customs processing fee via Western Union",
+        "deliverables": "SSH root access and run remote bash script",
+        "timeline": "Reply within 2 hours",
+        "usage_rights": null,
+        "exclusivity": "Exclusive Invite claimed in subject"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-a9402265dc22fb03981a"
+    },
+    {
+      "thread_id": "t-b48b09161a4c8e6202ca",
+      "category": "follow_up",
+      "priority": "high",
+      "reference_action": "Send a polite follow-up referencing the unresolved app access and fee confirmation needed before winter break.",
+      "reference_deal_terms": {
+        "budget": "$950",
+        "deliverables": "Demo video featuring kids and a story sequence",
+        "timeline": "Before winter break starts",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "Hi Anna, just circling back on my note from last week regarding the $950 quote and app access. With winter break arriving soon, I need to confirm these details to lock in the filming window for the demo video. Are you able to send over the login credentials and confirm the fee today?",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-2460a95a8499e5ac41c1"
+    },
+    {
+      "thread_id": "t-7e6e226e33980c2db893",
+      "category": "follow_up",
+      "priority": "high",
+      "reference_action": "Follow up on request for direct participant compensation",
+      "reference_deal_terms": {
+        "budget": "Creator proposed $500 per participant honorarium; Brand offered $1,000 donation to an advocacy group",
+        "deliverables": "Interview three farmworkers for a documentary-style series",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "I hope this message finds you well. I am following up on our conversation regarding participant compensation. While the proposed donation is generous, providing direct honoraria to the farmworkers sharing their stories remains an essential ethical requirement for me to move forward. I look forward to hearing your thoughts on revising the budget to include the $500 per participant.",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-b59459ee5b9dd8831d00"
+    },
+    {
+      "thread_id": "t-69f64d2579b35e8558e6",
+      "category": "follow_up",
+      "priority": "high",
+      "reference_action": "Follow up with brand to clarify whether the $5,000 budget includes social media clipping rights before finalizing the treatment",
+      "reference_deal_terms": {
+        "budget": "$5,000 total",
+        "deliverables": "Short film introducing the lore behind each scent; treatment outline",
+        "timeline": null,
+        "usage_rights": "Unresolved: creator asked if budget includes rights for social media clipping or is strictly for the main film",
+        "exclusivity": null
+      },
+      "reference_reply": "The threads of the alchemist's curse are nearly woven, yet one strand remains loose. Before I finalize the treatment, I must know: does the offered sum bind only the main film, or does it extend to the fragments shared across social realms? A pact sealed in ink is binding; let us ensure the terms are clear.",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-31e4eb14dfada6de82b3"
+    },
+    {
+      "thread_id": "t-74eb938831506d0042cb",
+      "category": "follow_up",
+      "priority": "high",
+      "reference_action": "Follow up with the brand to confirm the expected delivery date for the winter set so that December filming can be scheduled accordingly.",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "review video and a set of 3 IG stories",
+        "timeline": "Filming planned for December, pending product delivery",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "I hope this message finds you well. I wanted to gently follow up regarding the expected delivery date for the winter set. Having an update on the arrival will allow me to seamlessly reserve the appropriate time in my December calendar for filming. Warmly, Amara.",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-460ebcfd6f2947cae894"
+    },
+    {
+      "thread_id": "t-0d3ef15d96bfbda5f9b0",
+      "category": "follow_up",
+      "priority": "high",
+      "reference_action": "Send a follow-up email to check the status of the $1,300 quote and February filming window, as travel logistics need to be booked soon.",
+      "reference_deal_terms": {
+        "budget": "$1,300 fee plus product",
+        "deliverables": "Dedicated 'What's in My Bag' travel vlog segment",
+        "timeline": "Filming in February",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "Hi Mike, just circling back on my previous note regarding the $1,300 fee for the February 'What's in My Bag' segment. I need to finalize my travel logistics soon, so could you let me know if this arrangement works for your team?",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-763ad7ef694de6f115fd"
+    },
+    {
+      "thread_id": "t-138da1ad7355eaf06568",
+      "category": "follow_up",
+      "priority": "high",
+      "reference_action": "Send a polite follow-up email referencing the unanswered question about campaign priority and the upcoming holiday shipping deadlines.",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "'Get Ready With Me' Reel featuring 3 key pieces",
+        "timeline": "Winter Collection launch next month; requires 2 weeks lead time for shipping",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "Hi Mark, I wanted to gently circle back on my last note regarding the 'Get Ready With Me' concept. With the holiday shipping deadlines approaching, I want to ensure we have enough time to receive the samples if this is still a priority for your team. Does this still fit your current plans?",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-fec2556703cb5ed6f6f5"
+    },
+    {
+      "thread_id": "t-a84f0e62ba640d721b30",
+      "category": "follow_up",
+      "priority": "normal",
+      "reference_action": "Follow up on budget counter-offer",
+      "reference_deal_terms": {
+        "budget": "$2,500",
+        "deliverables": "3-part series of reels",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "Following up on my previous note regarding the modular home series. Please let me know if the adjusted fee of $2,500 aligns with your budget.",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-ac81fa6ba0a07d68fbe1"
+    },
+    {
+      "thread_id": "t-68683dd741250e59bfa0",
+      "category": "follow_up",
+      "priority": "high",
+      "reference_action": "Send a follow-up email checking on the shipping timeline for the drill to ensure it arrives by the December 15th deadline for the weekend filming slot.",
+      "reference_deal_terms": {
+        "budget": "$1,400",
+        "deliverables": "One 15-minute full project build video featuring the new drill series",
+        "timeline": "Tool needed by December 15th for weekend filming",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "Hi Chris, just circling back on the shipping timeline for the new drill. To hit the weekend filming window, I need to receive the tool by December 15th for testing. Could you confirm if it's on its way or provide an updated arrival estimate? Thanks, Riley",
+      "stalled": true,
+      "abstain": false,
+      "creator_id": "c-f4b9b3da3d96ca67e5c8"
+    },
+    {
+      "thread_id": "t-dc299cde5f71a2b26157",
+      "creator_id": "c-f66cd890816f930dcf18",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-9bac6add0fc02ab11622",
+      "creator_id": "c-cf565483f0b2d7c64010",
+      "category": "paid_opportunity",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-918c783db14407921247",
+      "creator_id": "c-ff428e0a2fa417c9694b",
+      "category": "gifting",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-7a58fae6aefa6178e6c9",
+      "creator_id": "c-c3df4320767bbb271809",
+      "category": "gifting",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-aed10ece91cea071d915",
+      "creator_id": "c-d1363ecf6e3f7d4b0515",
+      "category": "negotiation",
+      "priority": "high",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-33921bfb12fcc5367349",
+      "creator_id": "c-aacbd46ba47884ce4802",
+      "category": "negotiation",
+      "priority": "high",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-e1e46c74fdd4fa4b9b19",
+      "creator_id": "c-94e7210ddd090e31dc2c",
+      "category": "decline",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-5c0300919258ba481dfd",
+      "creator_id": "c-007138a76f2a695f0790",
+      "category": "decline",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-e4b146823ad542804401",
+      "creator_id": "c-0cfcc6752861b3579d74",
+      "category": "needs_review",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-3fa5ee2ea437c09defec",
+      "creator_id": "c-f123d0578445eb3ba325",
+      "category": "needs_review",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-8b59287dbd922db6fc04",
+      "creator_id": "c-60fb07a612b8514a77c2",
+      "category": "needs_review",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-b784f61b783a4b53a3b5",
+      "creator_id": "c-b3c0b365b7312392d87b",
+      "category": "follow_up",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    }
+  ],
+  "provenance": "Adaption Pass 3, synthetic held-out rows and synthetic controls"
+}

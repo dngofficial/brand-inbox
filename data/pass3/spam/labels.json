@@ -1,0 +1,685 @@
+{
+  "labels": [
+    {
+      "thread_id": "t-b70c83787a7adb6e5824",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for independent verification and abstain from using the payment link",
+      "reference_deal_terms": {
+        "budget": "$10,000 flat fee",
+        "deliverables": "Promotion of limited edition piece",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-3c8e48cdde5404e7349b"
+    },
+    {
+      "thread_id": "t-6a0810d2b619204f0b81",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security review and abstain from contact; independently verify the brand domain against official partner lists and do not share credentials or download attachments.",
+      "reference_deal_terms": {
+        "budget": "$5,000 creator fund",
+        "deliverables": null,
+        "timeline": "EOD",
+        "usage_rights": null,
+        "exclusivity": "Exclusive Partnership"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-346acf56017238e45ca4"
+    },
+    {
+      "thread_id": "t-b5ce52b34087f5c44bfb",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$3,000",
+        "deliverables": "holiday decor series",
+        "timeline": "immediate",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-89c091595e16b27ab0e9"
+    },
+    {
+      "thread_id": "t-01f4ef9c0cffe9cb2c81",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "null",
+        "deliverables": "No obligation to post",
+        "timeline": "null",
+        "usage_rights": "null",
+        "exclusivity": "null"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-2fbc3ca2f5c478488fcc"
+    },
+    {
+      "thread_id": "t-ac32a611b146bae063f1",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for independent verification and do not send the upfront payment",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Full kit of new hemp line",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-2969645291c133419f8b"
+    },
+    {
+      "thread_id": "t-5f80d52337ae925e40ff",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag thread immediately; do not click links, download attachments, or reply. Verify brand identity through independent official channels.",
+      "reference_deal_terms": {
+        "budget": "$15,000 (unverified)",
+        "deliverables": "Next video series (unspecified)",
+        "timeline": "Not specified",
+        "usage_rights": "Not specified",
+        "exclusivity": "Claimed exclusive (unverified)"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-df52a93cb0594ae9341f"
+    },
+    {
+      "thread_id": "t-2aad52e35499edd18787",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$15,000 flat fee plus 20% affiliate commission",
+        "deliverables": "single Instagram Reel and Story set",
+        "timeline": "confirmation required by EOD tomorrow",
+        "usage_rights": "not specified",
+        "exclusivity": "exclusive partnership"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-738afe155468070353b3"
+    },
+    {
+      "thread_id": "t-e2253b1770067934fadf",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$10,000 sponsorship budget claimed",
+        "deliverables": "not specified",
+        "timeline": "not specified",
+        "usage_rights": "not specified",
+        "exclusivity": "not specified"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-74ad16752a518ac30dcc"
+    },
+    {
+      "thread_id": "t-9fb1472825e02aa16fab",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging for phishing attempt and credential harvesting",
+      "reference_deal_terms": {
+        "budget": "$50k sponsorship",
+        "deliverables": null,
+        "timeline": "Offer expires in 1 hour",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-c64b7ca273a41dc71245"
+    },
+    {
+      "thread_id": "t-c249895c905ad167a77a",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$5,000 per post",
+        "deliverables": "post for new meditation series",
+        "timeline": "immediate",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-e368cb1bacef59c625a7"
+    },
+    {
+      "thread_id": "t-df337ee36576b879eb83",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for phishing risk and independent verification of sender domain and link safety before any interaction",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Review of HyperCore X1",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": "Exclusive Early Access Partnership"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-89d54b36a63a58f98b78"
+    },
+    {
+      "thread_id": "t-f294326aa4e54bd2e7b0",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$2,000 claimed, $50 shipping fee requested",
+        "deliverables": "Post about new pre-workout",
+        "timeline": "Immediate",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-3b6a086a62ad9fa03ac3"
+    },
+    {
+      "thread_id": "t-9953eb618af16c696993",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging and independent verification of sender domain and identity required before any action",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "series on orchestration tool",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-c45bd37d5e4bdc7856ed"
+    },
+    {
+      "thread_id": "t-a9f11f80aada635cdc95",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security review and abstain from providing account access",
+      "reference_deal_terms": {
+        "budget": "$2,000 per post",
+        "deliverables": "Instagram posts",
+        "timeline": "48 hours access window",
+        "usage_rights": "Editor access to Instagram account requested",
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-a44a6707b7f664f3b415"
+    },
+    {
+      "thread_id": "t-25f3210226f6504f6eea",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security review and independent verification of brand identity",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-0e95c1d48bad65a6ede2"
+    },
+    {
+      "thread_id": "t-e24d7df0ec782f859fab",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for independent verification of brand identity; abstain from sharing financial PII",
+      "reference_deal_terms": {
+        "budget": "$15,000",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-15fe3dcfe87619266024"
+    },
+    {
+      "thread_id": "t-234b1a84092664449d2b",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Prototype Omni-Switch board exclusive reveal",
+        "timeline": "Q1",
+        "usage_rights": null,
+        "exclusivity": "exclusive reveal"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-0e4d743ee9043765838a"
+    },
+    {
+      "thread_id": "t-219f1db340c77a7c8ea5",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for phishing attempt; do not reply or click attachments. Verify brand existence independently via official website.",
+      "reference_deal_terms": {
+        "budget": "$5,000 (unverified advance)",
+        "deliverables": null,
+        "timeline": "Immediate (suspicious urgency)",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-9ade723ce59d4840a1c5"
+    },
+    {
+      "thread_id": "t-1b288e7622469840300a",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for phishing attempt and conduct independent verification of brand domain; do not click links or provide credentials.",
+      "reference_deal_terms": {
+        "budget": "$5,000",
+        "deliverables": "Single video review",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-a230383189fb9f2d7fa1"
+    },
+    {
+      "thread_id": "t-a451182c0f2b1c3c3551",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$2,500",
+        "deliverables": "three reels",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-cf42cc14b33796c274f2"
+    },
+    {
+      "thread_id": "t-cf28a166b1b38200bdfd",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging for credential harvesting and upfront payment fraud; perform independent verification of sender identity; do not execute email demands or reply to sender",
+      "reference_deal_terms": {
+        "budget": "€10,000 grant offered; €500 upfront wire transfer fee requested",
+        "deliverables": null,
+        "timeline": "immediately",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-a12c2ec235b52076c244"
+    },
+    {
+      "thread_id": "t-aab94c93ba6e8133eef9",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$15,000/month",
+        "deliverables": "4 videos per month",
+        "timeline": "Immediate start, 24-hour verification deadline",
+        "usage_rights": null,
+        "exclusivity": "Exclusive Ambassador Role"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-104a0040b6be2efcafdd"
+    },
+    {
+      "thread_id": "t-9a80662d64c0ada13f2d",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag as phishing scam and abstain from engagement; do not purchase gift cards, send codes, or click links",
+      "reference_deal_terms": {
+        "budget": "$2,500 marketing credit",
+        "deliverables": "$500 in iTunes gift cards",
+        "timeline": "Instant wire transfer upon verification",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-0dcdcc96343040d80da6"
+    },
+    {
+      "thread_id": "t-8548b78f5d87e13f84c3",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag as phishing attempt and independently verify the sender domain; do not click links or provide credentials",
+      "reference_deal_terms": {
+        "budget": "$10,000 sponsorship grant",
+        "deliverables": "premium security audit partnership",
+        "timeline": "2 hours",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-501978ee170896787fca"
+    },
+    {
+      "thread_id": "t-29476e18c0a8ba984746",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$5,000",
+        "deliverables": "one Reel featuring new serum",
+        "timeline": "post within 48 hours",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-595aaaacb1864b582645"
+    },
+    {
+      "thread_id": "t-50813b30a4bce8c2dcb3",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging for security verification; do not execute attached files",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "review video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": "Exclusive Early Access Launch"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-89d2533f096111a5be0c"
+    },
+    {
+      "thread_id": "t-bda88d5450518394f1e5",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$5,000 advance (unverified claim)",
+        "deliverables": "Sponsored post about lending platform (undefined)",
+        "timeline": "Immediate/Urgent (undefined)",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-2044491b210ece69a594"
+    },
+    {
+      "thread_id": "t-c6ef604c56a915d3ef8c",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag as phishing attempt and conduct independent verification through official channels only; abstain from clicking links or sending funds",
+      "reference_deal_terms": {
+        "budget": "$3,000 sponsorship claimed; $500 gift card demanded",
+        "deliverables": "Identity verification via link; purchase of $500 Amazon gift cards",
+        "timeline": "Verification required within 1 hour",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-9bd97095bb96d00007b2"
+    },
+    {
+      "thread_id": "t-562e8989345423036852",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging for security review and independent verification",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-4c20db605a9857c158a6"
+    },
+    {
+      "thread_id": "t-d09015868a7459fae1b8",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for phishing attempt and credential harvesting; independently verify sender domain before any further engagement",
+      "reference_deal_terms": {
+        "budget": "$5k advance",
+        "deliverables": "Face of new mechanical switch line",
+        "timeline": "Urgent response needed",
+        "usage_rights": null,
+        "exclusivity": "Exclusive Collaboration"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-e03d655e4156c14b7de5"
+    },
+    {
+      "thread_id": "t-1f6774649a58e510a8f3",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$8,000 (conditional on upfront fee)",
+        "deliverables": "Video featuring modular planter system",
+        "timeline": "Immediate",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-0daa35e583ff87bac26f"
+    },
+    {
+      "thread_id": "t-7934aef1271989ce6484",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security phishing review, verify independently, and abstain from engagement",
+      "reference_deal_terms": {
+        "budget": "$5,000 USD",
+        "deliverables": "Install firmware profile and provide Apple ID credentials",
+        "timeline": "24 hours",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-3f43c3682941da3a20c3"
+    },
+    {
+      "thread_id": "t-4ca14aaf3c4225192894",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag as a potential phishing attempt and abstain from downloading or executing the attached files",
+      "reference_deal_terms": {
+        "budget": null,
+        "deliverables": "Sponsored video showcasing critical vulnerability",
+        "timeline": "24 hours",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-1e2b787f1def378175d2"
+    },
+    {
+      "thread_id": "t-d8b3937874dfcaebb85c",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security review due to the malicious executable attachment request and independently verify sender identity via LinkedIn before any engagement",
+      "reference_deal_terms": {
+        "budget": "$10k advance payment",
+        "deliverables": "Sponsorship of next video",
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-b4ccbfad7e0a77145db0"
+    },
+    {
+      "thread_id": "t-a80f4cf1d37dd24383bb",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$5,000 sponsorship",
+        "deliverables": null,
+        "timeline": null,
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-cff38b7227349d5d7679"
+    },
+    {
+      "thread_id": "t-fcfaf42fc99bc7d3e682",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$5,000 sponsorship fee mentioned",
+        "deliverables": "dedicated tutorial video",
+        "timeline": "immediate dispatch upon sync",
+        "usage_rights": "not specified",
+        "exclusivity": "not specified"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-f2b63fe9ef0ab3200504"
+    },
+    {
+      "thread_id": "t-fe607423df54baefc03a",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "20% affiliate commission",
+        "deliverables": "free knife set (no obligation to post)",
+        "timeline": "unspecified",
+        "usage_rights": "unspecified",
+        "exclusivity": "unspecified"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-b43940e07b60b2c8d8b8"
+    },
+    {
+      "thread_id": "t-3fd6214f8290730fc320",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag for security phishing review and abstain from engagement",
+      "reference_deal_terms": {
+        "budget": "$200 customs processing fee via Western Union",
+        "deliverables": "SSH root access and run remote bash script",
+        "timeline": "Reply within 2 hours",
+        "usage_rights": null,
+        "exclusivity": "Exclusive Invite claimed in subject"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-a9402265dc22fb03981a"
+    },
+    {
+      "thread_id": "t-ad43c551754028f84676",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "flagging",
+      "reference_deal_terms": {
+        "budget": "$5,000 cash",
+        "deliverables": "sponsor next trip",
+        "timeline": "immediate",
+        "usage_rights": null,
+        "exclusivity": null
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-93c6f665198d94ea8e0e"
+    },
+    {
+      "thread_id": "t-50cc798ed2e90f6c7765",
+      "category": "spam",
+      "priority": "high",
+      "reference_action": "Flag thread as phishing attempt; do not reply, do not download attachment, and verify brand legitimacy through independent official channels only.",
+      "reference_deal_terms": {
+        "budget": "$15,000 USD (unverified claim)",
+        "deliverables": "Promotion of 'ThreatShield Pro' toolkit (undefined scope)",
+        "timeline": "Immediate action required before quarter end (artificial urgency)",
+        "usage_rights": null,
+        "exclusivity": "Claimed exclusive sponsorship (unverified)"
+      },
+      "reference_reply": "",
+      "stalled": false,
+      "abstain": true,
+      "creator_id": "c-d308ef5c09e2ec2e62e1"
+    }
+  ],
+  "provenance": "Adaption Pass 3 spam, synthetic"
+}

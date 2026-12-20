@@ -1,0 +1,150 @@
+{
+  "expected": 200,
+  "matched": 200,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "category_accuracy": 0.15,
+  "priority_accuracy": 0.515,
+  "macro_f1": 0.1670262788695344,
+  "supported_categories": 6,
+  "categories": {
+    "paid_opportunity": {
+      "support": 86,
+      "predicted": 38,
+      "true_positive": 13,
+      "precision": 0.34210526315789475,
+      "recall": 0.1511627906976744,
+      "f1": 0.20967741935483872
+    },
+    "gifting": {
+      "support": 24,
+      "predicted": 15,
+      "true_positive": 10,
+      "precision": 0.6666666666666666,
+      "recall": 0.4166666666666667,
+      "f1": 0.5128205128205128
+    },
+    "negotiation": {
+      "support": 0,
+      "predicted": 85,
+      "true_positive": 0,
+      "precision": 0.0,
+      "recall": null,
+      "f1": null
+    },
+    "follow_up": {
+      "support": 16,
+      "predicted": 8,
+      "true_positive": 1,
+      "precision": 0.125,
+      "recall": 0.0625,
+      "f1": 0.08333333333333333
+    },
+    "decline": {
+      "support": 39,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 0.05128205128205128,
+      "f1": 0.0975609756097561
+    },
+    "needs_review": {
+      "support": 30,
+      "predicted": 51,
+      "true_positive": 4,
+      "precision": 0.0784313725490196,
+      "recall": 0.13333333333333333,
+      "f1": 0.09876543209876543
+    },
+    "spam": {
+      "support": 5,
+      "predicted": 1,
+      "true_positive": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "majority_accuracy": 0.43,
+  "providers": {
+    "fixture-rules": 199,
+    "local-safety": 1
+  },
+  "generated_drafts": 145,
+  "commercial_terms": {
+    "by_field": {
+      "budget": {
+        "annotated": 200,
+        "known": 155,
+        "matched": 77,
+        "literal_matches": 77,
+        "predicted": 113,
+        "extra_on_unknown": 0,
+        "accuracy": 0.4967741935483871,
+        "precision": 0.6814159292035398
+      },
+      "deliverables": {
+        "annotated": 200,
+        "known": 188,
+        "matched": 27,
+        "literal_matches": 25,
+        "predicted": 82,
+        "extra_on_unknown": 1,
+        "accuracy": 0.14361702127659576,
+        "precision": 0.32926829268292684
+      },
+      "timeline": {
+        "annotated": 200,
+        "known": 103,
+        "matched": 5,
+        "literal_matches": 4,
+        "predicted": 27,
+        "extra_on_unknown": 0,
+        "accuracy": 0.04854368932038835,
+        "precision": 0.18518518518518517
+      },
+      "usage_rights": {
+        "annotated": 200,
+        "known": 47,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 29,
+        "extra_on_unknown": 0,
+        "accuracy": 0.0,
+        "precision": 0.0
+      },
+      "exclusivity": {
+        "annotated": 200,
+        "known": 24,
+        "matched": 0,
+        "literal_matches": 0,
+        "predicted": 10,
+        "extra_on_unknown": 1,
+        "accuracy": 0.0,
+        "precision": 0.0
+      }
+    },
+    "known": 517,
+    "matched": 109,
+    "accuracy": 0.21083172147001933,
+    "scalar_fee": {
+      "known": 83,
+      "matched": 77,
+      "accuracy": 0.927710843373494
+    }
+  },
+  "compensation_status": {
+    "no_minimum": 194,
+    "below_minimum": 1,
+    "below_stated_rate": 2,
+    "unclear_offer": 1,
+    "conditional_offer": 1,
+    "blocked": 1
+  },
+  "negotiation_opportunities": 3,
+  "literal_grounding": {
+    "quoted": 261,
+    "verified": 261
+  },
+  "note": "Macro F1 averages supported reference classes. Term accuracy uses case/space normalized matches on known values. Quotes verify source text only."
+}

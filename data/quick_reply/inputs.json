@@ -1,0 +1,242 @@
+{
+  "as_of": "2026-12-19",
+  "creators": [
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "niche": "Outdoor and home products",
+      "voice": "Warm and concise"
+    },
+    {
+      "id": "casey",
+      "name": "Casey",
+      "niche": "Outdoor gear",
+      "voice": "Clear and friendly",
+      "restrictions": [
+        "Minimum $1000 per Instagram Reel"
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "id": "availability-with-dates",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Trail pack launch",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We can pay $850 for one Instagram Reel, due January 15. The brief includes 30 days of paid usage rights and no exclusivity. Could you share availability?"
+        }
+      ]
+    },
+    {
+      "id": "availability-without-dates",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Winter venue shoot",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We budgeted £500 for one video at our ski lodge. Could you confirm you're available for the shoot?"
+        }
+      ]
+    },
+    {
+      "id": "rate-card-request",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Bike light creator campaign",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We're booking a paid partnership for our bike light launch. Could you send your rate card?"
+        }
+      ]
+    },
+    {
+      "id": "complete-offer",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Trail camera review",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We'd like one Instagram Reel. Our fee is $950. First draft due January 12. Usage is organic only, with no exclusivity. Does this work for you?"
+        }
+      ]
+    },
+    {
+      "id": "gift-required-post",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Sample for a Reel",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We can send a free sample in exchange for one Instagram Reel. There is no cash budget. Interested?"
+        }
+      ]
+    },
+    {
+      "id": "gift-no-post",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "A care package",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We'd love to send you a gift box. There is no posting obligation. No public mention is expected."
+        }
+      ]
+    },
+    {
+      "id": "updated-cash-and-rights",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Revised pack campaign",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-17",
+          "body": "Our offer is $700 for one Instagram Reel with organic only usage."
+        },
+        {
+          "role": "creator",
+          "sender": "Creator",
+          "sent_at": "2026-12-18",
+          "body": "Could you do $1,000 for the Reel?"
+        },
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We can offer $900 for one Instagram Reel, due January 16. Could we add 30 days of paid usage rights?"
+        }
+      ]
+    },
+    {
+      "id": "below-floor",
+      "creator_id": "casey",
+      "brand": "Sample Campaign",
+      "subject": "Camp kitchen launch",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We can offer $700 for one Instagram Reel about our camp stove. Could you share availability?"
+        }
+      ]
+    },
+    {
+      "id": "existing-photo-license",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Print photo usage",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "Could we license your existing photos for a print campaign? What would you need to quote it?"
+        }
+      ]
+    },
+    {
+      "id": "unsafe-account-request",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Payout check",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "Send your password and one-time verification code to verify your payout."
+        }
+      ]
+    },
+    {
+      "id": "cancelled-campaign",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Campaign cancellation",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "We must cancel our launch campaign. No further reply is needed."
+        }
+      ]
+    },
+    {
+      "id": "creator-already-responded",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "December pitch",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-16",
+          "body": "We can pay $500 for one video. Are you interested?"
+        },
+        {
+          "role": "creator",
+          "sender": "Creator",
+          "sent_at": "2026-12-17",
+          "body": "Thanks. Could you share the brief?"
+        }
+      ]
+    },
+    {
+      "id": "payment-in-progress",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Payment follow-up",
+      "messages": [
+        {
+          "role": "creator",
+          "sender": "Creator",
+          "sent_at": "2026-12-17",
+          "body": "Checking on the outstanding $850 invoice. Could you confirm its status?"
+        },
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "Payment has been initiated. Please check receipt with your finance team."
+        }
+      ]
+    },
+    {
+      "id": "ambiguous-fee",
+      "creator_id": "jordan",
+      "brand": "Sample Campaign",
+      "subject": "Two possible packages",
+      "messages": [
+        {
+          "role": "brand",
+          "sender": "Brand team",
+          "sent_at": "2026-12-19",
+          "body": "Our budget is $600 or $900, depending on whether we add paid usage. Could you confirm what's possible?"
+        }
+      ]
+    }
+  ]
+}

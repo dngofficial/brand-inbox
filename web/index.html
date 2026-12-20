@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no,email=no,address=no,url=no">
+<title>Brand Inbox · Creator workspace</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="logo"><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#c5f7a9"/><path d="M7 12h22v14H7zM7 12l11 8 11-8M11 8h14" fill="none" stroke="#16332c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>Brand Inbox</div>
+  <span id="mode">Connecting…</span>
+  <div class="actions">
+    <a id="quick-reply" href="/reply/" hidden>Analyze email</a>
+    <button id="refresh" disabled>Refresh</button>
+    <button id="export" disabled><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 1v11m-4-4 4 4 4-4M3 12v5h14v-5"/></svg>Export JSON</button>
+  </div>
+</header>
+<div id="notice" role="status" hidden></div>
+<main>
+<aside>
+  <div class="filters">
+    <div class="row"><h1>Inbox <span id="count"></span></h1><select id="sort" aria-label="Sort by"><option value="priority">Priority first</option><option value="date">Newest first</option></select></div>
+    <div id="passes" role="group" aria-label="Dataset" hidden></div>
+    <input id="search" type="search" aria-label="Search inbox" placeholder="Search brands, creators, messages">
+    <div class="row"><select id="filter" aria-label="Category"><option value="">All categories</option></select>
+    <select id="priority" aria-label="Priority"><option value="">All priorities</option><option>High</option><option>Normal</option><option>Low</option></select></div>
+    <select id="state" aria-label="Deal state"></select>
+    <select id="fees" aria-label="Fee comparison"><option value="">All compensation</option></select>
+  </div>
+  <nav id="inbox" aria-label="Email list"></nav>
+</aside>
+<section id="detail" aria-live="polite"></section>
+</main>
+<script src="app.js" defer></script>
+</body></html>

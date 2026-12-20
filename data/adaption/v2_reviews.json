@@ -1,0 +1,78 @@
+{
+  "reviewer": "Codex qualitative review, not human-rated",
+  "sample": "Twelve fixed development examples after iteration. Three replies withheld. This sample was used for debugging and is not representative.",
+  "reviews": [
+    {
+      "thread_id": "th_9921~r191",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Required B-Corp certification remains pending."
+    },
+    {
+      "thread_id": "t_024",
+      "sha256": "f2b7668b3ce49872ce99ae1b6b8979b5c84745540f7466e91aabb06ff17c6bbb",
+      "rating": "usable",
+      "reason": "Identifies the difference from the quoted fee and proposes a smaller engagement."
+    },
+    {
+      "thread_id": "th_5501~r195",
+      "sha256": "5a8da5ebc5a6b9f3df35f1a9fd96753ff83b9f97104239ae656dd6a250ec216a",
+      "rating": "edit",
+      "reason": "Cash plus commission is relevant. State the flat-fee requirement directly after the repeated gift offer."
+    },
+    {
+      "thread_id": "t_404~r169",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The requested logo may conflict with the creator’s earlier restriction on overlays."
+    },
+    {
+      "thread_id": "t_112",
+      "sha256": "2fb2b1c9a063540af684e7d4b3fd18e0871e5a41750f2c3e3163fe72a01709cf",
+      "rating": "edit",
+      "reason": "The brand has refused a base fee twice. An optional mention or a polite pass would be more useful."
+    },
+    {
+      "thread_id": "TH-9921~r110",
+      "sha256": "8bdee83e03ef6e8ae4c15a83aaf5e2771d0f266b43bcabd50411b3f0de27d833",
+      "rating": "edit",
+      "reason": "The licensing question is relevant. Address the extension clause and reply to the call request."
+    },
+    {
+      "thread_id": "th_5510~r174",
+      "sha256": "93bac26941971aee453747ff83e03b04b03090ec274d5c655817bb95cd53a113",
+      "rating": "usable",
+      "reason": "Narrowing the ad rights is a practical response to an explicit spending cap."
+    },
+    {
+      "thread_id": "THR-9921",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The creator needs to review a separate amendment before approving any rights."
+    },
+    {
+      "thread_id": "t_006",
+      "sha256": "7748028ef422f02531fcad1e842ea3c52eba2c2b5b7e9559b1a89c45ea35086f",
+      "rating": "edit",
+      "reason": "The maximum budget was stated. Verify ingredients and ask about less work within the cap."
+    },
+    {
+      "thread_id": "th_9901~r72",
+      "sha256": "0f1d5970766a75a97f2d417a0ba16d093a4a9b6e9c7da671c721f3035be71904",
+      "rating": "edit",
+      "reason": "Identify the specific organic-use duration or scope of the competing-brand restriction."
+    },
+    {
+      "thread_id": "t_014",
+      "sha256": "70f61961516a63fb7956635dce9de93de8bdb74d07388c50f3a3c168f1762e4c",
+      "rating": "edit",
+      "reason": "The fee question is useful but omits the shorter episode-access window."
+    },
+    {
+      "thread_id": "th_7733~r153",
+      "sha256": "b0aa3b03567a905d74da52bab1bad34930a84c5a2897940c925b0e9924eddedb",
+      "rating": "usable",
+      "reason": "A narrower license is a practical alternative to the fixed package fee."
+    }
+  ]
+}

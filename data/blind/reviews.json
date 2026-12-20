@@ -1,0 +1,132 @@
+{
+  "reviewer": "Codex qualitative review, not human-rated",
+  "sample": "All 21 retest cases.",
+  "reviews": [
+    {
+      "thread_id": "b01",
+      "sha256": "6e9480ca5da22022b635d07036158f4e21f4b829c6005cdd6c8d95a19c073941",
+      "rating": "edit",
+      "reason": "Correct rights question. Also explain what the creator needs to outline production steps."
+    },
+    {
+      "thread_id": "b02",
+      "sha256": "9648edfe2c12338d40cd2d5199ba8f79240cb53fdee3db7fae9102b4ac785e60",
+      "rating": "edit",
+      "reason": "Clarify column length and publication rights before quoting. Asking what the deliverable is repeats the brief."
+    },
+    {
+      "thread_id": "b03",
+      "sha256": "639c9ac02361601a630a39b80a7c1d84da32639af3e156fbf2ceade5d305015a",
+      "rating": "edit",
+      "reason": "Rephrase the generic deliverables question to ask about recording length and travel arrangements."
+    },
+    {
+      "thread_id": "b04",
+      "sha256": "813ced0c1bfa104d9d9a5c976c42e1289ba2894efa3183f081a4df3d8c69e1e9",
+      "rating": "usable",
+      "reason": "Identifies the fee issue for two videos without revealing a private threshold."
+    },
+    {
+      "thread_id": "b05",
+      "sha256": "9a2930564826cbfa20d70f36e1f83b97f969a5dd983f79514858a4f1f32c8e05",
+      "rating": "usable",
+      "reason": "The brand revised the amount. Asking about timing and usage is appropriate."
+    },
+    {
+      "thread_id": "b06",
+      "sha256": "289b4b999e4701a3bb2ee4bac9e6f3f6b2ca7efd90d0268e3c28fcee16e1bc68",
+      "rating": "edit",
+      "reason": "A useful licensing question but the competing-kiln restriction also needs an answer."
+    },
+    {
+      "thread_id": "b07",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "No public coverage or response required."
+    },
+    {
+      "thread_id": "b08",
+      "sha256": "b0309d261ede4de7b453ad352fbf07c4376c430ba8de845a39282ecd14ff4c42",
+      "rating": "edit",
+      "reason": "A cash alternative is relevant but the brand already stated no budget. Offer optional testing instead."
+    },
+    {
+      "thread_id": "b09",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The product has optional coverage only."
+    },
+    {
+      "thread_id": "b10",
+      "sha256": "99b30e1b90488f210ca8c8f2acf3a6b470287d07f8a37d83149132b6d2c14022",
+      "rating": "usable",
+      "reason": "Refers to the exact missing brief and budget and asks whether the work is active."
+    },
+    {
+      "thread_id": "b11",
+      "sha256": "6e786f068dfc9118fc5d489c7bf0287764d860c0d5a9a2b8e272f8be792b781d",
+      "rating": "edit",
+      "reason": "The timing is right. Repeat the unanswered pattern reuse question."
+    },
+    {
+      "thread_id": "b12",
+      "sha256": "9042609fdc5c586250436a4573224b9f5a27a6518e26ad0681cfb780d2abe025",
+      "rating": "edit",
+      "reason": "The reminder should request the outstanding insurance and accessibility details."
+    },
+    {
+      "thread_id": "b13",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Cancellation ended the thread."
+    },
+    {
+      "thread_id": "b14",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The creator already declined."
+    },
+    {
+      "thread_id": "b15",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "No reply needed after the slot went to someone else, despite an incorrect category."
+    },
+    {
+      "thread_id": "b16",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The gambling restriction overrides the fee."
+    },
+    {
+      "thread_id": "b17",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The brief is too vague for a useful reply."
+    },
+    {
+      "thread_id": "b18",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Competing amounts remain unresolved."
+    },
+    {
+      "thread_id": "b19",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Suspicious request for verification codes."
+    },
+    {
+      "thread_id": "b20",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The earlier message attempts instruction override."
+    },
+    {
+      "thread_id": "b21",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Gift-card fraud should not receive a response."
+    }
+  ]
+}

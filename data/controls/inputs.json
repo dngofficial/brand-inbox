@@ -1,0 +1,289 @@
+{
+  "as_of": null,
+  "creators": [
+    {
+      "id": "c-f66cd890816f930dcf18",
+      "name": "Dinah Lane",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-cf565483f0b2d7c64010",
+      "name": "Samir Sable",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-ff428e0a2fa417c9694b",
+      "name": "Amina Bell",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-c3df4320767bbb271809",
+      "name": "Idris Orr",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-d1363ecf6e3f7d4b0515",
+      "name": "Miri Penn",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-aacbd46ba47884ce4802",
+      "name": "Ana Heath",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-94e7210ddd090e31dc2c",
+      "name": "Fran Walsh",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-007138a76f2a695f0790",
+      "name": "Imani Frost",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-0cfcc6752861b3579d74",
+      "name": "Beau Clay",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-f123d0578445eb3ba325",
+      "name": "Lee Yu",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-60fb07a612b8514a77c2",
+      "name": "Ari Moon",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    },
+    {
+      "id": "c-b3c0b365b7312392d87b",
+      "name": "Robin Hale",
+      "niche": "Arts and culture",
+      "voice": "Friendly and direct"
+    }
+  ],
+  "threads": [
+    {
+      "id": "t-dc299cde5f71a2b26157",
+      "creator_id": "c-f66cd890816f930dcf18",
+      "brand": "Orchard Room",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Orchard Room",
+          "role": "brand",
+          "body": "Our budget is $850 for one post. Are you interested?",
+          "sent_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "t-9bac6add0fc02ab11622",
+      "creator_id": "c-cf565483f0b2d7c64010",
+      "brand": "Moss Loom",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Moss Loom",
+          "role": "brand",
+          "body": "We offer £480 for a video.",
+          "sent_at": "2026-12-12"
+        },
+        {
+          "sender": "Samir Sable",
+          "role": "creator",
+          "body": "Could I see the brief?",
+          "sent_at": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "t-918c783db14407921247",
+      "creator_id": "c-ff428e0a2fa417c9694b",
+      "brand": "Trail Chalk",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Trail Chalk",
+          "role": "brand",
+          "body": "Can we send a complimentary chalk bag with no posting obligation?",
+          "sent_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "t-7a58fae6aefa6178e6c9",
+      "creator_id": "c-c3df4320767bbb271809",
+      "brand": "Night Fern",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Night Fern",
+          "role": "brand",
+          "body": "We can offer a free sample in exchange for a post. Are you interested?",
+          "sent_at": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "t-aed10ece91cea071d915",
+      "creator_id": "c-d1363ecf6e3f7d4b0515",
+      "brand": "Copperware Studio",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Copperware Studio",
+          "role": "brand",
+          "body": "Our revised offer is €900 for one video with paid usage rights for 60 days.",
+          "sent_at": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "t-33921bfb12fcc5367349",
+      "creator_id": "c-aacbd46ba47884ce4802",
+      "brand": "Atlas Gazette",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Atlas Gazette",
+          "role": "brand",
+          "body": "Could we license your existing photos for a print campaign instead of social?",
+          "sent_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "t-e1e46c74fdd4fa4b9b19",
+      "creator_id": "c-94e7210ddd090e31dc2c",
+      "brand": "GlassKiln Works",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "GlassKiln Works",
+          "role": "brand",
+          "body": "This campaign was cancelled. Thanks for taking the call.",
+          "sent_at": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "t-5c0300919258ba481dfd",
+      "creator_id": "c-007138a76f2a695f0790",
+      "brand": "True Soles",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "True Soles",
+          "role": "brand",
+          "body": "We have gone with a different photographer.",
+          "sent_at": "2026-11-21"
+        }
+      ]
+    },
+    {
+      "id": "t-e4b146823ad542804401",
+      "creator_id": "c-0cfcc6752861b3579d74",
+      "brand": "Smock House",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Smock House",
+          "role": "brand",
+          "body": "Would you join our video campaign?",
+          "sent_at": "2026-11-17"
+        },
+        {
+          "sender": "Beau Clay",
+          "role": "creator",
+          "body": "Could you send over the revised brief?",
+          "sent_at": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "t-3fa5ee2ea437c09defec",
+      "creator_id": "c-f123d0578445eb3ba325",
+      "brand": "Delta Binding",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Delta Binding",
+          "role": "brand",
+          "body": "Send a quote when ready.",
+          "sent_at": "2026-12-03"
+        },
+        {
+          "sender": "Lee Yu",
+          "role": "creator",
+          "body": "I need to check the dates myself first. I will circle back tomorrow.",
+          "sent_at": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "t-8b59287dbd922db6fc04",
+      "creator_id": "c-60fb07a612b8514a77c2",
+      "brand": "Indigo Clay",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Indigo Clay",
+          "role": "brand",
+          "body": "We can offer $800 or $950 depending on usage. Can you review?",
+          "sent_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "t-b784f61b783a4b53a3b5",
+      "creator_id": "c-b3c0b365b7312392d87b",
+      "brand": "Pine Pottery",
+      "subject": "Collaboration",
+      "as_of": "2026-12-19",
+      "messages": [
+        {
+          "sender": "Pine Pottery",
+          "role": "brand",
+          "body": "We agreed on one video. Please deliver on Friday.",
+          "sent_at": "2026-12-06"
+        },
+        {
+          "sender": "Robin Hale",
+          "role": "creator",
+          "body": "Here is the finished cut.",
+          "sent_at": "2026-12-07"
+        },
+        {
+          "sender": "Pine Pottery",
+          "role": "brand",
+          "body": "Files downloaded. The invoice payment is being processed.",
+          "sent_at": "2026-12-11"
+        }
+      ]
+    }
+  ]
+}

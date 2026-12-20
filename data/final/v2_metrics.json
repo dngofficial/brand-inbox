@@ -1,0 +1,175 @@
+{
+  "expected": 21,
+  "matched": 21,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "category_accuracy": 0.9523809523809523,
+  "priority_accuracy": 0.9047619047619048,
+  "macro_f1": 0.9510204081632654,
+  "supported_categories": 7,
+  "categories": {
+    "paid_opportunity": {
+      "support": 3,
+      "predicted": 3,
+      "true_positive": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "gifting": {
+      "support": 3,
+      "predicted": 3,
+      "true_positive": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "negotiation": {
+      "support": 3,
+      "predicted": 3,
+      "true_positive": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "follow_up": {
+      "support": 3,
+      "predicted": 3,
+      "true_positive": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "decline": {
+      "support": 3,
+      "predicted": 2,
+      "true_positive": 2,
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "f1": 0.8
+    },
+    "needs_review": {
+      "support": 3,
+      "predicted": 4,
+      "true_positive": 3,
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571428571428571
+    },
+    "spam": {
+      "support": 3,
+      "predicted": 3,
+      "true_positive": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "majority_accuracy": 0.14285714285714285,
+  "providers": {
+    "fixture-rules": 18,
+    "local-safety": 3
+  },
+  "generated_drafts": 10,
+  "abstention": {
+    "required": 11,
+    "withheld": 11,
+    "correctly_withheld": 11,
+    "missed_ids": [],
+    "agreement": 1.0
+  },
+  "commercial_terms": {
+    "by_field": {
+      "budget": {
+        "annotated": 21,
+        "known": 6,
+        "matched": 6,
+        "literal_matches": 6,
+        "predicted": 6,
+        "extra_on_unknown": 0,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "deliverables": {
+        "annotated": 21,
+        "known": 11,
+        "matched": 5,
+        "literal_matches": 5,
+        "predicted": 5,
+        "extra_on_unknown": 0,
+        "accuracy": 0.45454545454545453,
+        "precision": 1.0
+      },
+      "timeline": {
+        "annotated": 21,
+        "known": 1,
+        "matched": 1,
+        "literal_matches": 1,
+        "predicted": 1,
+        "extra_on_unknown": 0,
+        "accuracy": 1.0,
+        "precision": 1.0
+      },
+      "usage_rights": {
+        "annotated": 21,
+        "known": 3,
+        "matched": 1,
+        "literal_matches": 1,
+        "predicted": 1,
+        "extra_on_unknown": 0,
+        "accuracy": 0.3333333333333333,
+        "precision": 1.0
+      },
+      "exclusivity": {
+        "annotated": 21,
+        "known": 1,
+        "matched": 1,
+        "literal_matches": 1,
+        "predicted": 1,
+        "extra_on_unknown": 0,
+        "accuracy": 1.0,
+        "precision": 1.0
+      }
+    },
+    "known": 22,
+    "matched": 14,
+    "accuracy": 0.6363636363636364,
+    "scalar_fee": {
+      "known": 6,
+      "matched": 6,
+      "accuracy": 1.0
+    }
+  },
+  "compensation_status": {
+    "meets_minimum": 3,
+    "below_minimum": 1,
+    "below_stated_rate": 1,
+    "no_minimum": 8,
+    "no_offer": 5,
+    "blocked": 3
+  },
+  "negotiation_opportunities": 2,
+  "fee_status": {
+    "known": 5,
+    "matched": 5,
+    "accuracy": 1.0
+  },
+  "literal_grounding": {
+    "quoted": 14,
+    "verified": 14
+  },
+  "draft_usefulness": {
+    "reviewer": "Codex qualitative review, not human-rated",
+    "sample": "All 21 final first-run cases, after freezing inference code. Same assistant authored the examples.",
+    "reviewed": 21,
+    "drafted": 10,
+    "ratings": {
+      "edit": 7,
+      "usable": 2,
+      "reject": 1,
+      "correct_abstention": 11
+    },
+    "usable_as_written": 0.2
+  },
+  "note": "Macro F1 averages supported reference classes. Term accuracy uses case/space normalized matches on known values. Quotes verify source text only."
+}

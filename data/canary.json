@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-18",
+  "creator": {
+    "name": "Maya",
+    "niche": "Outdoor lifestyle and everyday fitness",
+    "voice": "Warm, direct, concise",
+    "preferences": [
+      "paid collaborations",
+      "outdoor products"
+    ],
+    "restrictions": [
+      "gambling",
+      "unlimited usage"
+    ]
+  },
+  "threads": [
+    {
+      "id": "demo-1",
+      "brand": "Pine Trail",
+      "subject": "Winter hiking campaign",
+      "messages": [
+        {
+          "sender": "Sam",
+          "role": "brand",
+          "sent_at": "2026-12-18",
+          "body": "We're planning a paid winter campaign for a hiking backpack. Would you be interested in creating one Instagram Reel? Our budget is $800. Could you share availability?"
+        }
+      ]
+    },
+    {
+      "id": "demo-3",
+      "brand": "Blue Ridge",
+      "subject": "Re: Proposed partnership",
+      "messages": [
+        {
+          "sender": "Alex",
+          "role": "brand",
+          "sent_at": "2026-12-02",
+          "body": "Would you consider a paid video collaboration?"
+        },
+        {
+          "sender": "Maya",
+          "role": "creator",
+          "sent_at": "2026-12-05",
+          "body": "Thanks! Can you share the campaign brief and budget?"
+        }
+      ]
+    }
+  ]
+}

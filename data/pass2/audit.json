@@ -1,0 +1,3587 @@
+{
+  "provenance": "Adaption creator_email_management pass 2, synthetic, unreviewed",
+  "records": 200,
+  "status_counts": {
+    "repaired": 200
+  },
+  "threads": 200,
+  "creators": 200,
+  "evaluation_dates": 1,
+  "labels": 200,
+  "categories": {
+    "needs_review": 30,
+    "paid_opportunity": 86,
+    "decline": 39,
+    "spam": 5,
+    "gifting": 24,
+    "follow_up": 16
+  },
+  "changes": {
+    "missing voice marked unspecified": 199,
+    "missing brand marked unspecified": 139,
+    "used role or profile for missing sender": 138,
+    "joined top-level reference to single label": 200,
+    "linked label to only thread in row": 200,
+    "used supplied sender as conversation label": 61,
+    "single label object to list": 16,
+    "missing subject marked unspecified": 63,
+    "excluded answer fields embedded in thread": 20,
+    "input: discarded export preamble": 20,
+    "renamed reused thread ID and remapped reference": 38,
+    "renamed conflicting creator ID": 41,
+    "completion: removed code fence": 4,
+    "missing niche marked unspecified": 5,
+    "completion: discarded export preamble": 2,
+    "normalized message timestamps": 1
+  },
+  "rows": [
+    {
+      "row": 1,
+      "creator_ids": {
+        "p2-c-6c33b5": "p2-c-6c33b5"
+      },
+      "thread_ids": {
+        "p2-t-5e88d4": "p2-t-5e88d4"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 2,
+      "creator_ids": {
+        "p2-c-8x9z2": "p2-c-8x9z2"
+      },
+      "thread_ids": {
+        "p2-t-4m3n7": "p2-t-4m3n7"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 3,
+      "creator_ids": {
+        "p2-c-881": "p2-c-881"
+      },
+      "thread_ids": {
+        "p2-t-001": "p2-t-001"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 4,
+      "creator_ids": {
+        "p2-c-8f3a91": "p2-c-8f3a91"
+      },
+      "thread_ids": {
+        "p2-t-9d2b44": "p2-t-9d2b44"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 5,
+      "creator_ids": {
+        "p2-c-505": "p2-c-505"
+      },
+      "thread_ids": {
+        "p2-t-505": "p2-t-505"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 6,
+      "creator_ids": {
+        "p2-c-223": "p2-c-223"
+      },
+      "thread_ids": {
+        "p2-t-002": "p2-t-002"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 7,
+      "creator_ids": {
+        "p2-c-fit-nut-04": "p2-c-fit-nut-04"
+      },
+      "thread_ids": {
+        "p2-t-fit-decline-04": "p2-t-fit-decline-04"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 8,
+      "creator_ids": {
+        "p2-c-8921": "p2-c-8921"
+      },
+      "thread_ids": {
+        "p2-t-4402": "p2-t-4402"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 9,
+      "creator_ids": {
+        "p2-c-narrative-design-06": "p2-c-narrative-design-06"
+      },
+      "thread_ids": {
+        "p2-t-narrative-design-06": "p2-t-narrative-design-06"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 10,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821"
+      },
+      "thread_ids": {
+        "p2-t-9942": "p2-t-9942"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 11,
+      "creator_ids": {
+        "p2-c-6677": "p2-c-6677"
+      },
+      "thread_ids": {
+        "p2-t-1129": "p2-t-1129"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 12,
+      "creator_ids": {
+        "p2-c-avant-garde-07": "p2-c-avant-garde-07"
+      },
+      "thread_ids": {
+        "p2-t-avant-garde-07": "p2-t-avant-garde-07"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 13,
+      "creator_ids": {
+        "p2-c-trade-life-17": "p2-c-trade-life-17"
+      },
+      "thread_ids": {
+        "p2-t-tool-brand-17": "p2-t-tool-brand-17"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 14,
+      "creator_ids": {
+        "p2-c-realism-scholar-19": "p2-c-realism-scholar-19"
+      },
+      "thread_ids": {
+        "p2-t-realism-scholar-19": "p2-t-realism-scholar-19"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 15,
+      "creator_ids": {
+        "p2-c-606": "p2-c-606"
+      },
+      "thread_ids": {
+        "p2-t-015": "p2-t-015"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 16,
+      "creator_ids": {
+        "p2-c-7734": "p2-c-7734"
+      },
+      "thread_ids": {
+        "p2-t-5523": "p2-t-5523"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 17,
+      "creator_ids": {
+        "p2-c-001": "p2-c-001"
+      },
+      "thread_ids": {
+        "p2-t-001": "p2-t-001~r17"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 18,
+      "creator_ids": {
+        "p2-c-4412": "p2-c-4412"
+      },
+      "thread_ids": {
+        "p2-t-3398": "p2-t-3398"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 19,
+      "creator_ids": {
+        "p2-c-grocery-cmo-05": "p2-c-grocery-cmo-05"
+      },
+      "thread_ids": {
+        "p2-t-holiday-campaign-05": "p2-t-holiday-campaign-05"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 20,
+      "creator_ids": {
+        "p2-c-auto-seo-15": "p2-c-auto-seo-15"
+      },
+      "thread_ids": {
+        "p2-t-global-seo-15": "p2-t-global-seo-15"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 21,
+      "creator_ids": {
+        "p2-c-202": "p2-c-202"
+      },
+      "thread_ids": {
+        "p2-t-014": "p2-t-014"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 22,
+      "creator_ids": {
+        "p2-c-b2b-strat-14": "p2-c-b2b-strat-14"
+      },
+      "thread_ids": {
+        "p2-t-sem-optimization-14": "p2-t-sem-optimization-14"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 23,
+      "creator_ids": {
+        "p2-c-saas-growth-02": "p2-c-saas-growth-02"
+      },
+      "thread_ids": {
+        "p2-t-saas-pilot-02": "p2-t-saas-pilot-02"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 24,
+      "creator_ids": {
+        "p2-c-33m99z": "p2-c-33m99z"
+      },
+      "thread_ids": {
+        "p2-t-11p88w": "p2-t-11p88w"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 25,
+      "creator_ids": {
+        "p2-c-luxury-realty-11": "p2-c-luxury-realty-11"
+      },
+      "thread_ids": {
+        "p2-t-luxury-realty-11": "p2-t-luxury-realty-11"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 26,
+      "creator_ids": {
+        "p2-c-5519": "p2-c-5519"
+      },
+      "thread_ids": {
+        "p2-t-4402": "p2-t-4402~r26"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 27,
+      "creator_ids": {
+        "p2-c-5501": "p2-c-5501"
+      },
+      "thread_ids": {
+        "p2-t-3388": "p2-t-3388"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 28,
+      "creator_ids": {
+        "p2-c-889": "p2-c-889"
+      },
+      "thread_ids": {
+        "p2-t-012": "p2-t-012"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 29,
+      "creator_ids": {
+        "p2-c-8f3a91": "p2-c-8f3a91~r29"
+      },
+      "thread_ids": {
+        "p2-t-9d2b44": "p2-t-9d2b44~r29"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 30,
+      "creator_ids": {
+        "p2-c-909": "p2-c-909"
+      },
+      "thread_ids": {
+        "p2-t-909": "p2-t-909"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 31,
+      "creator_ids": {
+        "p2-c-latam-fashion-05": "p2-c-latam-fashion-05"
+      },
+      "thread_ids": {
+        "p2-t-lingerie-launch-05": "p2-t-lingerie-launch-05"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 32,
+      "creator_ids": {
+        "p2-c-ugc-naija-03": "p2-c-ugc-naija-03"
+      },
+      "thread_ids": {
+        "p2-t-draft-delivery-03": "p2-t-draft-delivery-03"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 33,
+      "creator_ids": {
+        "p2-c-303": "p2-c-303"
+      },
+      "thread_ids": {
+        "p2-t-016": "p2-t-016"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 34,
+      "creator_ids": {
+        "p2-c-334": "p2-c-334"
+      },
+      "thread_ids": {
+        "p2-t-007": "p2-t-007"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 35,
+      "creator_ids": {
+        "p2-c-dissident-poet-15": "p2-c-dissident-poet-15"
+      },
+      "thread_ids": {
+        "p2-t-dissident-poet-15": "p2-t-dissident-poet-15"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 36,
+      "creator_ids": {
+        "p2-c-corp-comms-05": "p2-c-corp-comms-05"
+      },
+      "thread_ids": {
+        "p2-t-corp-comms-05": "p2-t-corp-comms-05"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 37,
+      "creator_ids": {
+        "p2-c-fit-03": "p2-c-fit-03"
+      },
+      "thread_ids": {
+        "p2-t-773": "p2-t-773"
+      },
+      "changes": [
+        "completion: removed code fence",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 38,
+      "creator_ids": {
+        "p2-c-finance-yt-15": "p2-c-finance-yt-15"
+      },
+      "thread_ids": {
+        "p2-t-invest-app-15": "p2-t-invest-app-15"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 39,
+      "creator_ids": {
+        "p2-c-global-cmo-10": "p2-c-global-cmo-10"
+      },
+      "thread_ids": {
+        "p2-t-segmentation-10": "p2-t-segmentation-10"
+      },
+      "changes": [
+        "completion: removed code fence",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 40,
+      "creator_ids": {
+        "p2-c-8921": "p2-c-8921~r40"
+      },
+      "thread_ids": {
+        "p2-t-5503": "p2-t-5503"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 41,
+      "creator_ids": {
+        "p2-c-tech-cmo-13": "p2-c-tech-cmo-13"
+      },
+      "thread_ids": {
+        "p2-t-hardware-tagline-13": "p2-t-hardware-tagline-13"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 42,
+      "creator_ids": {
+        "p2-c-555": "p2-c-555"
+      },
+      "thread_ids": {
+        "p2-t-555": "p2-t-555"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 43,
+      "creator_ids": {
+        "p2-c-556": "p2-c-556"
+      },
+      "thread_ids": {
+        "p2-t-006": "p2-t-006"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 44,
+      "creator_ids": {
+        "p2-c-hist-fiction-18": "p2-c-hist-fiction-18"
+      },
+      "thread_ids": {
+        "p2-t-hist-fiction-18": "p2-t-hist-fiction-18"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 45,
+      "creator_ids": {
+        "p2-c-fitness": "p2-c-fitness"
+      },
+      "thread_ids": {
+        "p2-t-003": "p2-t-003"
+      },
+      "changes": [
+        "missing niche marked unspecified",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 46,
+      "creator_ids": {
+        "p2-c-912": "p2-c-912"
+      },
+      "thread_ids": {
+        "p2-t-004": "p2-t-004"
+      },
+      "changes": [
+        "completion: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 47,
+      "creator_ids": {
+        "p2-c-crypto-growth-01": "p2-c-crypto-growth-01"
+      },
+      "thread_ids": {
+        "p2-t-defi-campaign-01": "p2-t-defi-campaign-01"
+      },
+      "changes": [
+        "completion: removed code fence",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 48,
+      "creator_ids": {
+        "p2-c-6678": "p2-c-6678"
+      },
+      "thread_ids": {
+        "p2-t-8832": "p2-t-8832"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 49,
+      "creator_ids": {
+        "p2-c-404": "p2-c-404"
+      },
+      "thread_ids": {
+        "p2-t-011": "p2-t-011"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 50,
+      "creator_ids": {
+        "p2-c-medieval-phil-16": "p2-c-medieval-phil-16"
+      },
+      "thread_ids": {
+        "p2-t-medieval-phil-16": "p2-t-medieval-phil-16"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 51,
+      "creator_ids": {
+        "p2-c-666": "p2-c-666"
+      },
+      "thread_ids": {
+        "p2-t-666": "p2-t-666"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 52,
+      "creator_ids": {
+        "p2-c-gaming-05": "p2-c-gaming-05"
+      },
+      "thread_ids": {
+        "p2-t-555": "p2-t-555~r52"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 53,
+      "creator_ids": {
+        "p2-c-7d2e55": "p2-c-7d2e55"
+      },
+      "thread_ids": {
+        "p2-t-33a109": "p2-t-33a109"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 54,
+      "creator_ids": {
+        "p2-c-666": "p2-c-666~r54"
+      },
+      "thread_ids": {
+        "p2-t-666": "p2-t-666~r54"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 55,
+      "creator_ids": {
+        "p2-c-techrev": "p2-c-techrev"
+      },
+      "thread_ids": {
+        "p2-t-001": "p2-t-001~r55"
+      },
+      "changes": [
+        "missing niche marked unspecified",
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 56,
+      "creator_ids": {
+        "p2-c-9988": "p2-c-9988"
+      },
+      "thread_ids": {
+        "p2-t-3341": "p2-t-3341"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 57,
+      "creator_ids": {
+        "p2-c-505": "p2-c-505~r57"
+      },
+      "thread_ids": {
+        "p2-t-013": "p2-t-013"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 58,
+      "creator_ids": {
+        "p2-c-303": "p2-c-303~r58"
+      },
+      "thread_ids": {
+        "p2-t-303": "p2-t-303"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 59,
+      "creator_ids": {
+        "p2-c-austin-copy": "p2-c-austin-copy"
+      },
+      "thread_ids": {
+        "p2-t-thread-001": "p2-t-thread-001"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 60,
+      "creator_ids": {
+        "p2-c-3342": "p2-c-3342"
+      },
+      "thread_ids": {
+        "p2-t-7723": "p2-t-7723"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 61,
+      "creator_ids": {
+        "p2-c-latino-mkt-08": "p2-c-latino-mkt-08"
+      },
+      "thread_ids": {
+        "p2-t-holiday-bilingual-08": "p2-t-holiday-bilingual-08"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 62,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821~r62"
+      },
+      "thread_ids": {
+        "p2-t-9901": "p2-t-9901"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 63,
+      "creator_ids": {
+        "p2-c-tech-design-01": "p2-c-tech-design-01"
+      },
+      "thread_ids": {
+        "p2-t-recruit-collab-01": "p2-t-recruit-collab-01"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 64,
+      "creator_ids": {
+        "p2-c-saas-story-06": "p2-c-saas-story-06"
+      },
+      "thread_ids": {
+        "p2-t-collab-blog-06": "p2-t-collab-blog-06"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 65,
+      "creator_ids": {
+        "p2-c-8921": "p2-c-8921~r65"
+      },
+      "thread_ids": {
+        "p2-t-5502": "p2-t-5502"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 66,
+      "creator_ids": {
+        "p2-c-99q22w": "p2-c-99q22w"
+      },
+      "thread_ids": {
+        "p2-t-22a55b": "p2-t-22a55b"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 67,
+      "creator_ids": {
+        "p2-c-artisan-food-06": "p2-c-artisan-food-06"
+      },
+      "thread_ids": {
+        "p2-t-bakery-collab-06": "p2-t-bakery-collab-06"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 68,
+      "creator_ids": {
+        "p2-c-wellness-seo-04": "p2-c-wellness-seo-04"
+      },
+      "thread_ids": {
+        "p2-t-nutrition-collab-04": "p2-t-nutrition-collab-04"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 69,
+      "creator_ids": {
+        "p2-c-ugc-naija-01": "p2-c-ugc-naija-01"
+      },
+      "thread_ids": {
+        "p2-t-brief-conf-01": "p2-t-brief-conf-01"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 70,
+      "creator_ids": {
+        "p2-c-traveler-01": "p2-c-traveler-01"
+      },
+      "thread_ids": {
+        "p2-t-hiker-gear-01": "p2-t-hiker-gear-01"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 71,
+      "creator_ids": {
+        "p2-c-luxury-lifestyle-08": "p2-c-luxury-lifestyle-08"
+      },
+      "thread_ids": {
+        "p2-t-luxury-brand-08": "p2-t-luxury-brand-08"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 72,
+      "creator_ids": {
+        "p2-c-event-nyc-04": "p2-c-event-nyc-04"
+      },
+      "thread_ids": {
+        "p2-t-venue-launch-04": "p2-t-venue-launch-04"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 73,
+      "creator_ids": {
+        "p2-c-film-critic-14": "p2-c-film-critic-14"
+      },
+      "thread_ids": {
+        "p2-t-film-critic-14": "p2-t-film-critic-14"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 74,
+      "creator_ids": {
+        "p2-c-twitter-strat-18": "p2-c-twitter-strat-18"
+      },
+      "thread_ids": {
+        "p2-t-viral-thread-18": "p2-t-viral-thread-18"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 75,
+      "creator_ids": {
+        "p2-c-1a99f7": "p2-c-1a99f7"
+      },
+      "thread_ids": {
+        "p2-t-7d22c3": "p2-t-7d22c3"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 76,
+      "creator_ids": {
+        "p2-c-ugc-naija-07": "p2-c-ugc-naija-07"
+      },
+      "thread_ids": {
+        "p2-t-retainer-proposal-07": "p2-t-retainer-proposal-07"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 77,
+      "creator_ids": {
+        "p2-c-2290": "p2-c-2290"
+      },
+      "thread_ids": {
+        "p2-t-6671": "p2-t-6671"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 78,
+      "creator_ids": {
+        "p2-c-vazov-expert-03": "p2-c-vazov-expert-03"
+      },
+      "thread_ids": {
+        "p2-t-vazov-expert-03": "p2-t-vazov-expert-03"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 79,
+      "creator_ids": {
+        "p2-c-3345": "p2-c-3345"
+      },
+      "thread_ids": {
+        "p2-t-5521": "p2-t-5521"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 80,
+      "creator_ids": {
+        "p2-c-comedy-screen-13": "p2-c-comedy-screen-13"
+      },
+      "thread_ids": {
+        "p2-t-comedy-screen-13": "p2-t-comedy-screen-13"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 81,
+      "creator_ids": {
+        "p2-c-111": "p2-c-111"
+      },
+      "thread_ids": {
+        "p2-t-111": "p2-t-111"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 82,
+      "creator_ids": {
+        "p2-c-5544": "p2-c-5544"
+      },
+      "thread_ids": {
+        "p2-t-3321": "p2-t-3321"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 83,
+      "creator_ids": {
+        "p2-c-77x29q": "p2-c-77x29q"
+      },
+      "thread_ids": {
+        "p2-t-55k10m": "p2-t-55k10m"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 84,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821~r84"
+      },
+      "thread_ids": {
+        "p2-t-9942": "p2-t-9942~r84"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 85,
+      "creator_ids": {
+        "p2-c-loyalty-cmo-11": "p2-c-loyalty-cmo-11"
+      },
+      "thread_ids": {
+        "p2-t-retention-11": "p2-t-retention-11"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 86,
+      "creator_ids": {
+        "p2-c-skincare-01": "p2-c-skincare-01"
+      },
+      "thread_ids": {
+        "p2-t-991": "p2-t-991"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 87,
+      "creator_ids": {
+        "p2-c-genz-taipei-02": "p2-c-genz-taipei-02"
+      },
+      "thread_ids": {
+        "p2-t-streetwear-drop-02": "p2-t-streetwear-drop-02"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 88,
+      "creator_ids": {
+        "p2-c-8f3a91": "p2-c-8f3a91~r88"
+      },
+      "thread_ids": {
+        "p2-t-9d2b44": "p2-t-9d2b44~r88"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "normalized message timestamps",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 89,
+      "creator_ids": {
+        "p2-c-bilingual-poet-20": "p2-c-bilingual-poet-20"
+      },
+      "thread_ids": {
+        "p2-t-bilingual-poet-20": "p2-t-bilingual-poet-20"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 90,
+      "creator_ids": {
+        "p2-c-3392": "p2-c-3392"
+      },
+      "thread_ids": {
+        "p2-t-7723": "p2-t-7723~r90"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 91,
+      "creator_ids": {
+        "p2-c-667": "p2-c-667"
+      },
+      "thread_ids": {
+        "p2-t-009": "p2-t-009"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 92,
+      "creator_ids": {
+        "p2-c-222": "p2-c-222"
+      },
+      "thread_ids": {
+        "p2-t-222": "p2-t-222"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 93,
+      "creator_ids": {
+        "p2-c-2233": "p2-c-2233"
+      },
+      "thread_ids": {
+        "p2-t-8899": "p2-t-8899"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 94,
+      "creator_ids": {
+        "p2-c-707": "p2-c-707"
+      },
+      "thread_ids": {
+        "p2-t-707": "p2-t-707"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 95,
+      "creator_ids": {
+        "p2-c-777": "p2-c-777"
+      },
+      "thread_ids": {
+        "p2-t-777": "p2-t-777"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 96,
+      "creator_ids": {
+        "p2-c-101": "p2-c-101"
+      },
+      "thread_ids": {
+        "p2-t-005": "p2-t-005"
+      },
+      "changes": [
+        "completion: removed code fence",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 97,
+      "creator_ids": {
+        "p2-c-404": "p2-c-404~r97"
+      },
+      "thread_ids": {
+        "p2-t-404": "p2-t-404"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 98,
+      "creator_ids": {
+        "p2-c-sports-cmo-17": "p2-c-sports-cmo-17"
+      },
+      "thread_ids": {
+        "p2-t-ambassador-17": "p2-t-ambassador-17"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 99,
+      "creator_ids": {
+        "p2-c-8921": "p2-c-8921~r99"
+      },
+      "thread_ids": {
+        "p2-t-5501": "p2-t-5501"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 100,
+      "creator_ids": {
+        "p2-c-505": "p2-c-505~r100"
+      },
+      "thread_ids": {
+        "p2-t-505": "p2-t-505~r100"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 101,
+      "creator_ids": {
+        "p2-c-2290": "p2-c-2290~r101"
+      },
+      "thread_ids": {
+        "p2-t-1145": "p2-t-1145"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 102,
+      "creator_ids": {
+        "p2-c-1104": "p2-c-1104"
+      },
+      "thread_ids": {
+        "p2-t-9981": "p2-t-9981"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 103,
+      "creator_ids": {
+        "p2-c-004": "p2-c-004"
+      },
+      "thread_ids": {
+        "p2-t-004": "p2-t-004~r103"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 104,
+      "creator_ids": {
+        "p2-c-445": "p2-c-445"
+      },
+      "thread_ids": {
+        "p2-t-003": "p2-t-003~r104"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 105,
+      "creator_ids": {
+        "p2-c-tech-rev-03": "p2-c-tech-rev-03"
+      },
+      "thread_ids": {
+        "p2-t-tech-follow-03": "p2-t-tech-follow-03"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 106,
+      "creator_ids": {
+        "p2-c-beauty": "p2-c-beauty"
+      },
+      "thread_ids": {
+        "p2-t-005": "p2-t-005~r106"
+      },
+      "changes": [
+        "missing niche marked unspecified",
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 107,
+      "creator_ids": {
+        "p2-c-fit-tech-01": "p2-c-fit-tech-01"
+      },
+      "thread_ids": {
+        "p2-t-supplement-spam-01": "p2-t-supplement-spam-01"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 108,
+      "creator_ids": {
+        "p2-c-pet-lover-05": "p2-c-pet-lover-05"
+      },
+      "thread_ids": {
+        "p2-t-pet-review-05": "p2-t-pet-review-05"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 109,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821~r109"
+      },
+      "thread_ids": {
+        "p2-t-9932": "p2-t-9932"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 110,
+      "creator_ids": {
+        "p2-c-9988": "p2-c-9988~r110"
+      },
+      "thread_ids": {
+        "p2-t-1123": "p2-t-1123"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 111,
+      "creator_ids": {
+        "p2-c-8f3a91": "p2-c-8f3a91~r111"
+      },
+      "thread_ids": {
+        "p2-t-992b4c": "p2-t-992b4c"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 112,
+      "creator_ids": {
+        "p2-c-home-org-02": "p2-c-home-org-02"
+      },
+      "thread_ids": {
+        "p2-t-home-gift-02": "p2-t-home-gift-02"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 113,
+      "creator_ids": {
+        "p2-c-8f3a91": "p2-c-8f3a91~r113"
+      },
+      "thread_ids": {
+        "p2-t-992b4c": "p2-t-992b4c~r113"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 114,
+      "creator_ids": {
+        "p2-c-3342": "p2-c-3342~r114"
+      },
+      "thread_ids": {
+        "p2-t-9921": "p2-t-9921"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 115,
+      "creator_ids": {
+        "p2-c-333": "p2-c-333"
+      },
+      "thread_ids": {
+        "p2-t-333": "p2-t-333"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 116,
+      "creator_ids": {
+        "p2-c-noir-urban-01": "p2-c-noir-urban-01"
+      },
+      "thread_ids": {
+        "p2-t-noir-urban-01": "p2-t-noir-urban-01"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 117,
+      "creator_ids": {
+        "p2-c-ugc-naija-05": "p2-c-ugc-naija-05"
+      },
+      "thread_ids": {
+        "p2-t-final-delivery-05": "p2-t-final-delivery-05"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 118,
+      "creator_ids": {
+        "p2-c-luxury-auto-18": "p2-c-luxury-auto-18"
+      },
+      "thread_ids": {
+        "p2-t-auto-launch-18": "p2-t-auto-launch-18"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 119,
+      "creator_ids": {
+        "p2-c-222": "p2-c-222~r119"
+      },
+      "thread_ids": {
+        "p2-t-222": "p2-t-222~r119"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 120,
+      "creator_ids": {
+        "p2-c-crisis-cmo-16": "p2-c-crisis-cmo-16"
+      },
+      "thread_ids": {
+        "p2-t-reputation-16": "p2-t-reputation-16"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 121,
+      "creator_ids": {
+        "p2-c-333": "p2-c-333~r121"
+      },
+      "thread_ids": {
+        "p2-t-333": "p2-t-333~r121"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 122,
+      "creator_ids": {
+        "p2-c-89201": "p2-c-89201"
+      },
+      "thread_ids": {
+        "p2-t-44502": "p2-t-44502"
+      },
+      "changes": [
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 123,
+      "creator_ids": {
+        "p2-c-travel-04": "p2-c-travel-04"
+      },
+      "thread_ids": {
+        "p2-t-664": "p2-t-664"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 124,
+      "creator_ids": {
+        "p2-c-ethical-beauty-03": "p2-c-ethical-beauty-03"
+      },
+      "thread_ids": {
+        "p2-t-beauty-campaign-03": "p2-t-beauty-campaign-03"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 125,
+      "creator_ids": {
+        "p2-c-808": "p2-c-808"
+      },
+      "thread_ids": {
+        "p2-t-808": "p2-t-808"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 126,
+      "creator_ids": {
+        "p2-c-202": "p2-c-202~r126"
+      },
+      "thread_ids": {
+        "p2-t-202": "p2-t-202"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 127,
+      "creator_ids": {
+        "p2-c-ugc-naija-06": "p2-c-ugc-naija-06"
+      },
+      "thread_ids": {
+        "p2-t-payment-followup-06": "p2-t-payment-followup-06"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 128,
+      "creator_ids": {
+        "p2-c-land-use-12": "p2-c-land-use-12"
+      },
+      "thread_ids": {
+        "p2-t-land-use-12": "p2-t-land-use-12"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 129,
+      "creator_ids": {
+        "p2-c-ugc-naija-02": "p2-c-ugc-naija-02"
+      },
+      "thread_ids": {
+        "p2-t-product-receipt-02": "p2-t-product-receipt-02"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 130,
+      "creator_ids": {
+        "p2-c-martech-guru-13": "p2-c-martech-guru-13"
+      },
+      "thread_ids": {
+        "p2-t-automation-tool-13": "p2-t-automation-tool-13"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 131,
+      "creator_ids": {
+        "p2-c-eg-sales-001": "p2-c-eg-sales-001"
+      },
+      "thread_ids": {
+        "p2-t-eg-sales-001": "p2-t-eg-sales-001"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 132,
+      "creator_ids": {
+        "p2-c-travel": "p2-c-travel"
+      },
+      "thread_ids": {
+        "p2-t-004": "p2-t-004~r132"
+      },
+      "changes": [
+        "missing niche marked unspecified",
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 133,
+      "creator_ids": {
+        "p2-c-771": "p2-c-771"
+      },
+      "thread_ids": {
+        "p2-t-101": "p2-t-101"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 134,
+      "creator_ids": {
+        "p2-c-eco-story-16": "p2-c-eco-story-16"
+      },
+      "thread_ids": {
+        "p2-t-green-product-16": "p2-t-green-product-16"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 135,
+      "creator_ids": {
+        "p2-c-808": "p2-c-808~r135"
+      },
+      "thread_ids": {
+        "p2-t-808": "p2-t-808~r135"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 136,
+      "creator_ids": {
+        "p2-c-b2b-crisis-19": "p2-c-b2b-crisis-19"
+      },
+      "thread_ids": {
+        "p2-t-saas-lead-19": "p2-t-saas-lead-19"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 137,
+      "creator_ids": {
+        "p2-c-003": "p2-c-003"
+      },
+      "thread_ids": {
+        "p2-t-003": "p2-t-003~r137"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 138,
+      "creator_ids": {
+        "p2-c-swiss-retail-19": "p2-c-swiss-retail-19"
+      },
+      "thread_ids": {
+        "p2-t-pet-store-19": "p2-t-pet-store-19"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 139,
+      "creator_ids": {
+        "p2-c-6677": "p2-c-6677~r139"
+      },
+      "thread_ids": {
+        "p2-t-4455": "p2-t-4455"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 140,
+      "creator_ids": {
+        "p2-c-404": "p2-c-404~r140"
+      },
+      "thread_ids": {
+        "p2-t-404": "p2-t-404~r140"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 141,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821~r141"
+      },
+      "thread_ids": {
+        "p2-t-9901": "p2-t-9901~r141"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 142,
+      "creator_ids": {
+        "p2-c-4b9c21": "p2-c-4b9c21"
+      },
+      "thread_ids": {
+        "p2-t-77f832": "p2-t-77f832"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 143,
+      "creator_ids": {
+        "p2-c-b2b-saas-11": "p2-c-b2b-saas-11"
+      },
+      "thread_ids": {
+        "p2-t-saas-pilot-11": "p2-t-saas-pilot-11"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 144,
+      "creator_ids": {
+        "p2-c-777": "p2-c-777~r144"
+      },
+      "thread_ids": {
+        "p2-t-777": "p2-t-777~r144"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 145,
+      "creator_ids": {
+        "p2-c-112": "p2-c-112"
+      },
+      "thread_ids": {
+        "p2-t-010": "p2-t-010"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 146,
+      "creator_ids": {
+        "p2-c-writing-instructor-10": "p2-c-writing-instructor-10"
+      },
+      "thread_ids": {
+        "p2-t-writing-instructor-10": "p2-t-writing-instructor-10"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 147,
+      "creator_ids": {
+        "p2-c-8f3a2b1c": "p2-c-8f3a2b1c"
+      },
+      "thread_ids": {
+        "p2-t-9d4e5f6a": "p2-t-9d4e5f6a"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 148,
+      "creator_ids": {
+        "p2-c-606": "p2-c-606~r148"
+      },
+      "thread_ids": {
+        "p2-t-606": "p2-t-606"
+      },
+      "changes": [
+        "completion: discarded export preamble",
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 149,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821~r149"
+      },
+      "thread_ids": {
+        "p2-t-9932": "p2-t-9932~r149"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 150,
+      "creator_ids": {
+        "p2-c-minimal-tech-20": "p2-c-minimal-tech-20"
+      },
+      "thread_ids": {
+        "p2-t-desk-setup-20": "p2-t-desk-setup-20"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 151,
+      "creator_ids": {
+        "p2-c-771": "p2-c-771~r151"
+      },
+      "thread_ids": {
+        "p2-t-101": "p2-t-101~r151"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 152,
+      "creator_ids": {
+        "p2-c-saas-cmo-09": "p2-c-saas-cmo-09"
+      },
+      "thread_ids": {
+        "p2-t-ai-assist-09": "p2-t-ai-assist-09"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 153,
+      "creator_ids": {
+        "p2-c-2d44e8": "p2-c-2d44e8"
+      },
+      "thread_ids": {
+        "p2-t-9a11f2": "p2-t-9a11f2"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 154,
+      "creator_ids": {
+        "p2-c-44h77v": "p2-c-44h77v"
+      },
+      "thread_ids": {
+        "p2-t-66j33n": "p2-t-66j33n"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 155,
+      "creator_ids": {
+        "p2-c-2234": "p2-c-2234"
+      },
+      "thread_ids": {
+        "p2-t-5567": "p2-t-5567"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 156,
+      "creator_ids": {
+        "p2-c-111": "p2-c-111~r156"
+      },
+      "thread_ids": {
+        "p2-t-111": "p2-t-111~r156"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 157,
+      "creator_ids": {
+        "p2-c-444": "p2-c-444"
+      },
+      "thread_ids": {
+        "p2-t-444": "p2-t-444"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 158,
+      "creator_ids": {
+        "p2-c-002": "p2-c-002"
+      },
+      "thread_ids": {
+        "p2-t-002": "p2-t-002~r158"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 159,
+      "creator_ids": {
+        "p2-c-4b66d2": "p2-c-4b66d2"
+      },
+      "thread_ids": {
+        "p2-t-8c55a1": "p2-t-8c55a1"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 160,
+      "creator_ids": {
+        "p2-c-8f3a9b2c": "p2-c-8f3a9b2c"
+      },
+      "thread_ids": {
+        "p2-t-7d2e1c4b": "p2-t-7d2e1c4b"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 161,
+      "creator_ids": {
+        "p2-c-8f92a": "p2-c-8f92a"
+      },
+      "thread_ids": {
+        "p2-t-1b3c9": "p2-t-1b3c9"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 162,
+      "creator_ids": {
+        "p2-c-balkan-scholar-02": "p2-c-balkan-scholar-02"
+      },
+      "thread_ids": {
+        "p2-t-balkan-scholar-02": "p2-t-balkan-scholar-02"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 163,
+      "creator_ids": {
+        "p2-c-444": "p2-c-444~r163"
+      },
+      "thread_ids": {
+        "p2-t-444": "p2-t-444~r163"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 164,
+      "creator_ids": {
+        "p2-c-footwear-eu-09": "p2-c-footwear-eu-09"
+      },
+      "thread_ids": {
+        "p2-t-sneaker-drop-09": "p2-t-sneaker-drop-09"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 165,
+      "creator_ids": {
+        "p2-c-global-launch-20": "p2-c-global-launch-20"
+      },
+      "thread_ids": {
+        "p2-t-product-launch-20": "p2-t-product-launch-20"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 166,
+      "creator_ids": {
+        "p2-c-romanticism-09": "p2-c-romanticism-09"
+      },
+      "thread_ids": {
+        "p2-t-romanticism-09": "p2-t-romanticism-09"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 167,
+      "creator_ids": {
+        "p2-c-tech-02": "p2-c-tech-02"
+      },
+      "thread_ids": {
+        "p2-t-882": "p2-t-882"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 168,
+      "creator_ids": {
+        "p2-c-foodie": "p2-c-foodie"
+      },
+      "thread_ids": {
+        "p2-t-002": "p2-t-002~r168"
+      },
+      "changes": [
+        "missing niche marked unspecified",
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 169,
+      "creator_ids": {
+        "p2-c-8f92a1": "p2-c-8f92a1"
+      },
+      "thread_ids": {
+        "p2-t-3b77c9": "p2-t-3b77c9"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 170,
+      "creator_ids": {
+        "p2-c-ugc-naija-04": "p2-c-ugc-naija-04"
+      },
+      "thread_ids": {
+        "p2-t-revision-handling-04": "p2-t-revision-handling-04"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 171,
+      "creator_ids": {
+        "p2-c-global-social-14": "p2-c-global-social-14"
+      },
+      "thread_ids": {
+        "p2-t-travel-campaign-14": "p2-t-travel-campaign-14"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 172,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821~r172"
+      },
+      "thread_ids": {
+        "p2-t-9942": "p2-t-9942~r172"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 173,
+      "creator_ids": {
+        "p2-c-303": "p2-c-303~r173"
+      },
+      "thread_ids": {
+        "p2-t-303": "p2-t-303~r173"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 174,
+      "creator_ids": {
+        "p2-c-909": "p2-c-909~r174"
+      },
+      "thread_ids": {
+        "p2-t-909": "p2-t-909~r174"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 175,
+      "creator_ids": {
+        "p2-c-4456": "p2-c-4456"
+      },
+      "thread_ids": {
+        "p2-t-7789": "p2-t-7789"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 176,
+      "creator_ids": {
+        "p2-c-ugc-beauty-01": "p2-c-ugc-beauty-01"
+      },
+      "thread_ids": {
+        "p2-t-beauty-pitch-01": "p2-t-beauty-pitch-01"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 177,
+      "creator_ids": {
+        "p2-c-festival-basque-07": "p2-c-festival-basque-07"
+      },
+      "thread_ids": {
+        "p2-t-sponsor-eco-07": "p2-t-sponsor-eco-07"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 178,
+      "creator_ids": {
+        "p2-c-8f3a91": "p2-c-8f3a91~r178"
+      },
+      "thread_ids": {
+        "p2-t-99b2c4": "p2-t-99b2c4"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 179,
+      "creator_ids": {
+        "p2-c-707": "p2-c-707~r179"
+      },
+      "thread_ids": {
+        "p2-t-707": "p2-t-707~r179"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 180,
+      "creator_ids": {
+        "p2-c-global-news-12": "p2-c-global-news-12"
+      },
+      "thread_ids": {
+        "p2-t-crisis-comms-12": "p2-t-crisis-comms-12"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 181,
+      "creator_ids": {
+        "p2-c-202": "p2-c-202~r181"
+      },
+      "thread_ids": {
+        "p2-t-202": "p2-t-202~r181"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 182,
+      "creator_ids": {
+        "p2-c-606": "p2-c-606~r182"
+      },
+      "thread_ids": {
+        "p2-t-606": "p2-t-606~r182"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 183,
+      "creator_ids": {
+        "p2-c-realty-copy-08": "p2-c-realty-copy-08"
+      },
+      "thread_ids": {
+        "p2-t-realty-copy-08": "p2-t-realty-copy-08"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 184,
+      "creator_ids": {
+        "p2-c-1102": "p2-c-1102"
+      },
+      "thread_ids": {
+        "p2-t-8844": "p2-t-8844"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 185,
+      "creator_ids": {
+        "p2-c-somali-strat-12": "p2-c-somali-strat-12"
+      },
+      "thread_ids": {
+        "p2-t-fintech-launch-12": "p2-t-fintech-launch-12"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 186,
+      "creator_ids": {
+        "p2-c-speculative-17": "p2-c-speculative-17"
+      },
+      "thread_ids": {
+        "p2-t-speculative-17": "p2-t-speculative-17"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 187,
+      "creator_ids": {
+        "p2-c-7f3a9b2e": "p2-c-7f3a9b2e"
+      },
+      "thread_ids": {
+        "p2-t-9d4c1a8f": "p2-t-9d4c1a8f"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 188,
+      "creator_ids": {
+        "p2-c-555": "p2-c-555~r188"
+      },
+      "thread_ids": {
+        "p2-t-555": "p2-t-555~r188"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 189,
+      "creator_ids": {
+        "p2-c-viral-tech-07": "p2-c-viral-tech-07"
+      },
+      "thread_ids": {
+        "p2-t-gadget-launch-07": "p2-t-gadget-launch-07"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 190,
+      "creator_ids": {
+        "p2-c-7733": "p2-c-7733"
+      },
+      "thread_ids": {
+        "p2-t-9912": "p2-t-9912"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 191,
+      "creator_ids": {
+        "p2-c-brand-zero-03": "p2-c-brand-zero-03"
+      },
+      "thread_ids": {
+        "p2-t-saas-tool-03": "p2-t-saas-tool-03"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 192,
+      "creator_ids": {
+        "p2-c-005": "p2-c-005"
+      },
+      "thread_ids": {
+        "p2-t-005": "p2-t-005~r192"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 193,
+      "creator_ids": {
+        "p2-c-8921": "p2-c-8921~r193"
+      },
+      "thread_ids": {
+        "p2-t-5501": "p2-t-5501~r193"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 194,
+      "creator_ids": {
+        "p2-c-security-tech-10": "p2-c-security-tech-10"
+      },
+      "thread_ids": {
+        "p2-t-secure-app-10": "p2-t-secure-app-10"
+      },
+      "changes": [
+        "input: discarded export preamble",
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 195,
+      "creator_ids": {
+        "p2-c-lit-fiction-04": "p2-c-lit-fiction-04"
+      },
+      "thread_ids": {
+        "p2-t-lit-fiction-04": "p2-t-lit-fiction-04"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "excluded answer fields embedded in thread",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 196,
+      "creator_ids": {
+        "p2-c-8821": "p2-c-8821~r196"
+      },
+      "thread_ids": {
+        "p2-t-9932": "p2-t-9932~r196"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "renamed conflicting creator ID",
+        "renamed reused thread ID and remapped reference",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 197,
+      "creator_ids": {
+        "p2-c-9921": "p2-c-9921"
+      },
+      "thread_ids": {
+        "p2-t-4456": "p2-t-4456"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "used supplied sender as conversation label",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 198,
+      "creator_ids": {
+        "p2-c-778": "p2-c-778"
+      },
+      "thread_ids": {
+        "p2-t-008": "p2-t-008"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "missing subject marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 199,
+      "creator_ids": {
+        "p2-c-ugc-naija-08": "p2-c-ugc-naija-08"
+      },
+      "thread_ids": {
+        "p2-t-brief-confirmation-08": "p2-t-brief-confirmation-08"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    },
+    {
+      "row": 200,
+      "creator_ids": {
+        "p2-c-8821x": "p2-c-8821x"
+      },
+      "thread_ids": {
+        "p2-t-9942z": "p2-t-9942z"
+      },
+      "changes": [
+        "missing voice marked unspecified",
+        "missing brand marked unspecified",
+        "used role or profile for missing sender",
+        "single label object to list",
+        "joined top-level reference to single label",
+        "linked label to only thread in row"
+      ],
+      "status": "repaired"
+    }
+  ],
+  "sha256": "96f7e59896ca1ba156e7b679bc94a76b239684dd059f70dba39d779bee2594ba"
+}

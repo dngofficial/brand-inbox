@@ -1,0 +1,114 @@
+{
+  "reviewer": "Codex qualitative review, no human ratings",
+  "sample": "18 development cases, 3 per supported class, seed 20261219. Sample inspected while tuning.",
+  "reviews": [
+    {
+      "thread_id": "p2-t-narrative-design-06",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Avoid the buy-now coupon promotion."
+    },
+    {
+      "thread_id": "p2-t-draft-delivery-03",
+      "sha256": "932da0b6aa5f57305d85444f1217505d951231094456b90dbcee009e1820943e",
+      "rating": "edit",
+      "reason": "Confirming the last round helps. Also mention the transition and price overlay."
+    },
+    {
+      "thread_id": "p2-t-defi-campaign-01",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Hold until the pending audit is resolved."
+    },
+    {
+      "thread_id": "p2-t-666~r54",
+      "sha256": "8d0173a223f2d991a07322fe6c895d64735a1b9bc6efb9ddfacdd693bd83eeef",
+      "rating": "usable",
+      "reason": "Asks for missing timing and rights for the demo."
+    },
+    {
+      "thread_id": "p2-t-film-critic-14",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The screening is confirmed and the gift bag was withdrawn."
+    },
+    {
+      "thread_id": "p2-t-comedy-screen-13",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The promotional pitch has no clear brief. Withholding is reasonable despite the category mismatch."
+    },
+    {
+      "thread_id": "p2-t-55k10m",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Reconcile the revised deadline with minimum production time first."
+    },
+    {
+      "thread_id": "p2-t-505~r100",
+      "sha256": "c5ff4b44a29f4313fc310b74c7fcefcffc496067859fb29618eeacfc5a8aefc0",
+      "rating": "edit",
+      "reason": "Asks about timing and rights but misses the capped budget and the extent of sofa placement."
+    },
+    {
+      "thread_id": "p2-t-pet-review-05",
+      "sha256": "d81748c2549ee7a9418a5fd0013698364cf9fefaf520ee7fd88a1f5027254d49",
+      "rating": "usable",
+      "reason": "Asks to narrow the period and scope of the competing brand lockout."
+    },
+    {
+      "thread_id": "p2-t-final-delivery-05",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Check for receipt before following up on an invoice."
+    },
+    {
+      "thread_id": "p2-t-product-receipt-02",
+      "sha256": "f4c387d41396fa31563f461836cce469c04633257769df47b54da126f52d14e9",
+      "rating": "usable",
+      "reason": "Clarifies permission to use raw files and the scope of the existing agreement."
+    },
+    {
+      "thread_id": "p2-t-9d4e5f6a",
+      "sha256": "9e0d78b32e1ae8e99b94361c1fc2048d1f359a23b4150c1f9953b3beea56436c",
+      "rating": "edit",
+      "reason": "The brand supplied a filming window. Ask for the posting deadline and clarify which social placements the license covers."
+    },
+    {
+      "thread_id": "p2-t-5567",
+      "sha256": "b8243f449a25dfdcab6576e79e5db8662d7cfede658fab64492c2b263c53ac37",
+      "rating": "edit",
+      "reason": "Clarify the bonus and agreement deadline alongside usage rights."
+    },
+    {
+      "thread_id": "p2-t-romanticism-09",
+      "sha256": "933e723c809b8e93f439177c3c90f2db55130cc1be0768f7be19108a39658cdf",
+      "rating": "edit",
+      "reason": "Posting obligations matter. Acknowledge the cooperative documentation and change the salutation."
+    },
+    {
+      "thread_id": "p2-t-99b2c4",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Product-only compensation conflicts with paid work only."
+    },
+    {
+      "thread_id": "p2-t-005~r192",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "The brand already declined to pay a production fee."
+    },
+    {
+      "thread_id": "p2-t-4456",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "Avoid the deceptive quick-cash pitch."
+    },
+    {
+      "thread_id": "p2-t-008",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rating": "correct_abstention",
+      "reason": "No-code tools are excluded by the profile."
+    }
+  ]
+}

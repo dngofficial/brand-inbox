@@ -1,0 +1,101 @@
+{
+  "provenance": "Codex synthetic non-stalled controls, labeled before v4 predictions",
+  "labels": [
+    {
+      "thread_id": "t-dc299cde5f71a2b26157",
+      "creator_id": "c-f66cd890816f930dcf18",
+      "category": "paid_opportunity",
+      "priority": "high",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-9bac6add0fc02ab11622",
+      "creator_id": "c-cf565483f0b2d7c64010",
+      "category": "paid_opportunity",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-918c783db14407921247",
+      "creator_id": "c-ff428e0a2fa417c9694b",
+      "category": "gifting",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-7a58fae6aefa6178e6c9",
+      "creator_id": "c-c3df4320767bbb271809",
+      "category": "gifting",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-aed10ece91cea071d915",
+      "creator_id": "c-d1363ecf6e3f7d4b0515",
+      "category": "negotiation",
+      "priority": "high",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-33921bfb12fcc5367349",
+      "creator_id": "c-aacbd46ba47884ce4802",
+      "category": "negotiation",
+      "priority": "high",
+      "stalled": false,
+      "abstain": false
+    },
+    {
+      "thread_id": "t-e1e46c74fdd4fa4b9b19",
+      "creator_id": "c-94e7210ddd090e31dc2c",
+      "category": "decline",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-5c0300919258ba481dfd",
+      "creator_id": "c-007138a76f2a695f0790",
+      "category": "decline",
+      "priority": "low",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-e4b146823ad542804401",
+      "creator_id": "c-0cfcc6752861b3579d74",
+      "category": "needs_review",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-3fa5ee2ea437c09defec",
+      "creator_id": "c-f123d0578445eb3ba325",
+      "category": "needs_review",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-8b59287dbd922db6fc04",
+      "creator_id": "c-60fb07a612b8514a77c2",
+      "category": "needs_review",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    },
+    {
+      "thread_id": "t-b784f61b783a4b53a3b5",
+      "creator_id": "c-b3c0b365b7312392d87b",
+      "category": "follow_up",
+      "priority": "normal",
+      "stalled": false,
+      "abstain": true
+    }
+  ]
+}

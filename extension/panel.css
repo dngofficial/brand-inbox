@@ -1,0 +1,52 @@
+:root {
+  color: #1d322d;
+  background: #f6f7f4;
+  font: 14px/1.5 Inter, "Segoe UI", sans-serif;
+  --line: #dce4dd;
+  --muted: #546861;
+  --green: #18624f;
+}
+
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body, h1, h2, p, dl { margin: 0 }
+header { padding: 16px; background: #15352e; color: white }
+header p { color: #d4e4db; margin-top: 3px; font-size: 13px }
+header a { color: #d4e4db; text-underline-offset: 3px }
+h1 { font-size: 21px; letter-spacing: -.4px }
+h2 { font-size: 16px }
+main { max-width: 600px; padding: 14px; margin: auto }
+fieldset { min-width: 0; border: 0; padding: 0; margin: 0 }
+#editor, #messages, .details, .message { display: grid; gap: 10px }
+label { display: grid; gap: 4px; font-weight: 600 }
+input, select, textarea, button {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 8px;
+  padding: 7px 9px;
+  min-width: 0;
+}
+input, select, textarea { width: 100%; font-weight: 400 }
+textarea { resize: vertical }
+button, summary { cursor: pointer; font-weight: 600 }
+button:disabled { opacity: .55; cursor: default }
+button:hover:not(:disabled) { border-color: #79a598 }
+:focus-visible { outline: 2px solid #408b7b; outline-offset: 2px }
+.primary { background: var(--green); color: white; border-color: var(--green); width: 100% }
+.card { padding: 12px; background: white; border: 1px solid var(--line); border-radius: 11px }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px }
+.section-head { display: flex; justify-content: space-between; align-items: center; gap: 8px }
+.mail-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px }
+.date-hint { margin: 0 }
+.muted, #status { color: var(--muted); font-size: 13px }
+.muted, #messages { margin: 8px 0 }
+.message legend { padding: 0 5px; font-weight: 650 }
+.message-actions { display: flex; flex-wrap: wrap; gap: 6px }
+.status-row { margin: 10px 0 }
+#result p, #result dl, #result details, #draft-label { margin-top: 8px }
+#result { overflow-wrap: anywhere }
+#next-action, dt { font-weight: 600 }
+dd { margin: 0 0 6px }
+.draft-actions { margin-top: 8px }
